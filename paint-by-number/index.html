@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Paint by Number</title>
+<meta name="theme-color" content="#fff8ef">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paint">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="gallery" class="screen">
+  <header><h1>Paint by Number</h1><p>Pick a picture. Tap the numbered shapes to colour them in.</p></header>
+  <div id="grid"></div>
+</main>
+
+<main id="play" class="screen" hidden>
+  <header class="bar">
+    <button id="back" aria-label="Back to pictures">‹</button>
+    <div id="title"></div>
+    <div id="pct">0%</div>
+  </header>
+  <div id="stage"><svg id="art" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <footer>
+    <div id="palette"></div>
+    <div class="tools"><button id="hint">Find a spot</button><button id="reset">Start over</button></div>
+  </footer>
+  <div id="done" hidden><div><h2>Beautiful!</h2><p id="doneName"></p><button id="again">More pictures</button></div></div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
