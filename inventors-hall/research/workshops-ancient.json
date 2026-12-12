@@ -1,0 +1,2147 @@
+{
+  "about": "Guided inventions for the three ancient workshop rooms: the Bronze Age smithy (about 1500 BC), the Nile, and the Greek and Roman engineers. The readable version, room looks and the fact-check are in workshops-ancient.md. Tags in values: (calc) worked out from sourced inputs; (est) a game estimate, not a historical record. Certainty: high, medium, low. 'guided': true marks a first-release guided invention; false marks a candidate for later rounds. Joins are 'partId:joinType (note)'.",
+  "inventions": [
+    {
+      "id": "pot-bellows-hearth",
+      "room": "bronze-age-smithy",
+      "guided": true,
+      "name": "Pot bellows and charcoal hearth",
+      "parts": [
+        {
+          "id": "hearth",
+          "name": "Hearth pit",
+          "material": "pit in the floor lined with clay tempered with chaff",
+          "size": "30-40 cm across, about 20 cm deep; lining about 1 cm; low clay rim about 10 cm high with one gap for the nozzle",
+          "mass": "fixed in the floor",
+          "joins": [
+            "tuyere:socket (nozzle lies in the rim gap)",
+            "charcoal:rest-on"
+          ]
+        },
+        {
+          "id": "charcoal",
+          "name": "Charcoal",
+          "material": "hardwood charcoal",
+          "size": "lumps 2-5 cm (est)",
+          "mass": "3-5 kg for one melt (est)",
+          "joins": [
+            "hearth:rest-on"
+          ]
+        },
+        {
+          "id": "bellows-left",
+          "name": "Pot bellows, left",
+          "material": "fired clay bowl with a wide rim and a side spout",
+          "size": "about 30-40 cm across (est)",
+          "mass": "4-6 kg (est)",
+          "joins": [
+            "leather-left:lashing (cord round the rim)",
+            "pipe-left:socket (spout)"
+          ]
+        },
+        {
+          "id": "bellows-right",
+          "name": "Pot bellows, right",
+          "material": "fired clay bowl with a wide rim and a side spout",
+          "size": "about 30-40 cm across (est)",
+          "mass": "4-6 kg (est)",
+          "joins": [
+            "leather-right:lashing (cord round the rim)",
+            "pipe-right:socket (spout)"
+          ]
+        },
+        {
+          "id": "leather-left",
+          "name": "Bellows leather, left",
+          "material": "slack goat or sheep hide with a small hole and a pull-string",
+          "size": "covers the rim with slack to rise 10-15 cm (est)",
+          "mass": "0.3 kg (est)",
+          "joins": [
+            "bellows-left:lashing"
+          ]
+        },
+        {
+          "id": "leather-right",
+          "name": "Bellows leather, right",
+          "material": "slack goat or sheep hide with a small hole and a pull-string",
+          "size": "covers the rim with slack to rise 10-15 cm (est)",
+          "mass": "0.3 kg (est)",
+          "joins": [
+            "bellows-right:lashing"
+          ]
+        },
+        {
+          "id": "pipe-left",
+          "name": "Reed pipe, left",
+          "material": "reed",
+          "size": "about 1 m long, 2-3 cm bore (est)",
+          "mass": "0.2 kg",
+          "joins": [
+            "bellows-left:socket (sealed with clay)",
+            "tuyere:socket"
+          ]
+        },
+        {
+          "id": "pipe-right",
+          "name": "Reed pipe, right",
+          "material": "reed",
+          "size": "about 1 m long, 2-3 cm bore (est)",
+          "mass": "0.2 kg",
+          "joins": [
+            "bellows-right:socket (sealed with clay)",
+            "tuyere:socket"
+          ]
+        },
+        {
+          "id": "tuyere",
+          "name": "Tuyere (clay nozzle)",
+          "material": "fired clay",
+          "size": "air channel 1.5-2.0 cm across; 15-20 cm long (est)",
+          "mass": "0.5 kg (est)",
+          "joins": [
+            "pipe-left:socket",
+            "pipe-right:socket",
+            "hearth:socket"
+          ]
+        }
+      ],
+      "steps": [
+        "Dig a shallow pit in the floor and line it with wet clay. Build a low clay rim round it with one gap facing where the bellows will stand.",
+        "Set the two pot bellows side by side about a metre from the pit.",
+        "Tie a slack leather over the rim of each pot with cord, and fit a pull-string to the middle of each leather.",
+        "Push a reed pipe into each pot's spout and seal the joint with clay.",
+        "Fit the clay nozzle on the far ends of both reeds and lay it through the gap in the rim, pointing down into the pit. Keep the reeds outside the fire.",
+        "Put glowing embers in the pit and heap charcoal over them.",
+        "Stand with one foot on each leather. Pull one leather up by its string so air comes in through its hole, then step down on it with your heel over the hole to drive the air out. Work the feet in turn for a steady blast.",
+        "Keep pumping and adding charcoal until the bed in front of the nozzle glows yellow."
+      ],
+      "physics": {
+        "airPerStroke_L": "about 10 per leather bellows stroke (bag bellows experiment, Rose et al. 2021)",
+        "strokeRate": "0.5-1 stroke per second per foot (est)",
+        "blowpipeForComparison_Lpermin": 75,
+        "potBellowsEfficiency": "about 15% (Foll)",
+        "hearthTempNoBlast_C": "600-900 (est; charcoal glows red without forced air)",
+        "hearthTempWithBellows_C": "1100-1300 (Rose et al.: furnace about 1200 with bellows; crucible maximum 1233 measured)",
+        "copperMelts_C": 1085,
+        "tinMelts_C": 232,
+        "bronze10pcLiquidus_C": 1000,
+        "bronze10pcSolidus_C": 830,
+        "glowColours_C": {
+          "dull red": "600-700",
+          "cherry red": "800-900",
+          "orange": "1000-1100",
+          "yellow": "1200",
+          "near white": "1300+",
+          "note": "standard heat-colour chart (medium; game guide)"
+        },
+        "rule": "Temperature climbs while the blast is kept up and falls back over a few minutes when it stops (est). Copper melts only when the bed passes 1085; below about 950 it will not melt at all (Rose et al. run 2)."
+      },
+      "working": "The leathers rise and sink in turn and the fire roars with each push. In front of the nozzle the charcoal goes from red to orange to yellow, with heat shimmer, sparks and a little smoke. Away from the nozzle it stays red.",
+      "failures": [
+        {
+          "cause": "Pumping stops or is too slow",
+          "looks": "The bright spot fades back to dull red within minutes",
+          "why": "Charcoal needs forced air to burn hot; without it the hearth falls well below copper's 1085 C"
+        },
+        {
+          "cause": "Reed pipe laid in the fire, or no clay nozzle",
+          "looks": "The reed smokes, chars and burns through; the blast leaks out short of the fire",
+          "why": "Reed burns; the clay nozzle exists to keep the fire off it"
+        },
+        {
+          "cause": "Nozzle pushed deep into the hottest charcoal",
+          "looks": "The nozzle tip glazes, slumps and shortens",
+          "why": "Fired clay softens near its working limit; this happened in the experiments"
+        },
+        {
+          "cause": "Heel not over the leather's hole on the down-stroke, or a torn leather",
+          "looks": "The leather flattens with a hiss but the fire hardly brightens",
+          "why": "The air goes back out of the hole instead of down the pipe"
+        },
+        {
+          "cause": "Charcoal crushed to small bits, or ash left to build up",
+          "looks": "The fire dulls and the blast blows ash about",
+          "why": "Small pieces pack together and block the air path (seen in the experiments)"
+        },
+        {
+          "cause": "Damp clay lining heated hard at once",
+          "looks": "The lining cracks and flakes off with small pops",
+          "why": "Steam forms inside the clay"
+        }
+      ],
+      "card": {
+        "who": "unknown",
+        "when": "Bellows by the 2nd millennium BC; pot bellows painted in Rekhmire's tomb about 1450 BC; mouth blowpipes shown much earlier, about 2400 BC (tomb of Mereruka)",
+        "where": "Egypt and the Near East (Rekhmire, Thebes; Timna; Sinai). In Bronze Age Britain the bellows have rotted away; only pieces of the clay nozzles are found",
+        "why": "A forced blast made a fire hot enough to melt copper and bronze reliably",
+        "text": "Early metalworkers blew into the fire through pipes, and several men had to blow at once to melt copper. Bellows made of a clay pot and a loose leather, worked by the feet, gave a far bigger, steadier blast. A wall painting in the tomb of the vizier Rekhmire at Thebes, about 1450 BC, shows men standing on pairs of them while others lift a crucible of molten metal. Which kind British smiths used is not known, because leather and wood rot away: they may have used pot bellows like these, or bags made of whole skins, a kind used in many lands. The game builds pot bellows because the painting shows how they were worked."
+      },
+      "certainty": "high for the method and temperatures; medium for the Rekhmire foot action; low for pot and pipe sizes (estimates)",
+      "sources": [
+        "Rose, Fabian and Goren 2021, EXARC Journal 2021/4, 'Shedding New Light on the Pure Copper Metallurgy of the Chalcolithic Southern Levant': https://exarc.net/ark:/88735/10601",
+        "H. Foll, 'Iron, Steel and Swords', Kiel: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/illustr/sa_2_1d.html",
+        "Metropolitan Museum facsimiles of the tomb of Rekhmire (TT 100), Rogers Fund 1931, via Biblical Archaeology Society image library: https://library.biblicalarchaeology.org/images/bsba080604800ljpg/",
+        "N. de Garis Davies, Paintings from the Tomb of Rekh-mi-Re (1922), Heidelberg digital edition: https://digi.ub.uni-heidelberg.de/diglit/davies1922bd1/0096 (not opened: bot wall; cited through search summary)",
+        "Getty, Guidelines for the Technical Examination of Bronze Sculpture, Visual Atlas fig. 132: https://www.getty.edu/publications/bronze-guidelines/visual-atlas/132/",
+        "RSC periodic table, copper: https://periodic-table.rsc.org/element/29/copper"
+      ]
+    },
+    {
+      "id": "bronze-axe-casting",
+      "room": "bronze-age-smithy",
+      "guided": true,
+      "name": "Casting a bronze axe",
+      "parts": [
+        {
+          "id": "crucible",
+          "name": "Crucible",
+          "material": "clay tempered with chaff, fired",
+          "size": "about 12 cm across, 7 cm deep inside, walls 0.9-1.2 cm",
+          "mass": "0.5 kg (est)",
+          "joins": [
+            "hearth:rest-on (bedded in charcoal at the nozzle mouth)",
+            "withies:grip"
+          ]
+        },
+        {
+          "id": "copper",
+          "name": "Copper",
+          "material": "pieces of a bun-shaped (plano-convex) ingot, or scrap",
+          "size": "lumps a few cm across",
+          "mass": "450 g",
+          "joins": [
+            "crucible:rest-on"
+          ]
+        },
+        {
+          "id": "tin",
+          "name": "Tin",
+          "material": "metallic tin, cut from an ingot",
+          "size": "small pieces",
+          "mass": "50 g (one part to nine of copper)",
+          "joins": [
+            "crucible:rest-on"
+          ]
+        },
+        {
+          "id": "mould-a",
+          "name": "Mould half A",
+          "material": "soapstone or fine sandstone, carved",
+          "size": "about 20 x 8 x 4 cm (est), axe-shaped hollow with half a pouring cup at the butt end",
+          "mass": "1-1.5 kg (est)",
+          "joins": [
+            "mould-b:peg (matching marks or pegs line the halves up)",
+            "binding:lashing"
+          ]
+        },
+        {
+          "id": "mould-b",
+          "name": "Mould half B",
+          "material": "soapstone or fine sandstone, carved",
+          "size": "about 20 x 8 x 4 cm (est)",
+          "mass": "1-1.5 kg (est)",
+          "joins": [
+            "mould-a:peg",
+            "binding:lashing"
+          ]
+        },
+        {
+          "id": "binding",
+          "name": "Binding and luting",
+          "material": "cord, with wet clay pressed along the seam",
+          "size": "-",
+          "mass": "small",
+          "joins": [
+            "mould-a:lashing",
+            "mould-b:lashing"
+          ]
+        },
+        {
+          "id": "withies",
+          "name": "Two green sticks",
+          "material": "freshly cut withies",
+          "size": "about 1 m each (est)",
+          "mass": "0.3 kg each",
+          "joins": [
+            "crucible:grip"
+          ]
+        },
+        {
+          "id": "hammer",
+          "name": "Hammerstone and anvil stone",
+          "material": "hard pebble; flat stone",
+          "size": "hand-sized; 30 cm slab (est)",
+          "mass": "0.5-1 kg; 10 kg (est)",
+          "joins": []
+        },
+        {
+          "id": "whetstone",
+          "name": "Whetstone",
+          "material": "sandstone",
+          "size": "10-15 cm (est)",
+          "mass": "0.2 kg",
+          "joins": []
+        }
+      ],
+      "steps": [
+        "Fire up the hearth with the bellows (see 'Pot bellows and charcoal hearth') until it glows yellow at the nozzle.",
+        "Wipe the two mould halves with oil and warm them beside the fire until they are bone-dry and hot to the touch. Never use a damp mould.",
+        "Put the copper in the crucible, bed the crucible in the charcoal in front of the nozzle and heap more charcoal over it.",
+        "Keep the bellows going until the copper melts and looks like bright liquid (about 20-25 minutes).",
+        "A few minutes before pouring, add the tin: one part tin to nine parts copper. Stir with a green stick and keep the charcoal over the melt.",
+        "Close the two mould halves with their marks lined up, bind them tight with cord, press wet clay along the seam, and stand the mould upright with the pouring cup on top.",
+        "Lift the crucible out with the two green sticks, push back the scum, and pour in one steady stream into the cup until it is full.",
+        "Let the mould cool until the metal is no longer glowing, then a while longer.",
+        "Open the mould, break off the stub of metal from the cup, hammer the blade edge cold to harden it, and grind it sharp on the whetstone."
+      ],
+      "physics": {
+        "copperMelts_C": 1085,
+        "tinMelts_C": 232,
+        "bronzeRecipe": "10% tin by weight (1 tin : 9 copper), the usual Bronze Age ratio",
+        "bronze10pcLiquidus_C": 1000,
+        "bronze10pcSolidus_C": 830,
+        "pourTemp_C": "about 1100",
+        "meltTime_min": "20-25 for the copper charge",
+        "density_g_cm3": {
+          "copper": 8.96,
+          "bronze": "about 8.8"
+        },
+        "axeVolume_cm3": "about 45-65 for a 400-575 g axe (calc)",
+        "hardness_HV": {
+          "cast bronze": "about 100",
+          "cold-hammered bronze edge": "up to about 170"
+        },
+        "tinRule": "Less tin: softer, easier to cast badly. About 10%: hard and tough. Much over about 15%: hard but brittle (medium; not re-verified)",
+        "rule": "The metal fills the mould only if it is above about 1000 C when it reaches the mould and the mould is hot and dry. It is solid below about 830 C."
+      },
+      "working": "The pour glows orange-yellow and the cup fills with a skin forming on top. After cooling the halves open to show a dull golden-brown axe with a thin fin along the seam and a stub where the cup was. Hammering makes the edge ring and brightens it; grinding makes it shine.",
+      "failures": [
+        {
+          "cause": "Metal too cool, or poured too slowly, or the mould cold",
+          "looks": "Misrun: the blade end is missing or rounded; or a cold shut: a seam line where two streams met and did not fuse",
+          "why": "The metal froze before filling the hollow (Getty: cold shut from premature cooling)"
+        },
+        {
+          "cause": "Damp mould",
+          "looks": "Metal spits and boils out of the cup; the axe is full of holes",
+          "why": "Water turns to steam; trapped gas makes porosity"
+        },
+        {
+          "cause": "Halves not lined up",
+          "looks": "A stepped axe, one face shifted against the other, with a thick fin",
+          "why": "The two hollows do not match"
+        },
+        {
+          "cause": "Binding loose or seam not sealed",
+          "looks": "Bronze squirts out of the side; the axe comes out thin and short",
+          "why": "Metal escapes through the gap"
+        },
+        {
+          "cause": "Melt left uncovered or held too long",
+          "looks": "Thick grey-green scum on the melt; the axe comes out softer",
+          "why": "Tin and copper burn off to oxides, so the bronze ends up with less tin"
+        },
+        {
+          "cause": "Far too much tin",
+          "looks": "A pale, very hard axe whose edge chips on first use",
+          "why": "High-tin bronze is brittle"
+        },
+        {
+          "cause": "Crucible cold or cracked",
+          "looks": "The crucible splits and the metal runs into the hearth",
+          "why": "Fast heating cracks clay; seen in the experiments"
+        },
+        {
+          "cause": "Edge left unhammered",
+          "looks": "The edge dents and folds on the first hard chop",
+          "why": "As-cast bronze is about 100 HV; hammering raises it to about 170 HV"
+        }
+      ],
+      "card": {
+        "who": "unknown",
+        "when": "Tin bronze in wide use by about 2000 BC; this axe about 1500 BC",
+        "where": "The Near East, the Aegean, Egypt and Europe, Britain among them (from about 2200 BC), with copper from mines such as the Great Orme in north Wales and tin from Cornwall and Devon",
+        "why": "Bronze is harder than copper and melts lower, so it casts well and holds an edge",
+        "text": "Adding about one part tin to nine of copper makes bronze, harder than copper and easier to cast. Copper was common, but tin was found in only a few places, so most smiths depended on long trade routes; Britain had its own, in Cornwall and Devon. Axes were poured into two-piece stone moulds, then their edges were hammered hard and ground sharp. The ship wrecked at Uluburun about 1320 BC carried about 10 tonnes of copper and 1 tonne of tin: the same 10-to-1 recipe."
+      },
+      "certainty": "high for temperatures, ratio and method; medium for mould sizes and the high-tin brittleness rule",
+      "sources": [
+        "Getty, Bronze Guidelines Visual Atlas fig. 132 (10% tin bronze melts fully about 1000 C, solid about 830 C): https://www.getty.edu/publications/bronze-guidelines/visual-atlas/132/",
+        "Wieland Concast C90700 (89Cu-11Sn) liquidus 999 C, solidus 831 C: https://www.concast.com/c90700.php",
+        "Getty, Bronze Guidelines vol. 1 ch. 3 (porosity, cold shut, shrinkage): https://www.getty.edu/publications/bronze-guidelines/vol-1/3/",
+        "Jochum Zimmerman, Kunzler Wagner and Osimitz 2012, EXARC Journal 2012/3 (10% tin added about 5 min before casting, pour about 1100 C, soapstone mould oiled and dried, copper melted in 20-25 min): https://exarc.net/ark:/88735/10076",
+        "Rose et al. 2021, EXARC (crucible size, spalling, spills): https://exarc.net/ark:/88735/10601",
+        "Museum Wales, Middle Bronze Age palstaves (149.8 mm, 392.9 g; others 149-172 mm, 277-574 g): https://museum.wales/collections/online/object/d2272cc8-f806-314d-b5fc-8785f8fd6fe5",
+        "Encyclopedia.com, 'The Significance of Bronze' (cast about 100 HV, cold-worked about 170 HV): https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/significance-bronze",
+        "RSC periodic table, copper 1084.62 C, density 8.96: https://periodic-table.rsc.org/element/29/copper",
+        "Turning Points: docs/research/bronze-age/how-it-worked.md sections 1-2 (bronze about a tenth tin; Uluburun 10 t copper, 1 t tin; tin sources)"
+      ]
+    },
+    {
+      "id": "shaduf",
+      "room": "nile",
+      "guided": true,
+      "name": "Shaduf (swing-beam water lift)",
+      "parts": [
+        {
+          "id": "post-left",
+          "name": "Upright, left",
+          "material": "mud-brick pillar or forked timber post",
+          "size": "about 1.5-2 m high (est)",
+          "mass": "fixed",
+          "joins": [
+            "crossbar:socket",
+            "ground:socket"
+          ]
+        },
+        {
+          "id": "post-right",
+          "name": "Upright, right",
+          "material": "mud-brick pillar or forked timber post",
+          "size": "about 1.5-2 m high (est)",
+          "mass": "fixed",
+          "joins": [
+            "crossbar:socket",
+            "ground:socket"
+          ]
+        },
+        {
+          "id": "crossbar",
+          "name": "Crossbar (pivot)",
+          "material": "timber",
+          "size": "about 1 m long, 8-10 cm thick (est)",
+          "mass": "5 kg (est)",
+          "joins": [
+            "post-left:socket",
+            "post-right:socket",
+            "beam:hinge (lashed so the beam can swing)"
+          ]
+        },
+        {
+          "id": "beam",
+          "name": "Swing beam",
+          "material": "a straight pole of local wood",
+          "size": "about 4 m long (est); pivot one-fifth of the way from the counterweight end",
+          "mass": "15-20 kg (est)",
+          "joins": [
+            "crossbar:hinge",
+            "counterweight:lashing",
+            "bucket-rope:lashing"
+          ]
+        },
+        {
+          "id": "counterweight",
+          "name": "Counterweight",
+          "material": "a lump of dried Nile mud or a stone",
+          "size": "about 30 cm across (est)",
+          "mass": "about 30-40 kg (calc for a 15 L bucket)",
+          "joins": [
+            "beam:lashing (short end)"
+          ]
+        },
+        {
+          "id": "bucket-rope",
+          "name": "Bucket rope or pole",
+          "material": "palm-fibre rope or a thin pole",
+          "size": "long enough to reach the water at the bottom of the swing, 2-3 m (est)",
+          "mass": "1 kg",
+          "joins": [
+            "beam:lashing (long end)",
+            "bucket:lashing"
+          ]
+        },
+        {
+          "id": "bucket",
+          "name": "Bucket",
+          "material": "leather bag or pitched basket",
+          "size": "about 15 L (est)",
+          "mass": "2 kg empty",
+          "joins": [
+            "bucket-rope:lashing"
+          ]
+        },
+        {
+          "id": "channel",
+          "name": "Head channel",
+          "material": "mud channel on the bank top",
+          "size": "about 30 cm wide (est)",
+          "mass": "fixed",
+          "joins": []
+        }
+      ],
+      "steps": [
+        "Set up the two uprights on the bank, a metre apart, close to the water's edge.",
+        "Lay the crossbar across their tops.",
+        "Lash the swing beam to the crossbar one-fifth of the way along it, so the long end reaches out over the water.",
+        "Tie the counterweight to the short end.",
+        "Hang the bucket from the long end on its rope or pole.",
+        "Cut the head channel along the bank top so the bucket can be emptied into it.",
+        "Pull the bucket down into the water, let the counterweight swing it up full, then tip it into the channel."
+      ],
+      "physics": {
+        "leverRatio": "4 : 1 (pivot at one-fifth of the length)",
+        "example_calc": "4 m beam: counterweight arm 0.8 m, bucket arm 3.2 m. Bucket 2 kg + 15 kg water. Best balance holds the bucket plus half its water: (2 + 7.5) x 4 = 38 kg of counterweight (calc, ignoring the beam's own weight). The worker then pushes down with about 7.5 kg-force on the empty bucket and lifts with about 7.5 kg-force on the full one.",
+        "liftHeight_m": "1-3 typical on the Nile; up to about 6 measured in modern use",
+        "output_L_per_min": "39-130 for one man over lifts of 1.8-6.2 m (modern field study, Chad)",
+        "rule": "Several shadufs in steps can lift water higher, each emptying into a basin for the next."
+      },
+      "working": "The beam see-saws on its crossbar. The worker pulls the bucket down into the river, the mud counterweight sinks and swings the full bucket up and round, and water splashes into the channel and runs off to the fields.",
+      "failures": [
+        {
+          "cause": "Pivot near the middle of the beam",
+          "looks": "The bucket barely rises; the worker hauls nearly all the water's weight",
+          "why": "With a 1:1 lever the counterweight gains nothing"
+        },
+        {
+          "cause": "Counterweight too heavy",
+          "looks": "The worker cannot pull the empty bucket down into the water",
+          "why": "The counterweight's turning effect beats the worker's pull"
+        },
+        {
+          "cause": "Counterweight too light or missing",
+          "looks": "The full bucket sinks back; the worker must lift it all",
+          "why": "Nothing balances the water"
+        },
+        {
+          "cause": "Rope too short for the river level",
+          "looks": "The bucket swings above the water and comes up empty",
+          "why": "It cannot reach the water at the bottom of its swing"
+        },
+        {
+          "cause": "Uprights not set firm",
+          "looks": "The frame leans and topples when loaded",
+          "why": "The swinging load pushes the posts sideways"
+        }
+      ],
+      "card": {
+        "who": "unknown",
+        "when": "Mesopotamia by about 2200 BC (cylinder seal); in Egypt by the mid-2nd millennium BC, clearly painted about 1250 BC",
+        "where": "Mesopotamia, then Egypt",
+        "why": "One person could water a garden or field by hand all day",
+        "text": "The shaduf is a long pole on a pivot with a weight at the short end and a bucket at the long end. The weight does the hard work of lifting the full bucket. It reached Egypt from the east, probably around the middle of the 2nd millennium BC, and a painting in the tomb of the sculptor Ipuy at Thebes, about 1250 BC, shows one watering a garden. It is still used beside the Nile today."
+      },
+      "certainty": "high for how it works; medium for dates in Egypt; low for sizes (estimates)",
+      "sources": [
+        "Wikipedia 'Shadoof' (pivot about one-fifth from one end; 1-6 m range; 39-130 L/min over 1.8-6.2 m, citing Mirti et al. 1999, Applied Engineering in Agriculture 15(3) 225-231; seal about 2200 BC): https://en.wikipedia.org/wiki/Shadoof",
+        "Metropolitan Museum facsimile 'Egyptian shadoof in Apuy's House and Garden', tomb of Ipuy, Thebes, about 1250 BC (via Science Museum Group record): https://collection.sciencemuseumgroup.org.uk/objects/co61380/plate-representing-ancient-egyptian-shaduf-plate",
+        "FAO Irrigation and Drainage Paper 43, Water Lifting Devices, section 3 (shaduf head 1-4 m, shadufs in stages): http://www.fao.org/4/ah810e/AH810E05.htm",
+        "Moreno Garcia and Nenci on dating, via search summary (introduced about the middle of the 2nd millennium; earliest convincing Egyptian depiction 19th dynasty)"
+      ]
+    },
+    {
+      "id": "nilometer",
+      "room": "nile",
+      "guided": true,
+      "name": "Nilometer (flood gauge)",
+      "parts": [
+        {
+          "id": "stair",
+          "name": "Stone stair",
+          "material": "cut sandstone or granite blocks",
+          "size": "steps about 25 cm high (est), running from above flood level down below low water",
+          "mass": "masonry",
+          "joins": [
+            "wall:rest-on",
+            "riverbank:socket"
+          ]
+        },
+        {
+          "id": "wall",
+          "name": "Side wall",
+          "material": "dressed stone, close-fitting",
+          "size": "as tall as the stair's drop, 8-10 m (est)",
+          "mass": "masonry",
+          "joins": [
+            "stair:rest-on",
+            "scale:peg (carved in)"
+          ]
+        },
+        {
+          "id": "scale",
+          "name": "Cubit scale",
+          "material": "marks cut into the wall",
+          "size": "lines one royal cubit (about 52.4 cm) apart, each divided into 7 palms of 4 fingers",
+          "mass": "-",
+          "joins": [
+            "wall:peg"
+          ]
+        },
+        {
+          "id": "inlet",
+          "name": "River inlet (well type)",
+          "material": "stone channel",
+          "size": "about 30-50 cm wide (est)",
+          "mass": "masonry",
+          "joins": [
+            "wall:socket"
+          ]
+        },
+        {
+          "id": "cubit-rod",
+          "name": "Cubit rod",
+          "material": "wood",
+          "size": "52.4 cm, marked in palms and fingers",
+          "mass": "0.3 kg",
+          "joins": []
+        }
+      ],
+      "steps": [
+        "Cut a stair down the bank from above the highest flood to below the lowest water.",
+        "Build the side wall of close-fitting stones beside it.",
+        "Set the mark for zero at low water, then measure up the wall with the cubit rod and cut a line every cubit, with palm marks between.",
+        "If you build a well instead of an open stair, cut a channel so the river can flow in at the bottom.",
+        "Through the summer, go down each day and read where the water stands, and write it down."
+      ],
+      "physics": {
+        "cubit_cm": "52.3-52.9 (royal cubit); 1 cubit = 7 palms = 28 fingers",
+        "principle": "Connected water finds the same level, so the water in the well stands at the river's height",
+        "floodSeason": "Rising from about June, highest about August-September (Egypt)",
+        "plinyLadder_cubits": {
+          "12": "famine",
+          "13": "still hungry",
+          "14": "cheerfulness",
+          "15": "safety",
+          "16": "delight"
+        },
+        "sixteenCubits_m": "about 8.4 (calc)",
+        "warning": "A gauge in the south saw the flood weeks before the Delta; the crest took about a week from Aswan to Cairo"
+      },
+      "working": "Over weeks the brown water climbs the stair a step at a time, covering mark after mark. The player reads the height in cubits against the scale and sees what it means for the harvest.",
+      "failures": [
+        {
+          "cause": "Inlet channel silted up (well type)",
+          "looks": "The water in the well lags behind or stays put while the river rises outside",
+          "why": "Water cannot flow in to match the river"
+        },
+        {
+          "cause": "Zero mark not tied to a fixed point, or marks cut on loose blocks",
+          "looks": "Readings jump about from year to year",
+          "why": "The scale itself has moved"
+        },
+        {
+          "cause": "Scale too short",
+          "looks": "A big flood runs over the top mark",
+          "why": "The gauge cannot show the highest rise"
+        },
+        {
+          "cause": "Uneven spacing of marks",
+          "looks": "Readings disagree with another gauge",
+          "why": "The cubits on the wall are not true cubits"
+        }
+      ],
+      "card": {
+        "who": "unknown; the crown's officials kept the readings",
+        "when": "Flood heights recorded from about 3000 BC (Palermo Stone); the Elephantine stair carries 17th-dynasty inscriptions, about 1600-1550 BC",
+        "where": "Elephantine at Aswan, Semna in Nubia, and later Roda at Cairo",
+        "why": "The height of the flood decided the harvest, and so the year's taxes",
+        "text": "A nilometer was a stair, well or column marked in cubits that showed how high the Nile had risen. Readings far up the river warned of a poor or dangerous flood weeks before it reached the north. Officials used them to plan for hunger and to set taxes: a good flood meant a big harvest. The Roman writer Pliny said twelve cubits meant famine and sixteen meant delight."
+      },
+      "certainty": "high for the principle, cubit and use; medium for stair details; the step count at Elephantine is disputed (90, 52 or about 40)",
+      "sources": [
+        "Turning Points: docs/research/nile/how-it-worked.md sections 1-2 (Strabo 17.1.48, Pliny NH 5.58, Elephantine, Semna, Roda, cubit, warning time) and docs/research/nile/how-verification.md rows 20, 22, 25",
+        "Strabo 17.1.48, Loeb tr. Jones, on LacusCurtius (as read and checked in Turning Points)",
+        "Pliny, Natural History 5.58, Bostock and Riley on Perseus",
+        "Wikipedia 'Nilometer', 'Elephantine', 'Cubit'"
+      ]
+    },
+    {
+      "id": "block-sledge-ramp",
+      "room": "nile",
+      "guided": true,
+      "name": "Moving a stone block: levers, sledge, wet track and ramp",
+      "parts": [
+        {
+          "id": "block",
+          "name": "Limestone block",
+          "material": "limestone",
+          "size": "1.2 x 0.8 x 0.65 m (est)",
+          "mass": "about 1.5 t (calc at 2.4-2.6 t per cubic metre)",
+          "joins": [
+            "sledge:lashing",
+            "lever:rest-on (lever tip under one edge)"
+          ]
+        },
+        {
+          "id": "lever",
+          "name": "Levers (two)",
+          "material": "hard wood poles",
+          "size": "2-2.5 m long (est)",
+          "mass": "10-15 kg each (est)",
+          "joins": [
+            "fulcrum:hinge (rests on it)",
+            "block:rest-on"
+          ]
+        },
+        {
+          "id": "fulcrum",
+          "name": "Fulcrum block",
+          "material": "timber offcut or stone",
+          "size": "20-30 cm (est)",
+          "mass": "10 kg",
+          "joins": [
+            "lever:hinge"
+          ]
+        },
+        {
+          "id": "sledge",
+          "name": "Sledge",
+          "material": "two hard-wood runners joined by crosspieces, pegged and lashed",
+          "size": "about 2 m long, 1 m wide (est)",
+          "mass": "60-100 kg (est)",
+          "joins": [
+            "block:lashing",
+            "haul-ropes:lashing",
+            "track:slider"
+          ]
+        },
+        {
+          "id": "haul-ropes",
+          "name": "Hauling ropes",
+          "material": "palm fibre or grass rope",
+          "size": "3-5 cm thick, 20-30 m (est)",
+          "mass": "10-20 kg (est)",
+          "joins": [
+            "sledge:lashing"
+          ]
+        },
+        {
+          "id": "track",
+          "name": "Track",
+          "material": "sand, or packed earth with timber sleepers",
+          "size": "about 1.5 m wide (est)",
+          "mass": "fixed",
+          "joins": [
+            "sledge:slider"
+          ]
+        },
+        {
+          "id": "water-jar",
+          "name": "Water jar",
+          "material": "pottery",
+          "size": "about 10-20 L (est)",
+          "mass": "up to 20 kg full",
+          "joins": []
+        },
+        {
+          "id": "ramp",
+          "name": "Ramp",
+          "material": "mud brick, rubble and packed earth",
+          "size": "slope 1 in 10 to 1 in 5 (10-20%)",
+          "mass": "fixed",
+          "joins": [
+            "track:rest-on"
+          ]
+        }
+      ],
+      "steps": [
+        "Push a lever tip under one edge of the block, set the fulcrum close behind it, and press down to tip the edge up.",
+        "Slip a wedge or a runner end under the raised edge; work round the block, lever by lever, until it sits on the sledge.",
+        "Lash the block to the sledge so it cannot slide off.",
+        "Tie the hauling ropes to the front of the sledge and line up the haulers.",
+        "Send one worker ahead to pour water on the sand in front of the runners: dampen it, do not flood it.",
+        "Haul together on a call. Keep wetting the track ahead.",
+        "At the ramp, add more haulers, since the slope adds the block's weight to the pull."
+      ],
+      "physics": {
+        "density_t_per_m3": "limestone about 2.4-2.6",
+        "leverRatio_example": "2.2 m lever, fulcrum 0.2 m from the tip: 10 : 1 (calc). Tipping one edge of a 1.5 t block takes about half its weight at that edge, 750 kg-force, so about 75 kg-force on the lever: one or two workers.",
+        "frictionDrySand_mu": "about 0.5-0.6 (est from the 2014 study's graph; not re-read)",
+        "frictionWetSand_mu": "about half the dry value at 2-5% water by volume",
+        "frictionTooWet": "above about 5% water friction rises again; at 10% it can be worse than dry",
+        "pullPerHauler_N": "about 500 sustained (50 kg-force; est used by modern writers)",
+        "rampPull": "F = m x g x (sin(angle) + mu x cos(angle))",
+        "example_calc": {
+          "1.5 t, level, dry sand (mu 0.5)": "7.4 kN, about 15 haulers",
+          "1.5 t, level, wet sand (mu 0.25)": "3.7 kN, about 8 haulers",
+          "1.5 t, 10% ramp, wet": "5.1 kN, about 11 haulers",
+          "1.5 t, 20% ramp, wet": "6.5 kN, about 13 haulers"
+        },
+        "historicCheck": "Djehutihotep's colossus, about 58 t, pulled by 172 men (calc: about 0.34 t per man)"
+      },
+      "working": "The block tips up on the lever and settles onto the sledge. The haulers lean into the ropes, the runners hiss over the dark, damp sand where the water was poured, and the sledge creeps forward and up the ramp.",
+      "failures": [
+        {
+          "cause": "Track left dry",
+          "looks": "The sledge ploughs a heap of sand in front of its runners and stops; twice the haulers are needed",
+          "why": "Dry sand gives way and piles up; damp sand is about twice as stiff"
+        },
+        {
+          "cause": "Track flooded",
+          "looks": "The runners sink into mud and the sledge sticks worse than on dry sand",
+          "why": "Too much water makes the sand soft again"
+        },
+        {
+          "cause": "Block not lashed or off-centre",
+          "looks": "The block slides or tips off the sledge on the ramp",
+          "why": "On a slope the load pulls backward and sideways"
+        },
+        {
+          "cause": "Fulcrum too far from the block",
+          "looks": "The workers hang on the lever and the block does not lift",
+          "why": "A short load arm is what gives the lever its advantage"
+        },
+        {
+          "cause": "Ramp too steep for the crew",
+          "looks": "The sledge stops and slides back down",
+          "why": "The slope adds m x g x sin(angle) to the pull"
+        },
+        {
+          "cause": "Sledge without crosspieces",
+          "looks": "The runners splay apart and the sledge racks",
+          "why": "The frame needs bracing under the load"
+        }
+      ],
+      "card": {
+        "who": "unknown; teams of workers under overseers",
+        "when": "Ramps and sledges from the Old Kingdom (before 2500 BC); the wet-sand painting about 1900 BC",
+        "where": "Quarries and building sites along the Nile: Hatnub, Giza, Deir el-Bersha",
+        "why": "Without wheels on soft ground, this was how Egypt moved stone for pyramids, temples and statues",
+        "text": "Egyptian builders levered blocks onto wooden sledges and hauled them with ropes. In the tomb of the governor Djehutihotep, about 1900 BC, 172 men pull a colossal statue of about 58 tonnes while one man pours water on the sand in front of it. In 2014 physicists showed that the right amount of water halves the pull needed. Ramps carried the blocks upward; one at the Hatnub quarry, over 4,500 years old, climbs at 20% or more."
+      },
+      "certainty": "high for the sledge, wet sand effect and Djehutihotep figures; medium for ramp slopes and lever use; low for the dry-sand coefficient value (est)",
+      "sources": [
+        "Fall et al. 2014, 'Sliding Friction on Wet and Dry Sand', Physical Review Letters 112, 175502; University of Amsterdam release: https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html",
+        "Physics World, 'Did slippery sand help Egyptians build the pyramids?' (coefficient nearly halved at about 5% water; 10% worse than dry): https://physicsworld.com/a/did-slippery-sand-help-egyptians-build-the-pyramids/",
+        "phys.org report (wet sand about twice as stiff; halves the pull): https://phys.org/news/2014-04-ancient-egyptians-pyramid-stones-sand.amp",
+        "Wikipedia 'Djehutihotep' (colossus about 6.8 m, about 58 t, 172 workers, water poured; about 1900 BC): https://en.wikipedia.org/wiki/Djehutihotep",
+        "Archaeology magazine on the Hatnub ramp, IFAO and Liverpool, 2018: https://archaeology.org/news/2018/10/31/181031-egypt-quarry-ramp/",
+        "Live Science on Hatnub (20% slope, Gourdon): https://www.livescience.com/63978-great-pyramid-ramp-discovered.html"
+      ]
+    },
+    {
+      "id": "archimedes-screw",
+      "room": "greek-roman",
+      "guided": true,
+      "name": "Archimedes' screw (Vitruvius' water screw)",
+      "parts": [
+        {
+          "id": "core",
+          "name": "Core beam",
+          "material": "a straight timber, rounded",
+          "size": "length L; thickness in digits equal to the length in feet, i.e. diameter L/16. Example: 16 Roman feet (4.7 m) long, 1 foot (0.30 m) thick",
+          "mass": "about 200 kg for the example (calc, pine about 0.5 t/m3)",
+          "joins": [
+            "blades:lashing (nailed and pitched)",
+            "pivot-top:axle",
+            "pivot-bottom:axle"
+          ]
+        },
+        {
+          "id": "blades",
+          "name": "Eight helical blades",
+          "material": "thin willow or withy laths smeared with pitch, built up in layers",
+          "size": "built out until the whole is L/8 across (example: 2 ft, 0.59 m)",
+          "mass": "about 60 kg (est)",
+          "joins": [
+            "core:lashing",
+            "casing:lashing"
+          ]
+        },
+        {
+          "id": "casing",
+          "name": "Casing",
+          "material": "planks pitched inside and out, bound with iron hoops",
+          "size": "outer diameter about L/8 plus plank thickness",
+          "mass": "about 150 kg (est)",
+          "joins": [
+            "blades:lashing",
+            "hoops:lashing",
+            "treads:peg"
+          ]
+        },
+        {
+          "id": "hoops",
+          "name": "Iron hoops",
+          "material": "wrought iron",
+          "size": "several along the casing",
+          "mass": "2-3 kg each (est)",
+          "joins": [
+            "casing:lashing"
+          ]
+        },
+        {
+          "id": "pivot-top",
+          "name": "Upper pivot and bearing",
+          "material": "iron pin in a timber or stone bearing",
+          "size": "pin about 5 cm (est)",
+          "mass": "3 kg",
+          "joins": [
+            "core:axle",
+            "frame:socket"
+          ]
+        },
+        {
+          "id": "pivot-bottom",
+          "name": "Lower pivot and bearing",
+          "material": "iron pin in a timber or stone bearing",
+          "size": "pin about 5 cm (est)",
+          "mass": "3 kg",
+          "joins": [
+            "core:axle",
+            "frame:socket"
+          ]
+        },
+        {
+          "id": "frame",
+          "name": "Support frame",
+          "material": "timber posts",
+          "size": "holds the upper end at 3/5 of the length above the lower end",
+          "mass": "fixed",
+          "joins": [
+            "pivot-top:socket",
+            "pivot-bottom:socket"
+          ]
+        },
+        {
+          "id": "treads",
+          "name": "Treads",
+          "material": "wooden cleats on the outside of the casing",
+          "size": "a few cm high (est)",
+          "mass": "small",
+          "joins": [
+            "casing:peg"
+          ]
+        }
+      ],
+      "steps": [
+        "Round the core beam and mark each end into eight equal parts.",
+        "Mark lines along its length at spacings of one-eighth of its circumference, making a grid.",
+        "Nail a pitched willow lath from one grid point to the next diagonally, so it winds once round the beam in a length equal to its circumference. Lay eight such laths side by side.",
+        "Build each lath up with more layers until the whole is one-eighth of the length across.",
+        "Close it in with pitched planks and bind them with iron hoops.",
+        "Fit iron pivots in both ends.",
+        "Set it on its bearings sloping so the top is raised three-fifths of the length (the 3-4-5 triangle, about 37 degrees), with the lower mouth in the water.",
+        "Tread the cleats on the casing to turn it, so the blades scoop water at the bottom and spill it out at the top."
+      ],
+      "physics": {
+        "proportions": "Core diameter L/16; outer diameter L/8 (core-to-outer radius 0.5); eight blades",
+        "pitch": "Each blade winds once round in a length equal to the core's circumference: pitch = pi x L/16 (calc). Example 16 ft screw: 0.93 m. Blades about 11.6 cm apart along the axis (calc); for a 1 ft case about 5.9 cm (Landels)",
+        "inclination": "3-4-5 triangle: sin(angle) = 3/5, angle 36.9 degrees",
+        "lift": "3/5 of the length (example: about 2.8 m for a 4.7 m screw) (calc)",
+        "stopAngle": "Above about 45 degrees (the blade angle at the core) water runs back and the screw lifts nothing (Landels)",
+        "power": "One man treading about 0.1 hp (75 W) sustained",
+        "efficiency": "40-50% realistic",
+        "flow_check": "Q = efficiency x power / (1000 x 9.81 x lift). One man, 50%, 1.2 m lift: about 3 L/s, 190 L/min (calc); Landels estimates 35-50 gallons a minute for an 8 ft x 1 ft screw lifting 4 ft",
+        "how": "Water sits in pockets below the axis between blades; each turn moves every pocket up one pitch. Turned the wrong way, it carries water down."
+      },
+      "working": "As the casing turns under the treader's feet, water slops into the lower mouth, and after a few turns a steady gush pours out of the top into the channel.",
+      "failures": [
+        {
+          "cause": "Set too steep (more than about 45 degrees)",
+          "looks": "The screw turns but water just sloshes and runs back out of the bottom",
+          "why": "The pockets tip over and spill into the one below"
+        },
+        {
+          "cause": "Set too shallow",
+          "looks": "Plenty of water, but it barely rises above the source",
+          "why": "Lift is length x sin(angle)"
+        },
+        {
+          "cause": "Lower mouth not in the water",
+          "looks": "Turns dry; nothing comes out",
+          "why": "The pockets never fill"
+        },
+        {
+          "cause": "Turned backwards",
+          "looks": "Water is carried down and out of the bottom",
+          "why": "The helix screws the other way"
+        },
+        {
+          "cause": "Gaps not pitched",
+          "looks": "Water drips and sprays from the casing; weak flow at the top",
+          "why": "Leaks between pockets"
+        },
+        {
+          "cause": "No pivots or a jammed bearing",
+          "looks": "The screw will not turn, or squeals and stops",
+          "why": "It has nothing to turn on"
+        }
+      ],
+      "card": {
+        "who": "Credited to Archimedes of Syracuse (about 287-212 BC); some scholars think he found it already in use in Egypt",
+        "when": "First mentioned about 250-220 BC; described by Vitruvius about 25 BC",
+        "where": "Egypt (the Delta), Sicily, and Roman mines in Spain",
+        "why": "A cheap, steady way to lift water for irrigation and to drain mines",
+        "text": "The water screw is a wooden spiral inside a tube, set at a slant. As it turns, water trapped between the blades climbs to the top. The Greek historian Diodorus says the people of the Nile Delta watered their fields with a machine 'invented by Archimedes of Syracuse' and named for its shape. The Romans set screws in rows to drain deep mines in Spain, each lifting water to the next."
+      },
+      "certainty": "high for Vitruvius' design and angle; medium for the inventor and output; low for masses (est)",
+      "sources": [
+        "Vitruvius 10.6, tr. Gwilt, LacusCurtius (English): https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/10*.html ; Latin: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Vitruvius/10*.html",
+        "Diodorus 1.34.2, Loeb tr. Oldfather, LacusCurtius: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/1B*.html",
+        "J. G. Landels, Engineering in the Ancient World (1978), ch. 3, Internet Archive text: https://archive.org/stream/bub_gb_l9qBdzRz6SgC/bub_gb_l9qBdzRz6SgC_djvu.txt",
+        "Rorres 2000, 'The Turn of the Screw: Optimal Design of an Archimedes Screw', J. Hydraulic Engineering: https://math.nyu.edu/Archimedes/Screw/optimal/optimal.html",
+        "Wikipedia 'Archimedes' screw' (Oleson 1984; Dalley and Oleson 2003; Posidonius on Spanish mines): https://en.wikipedia.org/wiki/Archimedes%27_screw",
+        "Fortes-Garrido et al., 'Comparative Analysis of Water Extraction Mechanism in Roman Mines', Foundations of Science (screws in rows, Sotiel Coronada), via search summary"
+      ]
+    },
+    {
+      "id": "treadwheel-crane",
+      "room": "greek-roman",
+      "guided": true,
+      "name": "Roman treadwheel crane with compound pulleys (polyspastos)",
+      "parts": [
+        {
+          "id": "legs",
+          "name": "Two legs (sheer-legs)",
+          "material": "timber",
+          "size": "about 10 m long (Bonn reconstruction 10.4 m high), 25-30 cm thick (est)",
+          "mass": "about 300 kg each (est)",
+          "joins": [
+            "legs:peg (pinned together at the top)",
+            "guys:lashing",
+            "upper-block:lashing",
+            "axle:axle (bearings near the feet)"
+          ]
+        },
+        {
+          "id": "guys",
+          "name": "Guy ropes",
+          "material": "hemp rope",
+          "size": "staked out front and back",
+          "mass": "-",
+          "joins": [
+            "legs:lashing",
+            "ground:peg"
+          ]
+        },
+        {
+          "id": "upper-block",
+          "name": "Upper pulley block",
+          "material": "timber block with wooden sheaves on iron or bronze pins",
+          "size": "sheaves 20-30 cm (est)",
+          "mass": "30-50 kg (est)",
+          "joins": [
+            "legs:lashing",
+            "rope:rope-over-pulley"
+          ]
+        },
+        {
+          "id": "lower-block",
+          "name": "Lower pulley block",
+          "material": "as upper",
+          "size": "as upper",
+          "mass": "30-50 kg (est)",
+          "joins": [
+            "rope:rope-over-pulley",
+            "tongs:peg"
+          ]
+        },
+        {
+          "id": "rope",
+          "name": "Hoisting rope",
+          "material": "hemp",
+          "size": "3-4 cm (est)",
+          "mass": "-",
+          "joins": [
+            "upper-block:rope-over-pulley",
+            "lower-block:rope-over-pulley",
+            "axle:rope-wound"
+          ]
+        },
+        {
+          "id": "axle",
+          "name": "Winding axle",
+          "material": "timber with iron gudgeons",
+          "size": "drum about 30 cm across (est)",
+          "mass": "80 kg (est)",
+          "joins": [
+            "legs:axle",
+            "treadwheel:peg (fixed on the axle)",
+            "rope:rope-wound"
+          ]
+        },
+        {
+          "id": "treadwheel",
+          "name": "Treadwheel (tympanum)",
+          "material": "timber, spokes and a slatted floor",
+          "size": "about 4 m across (est), wide enough for two men side by side",
+          "mass": "about 400 kg (est)",
+          "joins": [
+            "axle:peg"
+          ]
+        },
+        {
+          "id": "tongs",
+          "name": "Iron tongs or lewis",
+          "material": "wrought iron",
+          "size": "jaws fit holes cut in the block",
+          "mass": "10-20 kg",
+          "joins": [
+            "lower-block:peg",
+            "stone:peg (in the holes)"
+          ]
+        },
+        {
+          "id": "stone",
+          "name": "Stone block",
+          "material": "limestone or marble",
+          "size": "about 1.6 x 0.8 x 0.8 m (est)",
+          "mass": "about 2.5 t (calc)",
+          "joins": [
+            "tongs:peg"
+          ]
+        }
+      ],
+      "steps": [
+        "Lay the two legs on the ground, pin them together at the top and spread their feet apart.",
+        "Lash the upper pulley block to the top and tie the guy ropes on.",
+        "Raise the frame and stake the guys out front and back so it leans a little over the work.",
+        "Mount the winding axle in bearings between the legs near their feet, and fix the treadwheel on it.",
+        "Thread the rope from the axle up over the upper block's sheaves and down round the lower block's sheaves in turn, and tie off the end.",
+        "Hook the iron tongs or lewis to the lower block and fit them into the holes in the stone.",
+        "Send two men into the wheel to walk it round; the rope winds on the axle and the stone rises.",
+        "To lower, walk the wheel back slowly. Never jump out with a load hanging."
+      ],
+      "physics": {
+        "pulleyMA": "Equal to the number of rope falls holding the lower block: trispastos 3, pentaspastos 5; polyspastos uses three ropes and blocks of three ranks for more",
+        "wheelAxleRatio": "R / r, example 2.0 m / 0.15 m = 13.3 (calc)",
+        "treaderForce": "about a body weight, 700 N, greatest when treading level with the axle (Landels)",
+        "idealLift_example": "2 men x 700 N x 13.3 x 5 = 93 kN, about 9.5 t (calc); with about 30% friction losses about 6.5 t (calc)",
+        "commonFigures": "Trispastos with one man at a winch about 150 kg (3 x 50 kg); polyspastos about 3 t with four men at a winch, about 6 t with a treadwheel (est by modern writers)",
+        "speed": "Hook speed = walking speed x (r / R) / MA. Walking 0.5 m/s: about 7.5 mm/s, 10 m in about 22 minutes (calc)",
+        "ropeRule": "MA lets a weaker rope lift more: a rope good for 0.5 t on a five-fall block lifts about 2.5 t (Landels)",
+        "historicLoads": "Parthenon architraves about 9 t; Trajan's Column capital 53.3 t lifted about 34 m (several cranes); Baalbek blocks up to about 60 t"
+      },
+      "working": "Two men walk inside the big wheel like a slow mill. The rope creaks onto the axle, the falls between the blocks shorten, and the stone lifts off the ground and climbs steadily until it hangs level with the wall top.",
+      "failures": [
+        {
+          "cause": "Guy ropes slack or missing",
+          "looks": "The frame leans further as the load rises and topples",
+          "why": "The load pulls the top over"
+        },
+        {
+          "cause": "Too few pulleys for the load",
+          "looks": "The wheel will not turn; the men cannot climb it",
+          "why": "Not enough mechanical advantage"
+        },
+        {
+          "cause": "Rope too thin",
+          "looks": "The rope frays and snaps; the stone drops",
+          "why": "The force in each fall is load / MA"
+        },
+        {
+          "cause": "Tongs not seated in their holes, or the lewis hole cut straight",
+          "looks": "The stone slips out of the grip as it lifts",
+          "why": "The grip needs a shaped hole to bear in"
+        },
+        {
+          "cause": "Treaders stop or step out under load",
+          "looks": "The wheel spins backward and the stone falls",
+          "why": "No brake or ratchet is known on Roman treadwheels: here only the men hold the load"
+        },
+        {
+          "cause": "Rope wound on the wrong side of the axle",
+          "looks": "Walking forward lowers the hook",
+          "why": "The axle winds the other way"
+        }
+      ],
+      "card": {
+        "who": "unknown; Greek builders, then Roman engineers; described by Vitruvius",
+        "when": "Greek cranes from the late 6th century BC; compound pulleys described by about 300 BC; Vitruvius about 25 BC; the Haterii relief late 1st century AD",
+        "where": "Greek and Roman building sites, from Athens to Rome and Baalbek",
+        "why": "A few men could lift several tonnes high onto walls, which made temples and great buildings faster to raise",
+        "text": "Greek builders began using cranes in the late 6th century BC; they left holes in temple blocks for lifting tongs. Ropes run over several pulleys share the load, and a big wheel walked by men turns the axle with great force. The Roman architect Vitruvius described cranes called the trispastos, pentaspastos and polyspastos, after their number of pulleys. A tomb carving of the Haterii family in Rome shows men walking inside such a wheel."
+      },
+      "certainty": "high for the design and pulley rule; medium for lift figures (modern estimates); low for sizes (est)",
+      "sources": [
+        "Vitruvius 10.2, English (Gwilt) and Latin, LacusCurtius: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/10*.html ; https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Vitruvius/10*.html",
+        "Landels, Engineering in the Ancient World, ch. 4 (Parthenon loads, 5:1, rope rule, Haterii, treading): https://archive.org/stream/bub_gb_l9qBdzRz6SgC/bub_gb_l9qBdzRz6SgC_djvu.txt",
+        "Wikipedia 'Crane (machine)' (Coulton 1974; Lancaster 1999; trispastos 150 kg, polyspastos 3,000 / 6,000 kg): https://en.wikipedia.org/wiki/Crane_(machine)",
+        "Wikipedia 'Treadwheel crane' (Bonn reconstruction 10.4 m; Haterii relief): https://en.wikipedia.org/wiki/Treadwheel_crane"
+      ]
+    },
+    {
+      "id": "vitruvian-water-mill",
+      "room": "greek-roman",
+      "guided": true,
+      "name": "Vitruvian water mill (undershot wheel with gearing)",
+      "parts": [
+        {
+          "id": "race",
+          "name": "Mill race",
+          "material": "timber flume or masonry channel",
+          "size": "about 30-60 cm wide (est; Barbegal flumes 30-33 cm)",
+          "mass": "fixed",
+          "joins": [
+            "wheel:slider (water passes under the paddles)"
+          ]
+        },
+        {
+          "id": "wheel",
+          "name": "Undershot paddle wheel",
+          "material": "timber, paddles round the rim",
+          "size": "about 2 m across (est)",
+          "mass": "200-300 kg (est)",
+          "joins": [
+            "shaft:peg (fixed on the shaft)"
+          ]
+        },
+        {
+          "id": "shaft",
+          "name": "Horizontal shaft",
+          "material": "timber with iron gudgeons",
+          "size": "about 3 m long, 25 cm thick (est)",
+          "mass": "100 kg (est)",
+          "joins": [
+            "wheel:peg",
+            "drum:peg",
+            "bearings:axle"
+          ]
+        },
+        {
+          "id": "bearings",
+          "name": "Bearings",
+          "material": "timber or stone blocks",
+          "size": "-",
+          "mass": "fixed",
+          "joins": [
+            "shaft:axle"
+          ]
+        },
+        {
+          "id": "drum",
+          "name": "Toothed drum (vertical)",
+          "material": "timber with peg teeth",
+          "size": "game choice; for example 0.8 m across with 24 pegs (est)",
+          "mass": "40 kg (est)",
+          "joins": [
+            "shaft:peg",
+            "horizontal-wheel:gear-mesh (at right angles)"
+          ]
+        },
+        {
+          "id": "horizontal-wheel",
+          "name": "Horizontal toothed wheel",
+          "material": "timber with peg teeth",
+          "size": "larger than the drum in Vitruvius' text (see doubt); for example 1.2 m with 36 pegs (est)",
+          "mass": "60 kg (est)",
+          "joins": [
+            "drum:gear-mesh",
+            "spindle:peg"
+          ]
+        },
+        {
+          "id": "spindle",
+          "name": "Vertical spindle",
+          "material": "iron-tipped timber",
+          "size": "about 1.5 m (est)",
+          "mass": "30 kg (est)",
+          "joins": [
+            "horizontal-wheel:peg",
+            "runner:socket (dovetailed iron fitting)"
+          ]
+        },
+        {
+          "id": "bedstone",
+          "name": "Bed stone (lower millstone)",
+          "material": "basalt lava",
+          "size": "about 0.7-0.9 m across (est)",
+          "mass": "about 200-300 kg (est)",
+          "joins": [
+            "floor:rest-on"
+          ]
+        },
+        {
+          "id": "runner",
+          "name": "Runner stone (upper millstone)",
+          "material": "basalt lava, with a central eye",
+          "size": "about 0.7-0.9 m across (est)",
+          "mass": "about 200-300 kg (est)",
+          "joins": [
+            "spindle:socket",
+            "bedstone:slider (a thin gap)"
+          ]
+        },
+        {
+          "id": "hopper",
+          "name": "Hopper",
+          "material": "timber",
+          "size": "holds 20-30 kg of grain (est)",
+          "mass": "15 kg",
+          "joins": [
+            "frame:lashing (hung above the runner's eye)"
+          ]
+        }
+      ],
+      "steps": [
+        "Cut the race so the stream runs fast and narrow under where the wheel will hang.",
+        "Set the bearings on either bank and lay the shaft in them.",
+        "Fix the paddle wheel on the shaft so its lower paddles dip into the race.",
+        "Fix the toothed drum on the inner end of the shaft.",
+        "Stand the spindle upright and fix the horizontal toothed wheel on it so its teeth mesh with the drum's at right angles.",
+        "Set the bed stone on the floor around the spindle, then lower the runner stone onto the spindle's iron top with a thin gap between the stones.",
+        "Hang the hopper so grain trickles into the runner's eye.",
+        "Open the sluice and let the water turn the wheel."
+      ],
+      "physics": {
+        "power": "Undershot: P = efficiency x 0.5 x 1000 x A x v^3 (A = wetted paddle area m2, v = stream speed m/s)",
+        "efficiency": "at best about 22% for an undershot wheel; 65-70% for an overshot wheel (Landels)",
+        "example_calc": "A = 0.2 m2, v = 3 m/s: 2.7 kW in the water, about 0.6 kW at the shaft, about 0.8 hp (calc)",
+        "wheelSpeed": "rim speed about 0.4-0.5 of the water's speed (est); example 2 m wheel in 2 m/s water about 8-9 rpm (calc)",
+        "gearRatio": "runner rpm = wheel rpm x (drum teeth / horizontal-wheel teeth). Vitruvius' manuscripts make the horizontal wheel larger (geared down); an editor's emendation makes it smaller (geared up). Later mills geared up about 2.5 : 1 (Landels)",
+        "manEquivalent": "about 0.4 hp at the shaft equals about four men (Landels)",
+        "output_rule": "about 50 kg of grain an hour per horsepower at the stones (est; from a modern test quoted secondhand)",
+        "barbegal": "16 overshot wheels, 2nd century AD; flour estimates differ: 4.5 t a day (older) or 25 t a day (2018 study)"
+      },
+      "working": "The stream slaps the paddles and the wheel turns slowly. Through the gears the big stone turns flat above the other; grain trickles from the hopper into the eye and flour spills from the rim of the stones.",
+      "failures": [
+        {
+          "cause": "Wheel hung too high",
+          "looks": "The paddles skim the water and the wheel barely moves",
+          "why": "Little water strikes the paddles"
+        },
+        {
+          "cause": "Stream too slow",
+          "looks": "The wheel turns empty but stalls once the stones are loaded",
+          "why": "Power goes with the cube of the speed"
+        },
+        {
+          "cause": "Gears not meshed, or their shafts not at right angles",
+          "looks": "The wheel spins, the stones stay still; or the teeth clatter, jump and jam",
+          "why": "Motion is not passed on"
+        },
+        {
+          "cause": "Runner sitting on the bed stone",
+          "looks": "Everything stalls; stone grinds on stone with grit and a burning smell",
+          "why": "No gap, so friction is too great"
+        },
+        {
+          "cause": "Gap too wide",
+          "looks": "Whole grain pours out with the flour",
+          "why": "The grain is not crushed"
+        },
+        {
+          "cause": "Hopper empty",
+          "looks": "The stones run dry and wear each other",
+          "why": "Nothing to grind"
+        }
+      ],
+      "card": {
+        "who": "unknown; first described by Vitruvius",
+        "when": "Water wheels by the 3rd century BC (Philo of Byzantium); a water mill at Cabira before 71 BC (Strabo); Vitruvius about 25 BC; Barbegal 2nd century AD",
+        "where": "The Greek East, then across the Roman world; Barbegal near Arles in Gaul",
+        "why": "Water power did the work of many people turning hand mills",
+        "text": "Grinding grain by hand took hours every day. The water mill let a river do that work: a wheel turned by the current drove a millstone through wooden gears set at right angles. Vitruvius described one about 25 BC. At Barbegal in southern France the Romans built sixteen wheels down a hillside, enough flour for a whole city."
+      },
+      "certainty": "high for the layout and history; medium for power rules; low for sizes and the gear ratio (Vitruvius' text is disputed)",
+      "sources": [
+        "Vitruvius 10.5.2, English (Gwilt) and Latin ('tympanum maius <minus>'), LacusCurtius: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/10*.html ; https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Vitruvius/10*.html",
+        "Landels, Engineering in the Ancient World, ch. 2 (22%, 65-70%, 0.4 hp = four men, gearing): https://archive.org/stream/bub_gb_l9qBdzRz6SgC/bub_gb_l9qBdzRz6SgC_djvu.txt",
+        "Wikipedia 'Watermill' (Philo; Strabo Cabira; Vitruvius; Barbegal 4.5 t/day): https://en.wikipedia.org/wiki/Watermill",
+        "Sürmelihindi et al. 2018, Science Advances (Barbegal: 16 wheels, flumes 30-33 cm, 25 t/day, 2nd century AD): https://pmc.ncbi.nlm.nih.gov/articles/PMC6124920",
+        "Slides 'The Water Mills of Rome' (117 lb/hr per hp; citing Spain 2008): https://www.slideshare.net/DukeWired/watermills-9346722"
+      ]
+    },
+    {
+      "id": "bow-drill",
+      "room": "bronze-age-smithy",
+      "guided": false,
+      "name": "Bow drill",
+      "parts": [
+        {
+          "id": "spindle",
+          "name": "Spindle",
+          "material": "wooden rod with a copper or flint bit",
+          "size": "30-40 cm (est)",
+          "mass": "0.2 kg",
+          "joins": [
+            "cap:socket",
+            "bowstring:rope-wound (one turn)"
+          ]
+        },
+        {
+          "id": "bow",
+          "name": "Bow",
+          "material": "curved stick with a cord",
+          "size": "50-70 cm (est)",
+          "mass": "0.2 kg",
+          "joins": [
+            "bowstring:lashing"
+          ]
+        },
+        {
+          "id": "bowstring",
+          "name": "Cord",
+          "material": "leather thong or cord",
+          "size": "-",
+          "mass": "small",
+          "joins": [
+            "bow:lashing",
+            "spindle:rope-wound"
+          ]
+        },
+        {
+          "id": "cap",
+          "name": "Cap stone (socket)",
+          "material": "stone with a smooth hollow",
+          "size": "fits the palm",
+          "mass": "0.2 kg",
+          "joins": [
+            "spindle:socket"
+          ]
+        },
+        {
+          "id": "work",
+          "name": "Workpiece",
+          "material": "wood, bead or stone",
+          "size": "-",
+          "mass": "-",
+          "joins": []
+        }
+      ],
+      "steps": [
+        "Wind the bow's cord once round the spindle.",
+        "Set the bit on the mark and press the cap stone down on top.",
+        "Saw the bow back and forth; the spindle spins one way, then the other."
+      ],
+      "physics": {
+        "rule": "spindle turns per stroke = stroke length / (pi x spindle diameter); a 40 cm stroke on a 1.5 cm spindle gives about 8.5 turns (calc)"
+      },
+      "working": "The spindle whirs back and forth and fine dust curls out of the hole.",
+      "failures": [
+        {
+          "cause": "Cord not wrapped or too slack",
+          "looks": "The bow slides and the spindle stays still",
+          "why": "No grip"
+        },
+        {
+          "cause": "No cap stone",
+          "looks": "The spindle wobbles and burns the hand",
+          "why": "Nothing holds the top steady"
+        }
+      ],
+      "card": {
+        "who": "unknown",
+        "when": "Very ancient; a copper drill bit from Badari, Egypt, is Predynastic; shown in Rekhmire's tomb about 1450 BC",
+        "where": "Egypt and everywhere",
+        "why": "The first fast rotating tool, for holes in wood, beads and stone",
+        "text": "A bow's cord wound round a stick spins it back and forth as the bow is sawed. Rekhmire's tomb at Thebes shows craftsmen drilling stone beads this way, about 1450 BC."
+      },
+      "certainty": "high for use and depiction; low for sizes",
+      "sources": [
+        "Metropolitan Museum, 'Stringing and Drilling Beads, Tomb of Rekhmire', 31.6.25: https://www.metmuseum.org/art/collection/search/544630",
+        "Newcastle University press release 2026 on the Badari copper drill: https://www.ncl.ac.uk/press/articles/latest/2026/02/ancientegyptiandrillbit/"
+      ]
+    },
+    {
+      "id": "blowpipe-hearth",
+      "room": "bronze-age-smithy",
+      "guided": false,
+      "name": "Blowpipe hearth, the older way",
+      "parts": [
+        {
+          "id": "blowpipes",
+          "name": "Blowpipes",
+          "material": "reed with clay tips",
+          "size": "about 1 m (est)",
+          "mass": "0.2 kg each",
+          "joins": [
+            "hearth:socket"
+          ]
+        },
+        {
+          "id": "hearth",
+          "name": "Small hearth",
+          "material": "clay-lined pit",
+          "size": "about 25 cm crucible (Foll)",
+          "mass": "fixed",
+          "joins": []
+        }
+      ],
+      "steps": [
+        "Gather several workers round the hearth.",
+        "Each blows steadily through a pipe at the crucible."
+      ],
+      "physics": {
+        "blowpipeAir_Lpermin": 75,
+        "blowpipesNeeded": "about four for a 25 cm crucible of copper",
+        "maxTemp_C": "about 1300-1500 at best"
+      },
+      "working": "Several kneeling workers with cheeks puffed; the fire brightens slowly.",
+      "failures": [
+        {
+          "cause": "Too few blowers",
+          "looks": "Copper stays solid",
+          "why": "Not enough air"
+        }
+      ],
+      "card": {
+        "who": "unknown",
+        "when": "Old Kingdom Egypt, 6th dynasty, about 2450-2350 BC (tomb of Mereruka, Saqqara)",
+        "where": "Egypt",
+        "why": "Shows why bellows were such a step forward",
+        "text": "Before bellows, Egyptian smiths blew on the fire through pipes, several at a time. Bellows gave a much bigger blast for the same work."
+      },
+      "certainty": "medium",
+      "sources": [
+        "Foll, Kiel: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/illustr/sa_2_1d.html"
+      ]
+    },
+    {
+      "id": "outflow-water-clock",
+      "room": "nile",
+      "guided": false,
+      "name": "Outflow water clock",
+      "parts": [
+        {
+          "id": "vessel",
+          "name": "Stone vessel with sloping sides",
+          "material": "stone (alabaster at Karnak)",
+          "size": "about 35 cm tall (est)",
+          "mass": "15-30 kg (est)",
+          "joins": [
+            "spout:socket"
+          ]
+        },
+        {
+          "id": "spout",
+          "name": "Outlet hole",
+          "material": "small hole near the bottom",
+          "size": "a few mm (est)",
+          "mass": "-",
+          "joins": [
+            "vessel:socket"
+          ]
+        },
+        {
+          "id": "scale",
+          "name": "Twelve columns of hour marks",
+          "material": "carved inside",
+          "size": "one column for each month",
+          "mass": "-",
+          "joins": [
+            "vessel:peg"
+          ]
+        }
+      ],
+      "steps": [
+        "Fill the vessel to the top mark at nightfall.",
+        "Let it drip; read the hour from the marks in this month's column as the level falls."
+      ],
+      "physics": {
+        "outflow": "v = sqrt(2 x g x h): water runs out faster when the vessel is full",
+        "slopingSides": "a vessel wider at the top loses height more slowly while full, which evens out the rate",
+        "hours": "12 night hours; their length changes with the season, hence 12 month columns"
+      },
+      "working": "Water drips steadily from the bottom and the level sinks past the carved marks.",
+      "failures": [
+        {
+          "cause": "Straight-sided vessel",
+          "looks": "The early hours run short and the late hours long",
+          "why": "Flow slows as the water gets shallow"
+        },
+        {
+          "cause": "Hole blocked",
+          "looks": "The level stops falling",
+          "why": "No outflow"
+        }
+      ],
+      "card": {
+        "who": "Amenemhet, a court official, claimed to have invented it",
+        "when": "16th century BC (inscription); oldest surviving, Karnak, reign of Amenhotep III about 1417-1379 BC",
+        "where": "Egypt (Karnak)",
+        "why": "Let priests time night rites when the stars could not be read",
+        "text": "Egyptian priests timed the night with a stone vessel that dripped from a hole near the bottom. Its sloping sides kept the level falling evenly, and twelve columns of marks allowed for the seasons. The oldest one found was made for Amenhotep III at Karnak."
+      },
+      "certainty": "high for the dates and design; low for sizes",
+      "sources": [
+        "Wikipedia 'Water clock' (Cotterell and Kamminga 1990; Berlev 1997): https://en.wikipedia.org/wiki/Water_clock"
+      ]
+    },
+    {
+      "id": "hatnub-post-ramp",
+      "room": "nile",
+      "guided": false,
+      "name": "Steep ramp with stairs and posts",
+      "parts": [
+        {
+          "id": "ramp",
+          "name": "Central ramp",
+          "material": "rubble and earth",
+          "size": "slope 20% or more",
+          "mass": "fixed",
+          "joins": [
+            "stairs:rest-on"
+          ]
+        },
+        {
+          "id": "stairs",
+          "name": "Two flanking stairs with postholes",
+          "material": "rubble, timber posts",
+          "size": "-",
+          "mass": "fixed",
+          "joins": [
+            "posts:socket"
+          ]
+        },
+        {
+          "id": "posts",
+          "name": "Wooden posts",
+          "material": "timber",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "block-sledge-ramp.haul-ropes:rope-wound (round the posts)"
+          ]
+        }
+      ],
+      "steps": [
+        "Set posts in the holes beside the ramp.",
+        "Pass the ropes round the posts and haul the sledge up the steep ramp."
+      ],
+      "physics": {
+        "note": "How the posts helped is an interpretation: the excavators call the ropes and posts a 'force multiplier'. The game should present it as a theory."
+      },
+      "working": "Haulers on the stairs pull ropes wrapped round the posts as the sledge climbs.",
+      "failures": [
+        {
+          "cause": "Ropes not wrapped round posts",
+          "looks": "The sledge slides back between pulls",
+          "why": "Nothing holds it"
+        }
+      ],
+      "card": {
+        "who": "unknown",
+        "when": "At least the reign of Khufu, about 2550 BC",
+        "where": "Hatnub alabaster quarry",
+        "why": "Shows how blocks may have climbed steep slopes",
+        "text": "In 2018 French and British archaeologists found a steep ramp at Hatnub flanked by stairs full of postholes, dated by Khufu's inscriptions."
+      },
+      "certainty": "medium for the find; low for how it worked",
+      "sources": [
+        "Archaeology magazine 2018: https://archaeology.org/news/2018/10/31/181031-egypt-quarry-ramp/",
+        "Live Science: https://www.livescience.com/63978-great-pyramid-ramp-discovered.html"
+      ]
+    },
+    {
+      "id": "ctesibius-force-pump",
+      "room": "greek-roman",
+      "guided": false,
+      "name": "Force pump of Ctesibius",
+      "parts": [
+        {
+          "id": "cylinders",
+          "name": "Two cylinders",
+          "material": "bronze (later wood)",
+          "size": "bore about 5 cm, stroke about 35 cm (Silchester)",
+          "mass": "-",
+          "joins": [
+            "pistons:slider",
+            "valves:socket",
+            "chamber:pipe"
+          ]
+        },
+        {
+          "id": "pistons",
+          "name": "Two pistons",
+          "material": "bronze, oiled",
+          "size": "fit the bore",
+          "mass": "-",
+          "joins": [
+            "cylinders:slider",
+            "rocker:hinge"
+          ]
+        },
+        {
+          "id": "valves",
+          "name": "Flap valves (inlet and outlet)",
+          "material": "bronze plates",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "cylinders:socket"
+          ]
+        },
+        {
+          "id": "chamber",
+          "name": "Central chamber and rising pipe",
+          "material": "bronze",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "cylinders:pipe"
+          ]
+        },
+        {
+          "id": "rocker",
+          "name": "Rocking beam",
+          "material": "timber or iron",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "pistons:hinge",
+            "frame:hinge"
+          ]
+        }
+      ],
+      "steps": [
+        "Stand the cylinders in the water.",
+        "Fit valves so water enters each cylinder but cannot return.",
+        "Join both to the central chamber and pipe.",
+        "Link the pistons to a rocking beam and rock it."
+      ],
+      "physics": {
+        "perStroke_L": "just over 1 (Landels, Silchester)",
+        "output": "about 3 gallons a minute at a 16 ft head, one man (Landels)",
+        "valveRule": "inlet opens on the up-stroke, outlet on the down-stroke"
+      },
+      "working": "Each rock of the beam pushes a spurt of water up the pipe; with two cylinders it comes in steady pulses.",
+      "failures": [
+        {
+          "cause": "Valve fitted the wrong way",
+          "looks": "Nothing rises; water squirts back out",
+          "why": "Valves must let water one way only"
+        }
+      ],
+      "card": {
+        "who": "Ctesibius of Alexandria",
+        "when": "about 270 BC",
+        "where": "Alexandria",
+        "why": "The first piston pump; Romans used it for fire-fighting and wells",
+        "text": "Ctesibius built a pump with pistons and one-way valves. Romans made it with two cylinders working in turn, and bronze pumps of this kind survive from Bolsena."
+      },
+      "certainty": "high for the design; medium for figures",
+      "sources": [
+        "Vitruvius 10.7, LacusCurtius",
+        "Landels ch. 3",
+        "British Museum, Bolsena pump 1892,0517.1: https://www.britishmuseum.org/collection/object/G_1892-0517-1"
+      ]
+    },
+    {
+      "id": "hodometer",
+      "room": "greek-roman",
+      "guided": false,
+      "name": "Hodometer",
+      "parts": [
+        {
+          "id": "road-wheel",
+          "name": "Carriage wheel",
+          "material": "timber",
+          "size": "4 Roman feet across (1.18 m)",
+          "mass": "-",
+          "joins": [
+            "tooth:peg"
+          ]
+        },
+        {
+          "id": "tooth",
+          "name": "Single tooth on the hub",
+          "material": "wood or iron",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "count-wheel:gear-mesh"
+          ]
+        },
+        {
+          "id": "count-wheel",
+          "name": "Vertical wheel with 400 teeth",
+          "material": "wood",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "tooth:gear-mesh",
+            "pebble-wheel:gear-mesh (one side tooth)"
+          ]
+        },
+        {
+          "id": "pebble-wheel",
+          "name": "Horizontal wheel with pebble holes",
+          "material": "wood",
+          "size": "-",
+          "mass": "-",
+          "joins": [
+            "count-wheel:gear-mesh",
+            "vessel:socket"
+          ]
+        },
+        {
+          "id": "vessel",
+          "name": "Bronze bowl",
+          "material": "bronze",
+          "size": "-",
+          "mass": "-",
+          "joins": []
+        }
+      ],
+      "steps": [
+        "Fix a single tooth to the wheel hub.",
+        "Mount the 400-tooth wheel so the tooth moves it one tooth a turn.",
+        "Set the pebble wheel above, filled with pebbles.",
+        "Drive; count the pebbles in the bowl."
+      ],
+      "physics": {
+        "perTurn_ft": "12.5 (Vitruvius)",
+        "turnsPerMile": 400,
+        "mile_ft": 5000,
+        "mile_m": "about 1,480 (calc at 0.296 m per foot)"
+      },
+      "working": "Every Roman mile a pebble drops with a clink into the bronze bowl.",
+      "failures": [
+        {
+          "cause": "Wrong tooth count",
+          "looks": "Pebbles drop at the wrong distance",
+          "why": "The ratio sets the distance"
+        }
+      ],
+      "card": {
+        "who": "unknown (sometimes credited to Archimedes or Hero)",
+        "when": "Described by Vitruvius about 25 BC",
+        "where": "Roman world",
+        "why": "Measured roads by machine",
+        "text": "A cart wheel turned a 400-tooth gear one tooth a turn; after 400 turns, one Roman mile, a pebble fell into a bowl."
+      },
+      "certainty": "high for Vitruvius' numbers",
+      "sources": [
+        "Vitruvius 10.9, LacusCurtius: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/10*.html"
+      ]
+    },
+    {
+      "id": "antikythera-gear-train",
+      "room": "greek-roman",
+      "guided": false,
+      "name": "Antikythera-style gear train",
+      "parts": [],
+      "steps": [],
+      "physics": {
+        "note": "Bronze gear trains showing the Sun, Moon and eclipse cycles; about 30 gears survive. Needs its own research round before use."
+      },
+      "working": "-",
+      "failures": [],
+      "card": {
+        "who": "unknown Greek makers",
+        "when": "2nd-1st century BC",
+        "where": "found in a wreck off Antikythera, Greece",
+        "why": "The most complex surviving ancient machine",
+        "text": "A hand-turned box of bronze gears that modelled the heavens."
+      },
+      "certainty": "low until researched",
+      "sources": [
+        "Freeth et al. 2006, Nature 444, 587-591 (not opened this round)"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "room": "bronze-age-smithy",
+      "look": "A smithy of about 1500 BC in Bronze Age Britain, in a hillside village by a copper mine in north Wales like the Great Orme's (the game's world: docs/js/worlds/smithy.js). Walls of posts and wattle under daub, smoke-blackened inside, under a deep thatch with no chimney or louvre, the smoke seeping out through the thatch; the building's form is a reconstruction (est), since most Bronze Age British buildings that are known were round. Inside, a loft floor of poles and hurdles under the thatch, open over the hearth so the smoke rises into the roof space; the daylight comes in at the doorway, and the hearth's orange glow lights the haze (est). Packed earth floor; a hearth of clay on a kerb of stones; bellows blowing through clay nozzles (tuyeres); fired clay crucibles and spare nozzles; baskets and heaps of charcoal; green sticks for lifting crucibles; stone axe moulds; hammerstones (beach cobbles, as in the Great Orme mines) and a flat anvil stone; whetstones. Which kind of bellows British smiths used is not known (the leather has rotted away): the room and the world's yard show bags of whole skins, and the guided build makes the pot bellows painted in Rekhmire's tomb. Metal on hand: bun-shaped (plano-convex) copper ingots, small cakes of tin, new-cast axes, a basket of scrap and casting waste kept for remelting. Coarse flat-based bucket urns for water (the common pottery of this time in southern Britain; pottery of the period is scarce in north Wales, est), hides to kneel on. Workers in wool, linen and leather.",
+      "note": "Changed 2026-11-28 so the research and the game agree: this look first described a workshop of the eastern Mediterranean or Egypt after Rekhmire's paintings and the Uluburun cargo (mud-brick walls, a flat roof of poles, reeds and mud, pot bellows with reed pipes, oxhide ingots, a balance and stone weights, necked water jars, linen kilts). The game sets the smithy in Bronze Age Britain, as its world is built, so those were replaced as above. Bun ingots are well known from British hoards, mostly of the Late Bronze Age; in what form Great Orme copper travelled about 1500 BC is not known (est). The guided inventions keep Rekhmire's tomb and the Uluburun wreck as evidence (for bellows and for the 1:9 recipe) without placing this workshop there, and their cards now say what is and is not known for Britain.",
+      "sources": [
+        "Rekhmire facsimiles (Met)",
+        "Turning Points bronze-age/how-it-worked.md section 8 (Uluburun cargo)",
+        "Rose et al. 2021",
+        "Museum Wales, Middle Bronze Age palstaves (see 'Casting a bronze axe' sources)",
+        "The Great Orme Bronze Age copper mines, radiocarbon-dated (as in docs/data/lore/smithy.json, copper-crag and spoil-heaps)",
+        "The smithy's world as built: docs/js/worlds/smithy.js and docs/js/render/worlds/smithy.js"
+      ]
+    },
+    {
+      "room": "nile",
+      "look": "A riverbank work yard in bright, hard sunlight with deep shadows. Brown water, papyrus and reeds at the edge, date palms and tamarisk. Mud-brick walls and store rooms plastered in pale mud; shade roofs of palm fronds on poles. On the bank a shaduf beside a mud channel; a stone stair down to the water with cubit marks on its wall. In the yard: a limestone block on a wooden sledge, coils of palm-fibre rope, levers and wedges, water jars, a track of damp darkened sand, a mud-brick ramp. Tools: copper chisels, wooden mallets, dolerite pounders, cubit rods, plumb bobs and string, baskets. Workers in linen kilts, an overseer with a staff, a scribe with a palette.",
+      "sources": [
+        "Djehutihotep scene",
+        "Ipuy shaduf painting (Met)",
+        "Turning Points nile/how-it-worked.md section 2"
+      ]
+    },
+    {
+      "room": "greek-roman",
+      "look": "A Roman builder's yard and mill house in Mediterranean sun. Dressed limestone and marble blocks, some with lewis slots cut in their tops; walls of ashlar or brick-faced concrete; terracotta roof tiles. A tall two-legged crane with guy ropes and a big treadwheel; pulley blocks, coils of hemp rope, iron tongs, crowbars, wedges, mallets, chisels, plumb bob and set squares, wax tablets. By a water channel a mill house with a paddle wheel, a hopper, sacks and grey basalt millstones, flour dust on everything. A screw in its frame by a channel, pitch-black and iron-hooped. Amphorae, oil lamps on a shelf for dim corners. Workers in short tunics.",
+      "sources": [
+        "Vitruvius book 10",
+        "Landels",
+        "Haterii relief"
+      ]
+    }
+  ],
+  "factCheck": [
+    {
+      "claim": "Copper melts at 1085 C",
+      "first": "brief",
+      "second": "RSC periodic table 1084.62 C",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Tin melts at 232 C",
+      "first": "RSC Education (Emsley)",
+      "second": "WebElements 231.93 C",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "10% tin bronze liquidus about 1000 C, solidus about 830 C",
+      "first": "Getty fig. 132",
+      "second": "Concast C90700 (89/11): 999 / 831 C",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Bronze about one part tin to nine of copper",
+      "first": "Turning Points bronze-age",
+      "second": "Jochum Zimmerman 2012 (1:9); Uluburun 10 t : 1 t",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Pour about 1100 C; copper melts in 20-25 min; mould oiled and dried",
+      "first": "Jochum Zimmerman 2012",
+      "second": "Rose et al. 2021 (furnace about 1200 C with bellows)",
+      "verdict": "confirmed (one experiment each)"
+    },
+    {
+      "claim": "Bellows reach about 1200 C; below about 950 C copper does not melt",
+      "first": "Rose et al. 2021",
+      "second": "Foll (bellows give about 50 times a blowpipe's air)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Glow colours by temperature (dull red 600-700 C to near white 1300+ C)",
+      "first": "standard heat-colour chart",
+      "second": "not re-fetched",
+      "verdict": "doubtful in detail; fine as a game guide"
+    },
+    {
+      "claim": "Blowpipes shown in the tomb of Mereruka",
+      "first": "Foll (6th dynasty, about 2450-2350 BC)",
+      "second": "not re-fetched",
+      "verdict": "corrected: card date set to about 2400 BC; single source"
+    },
+    {
+      "claim": "Bellows experiment temperatures apply to a 1500 BC hearth",
+      "first": "Rose et al. 2021 (a Chalcolithic Levant reconstruction, pure copper)",
+      "second": "Jochum Zimmerman 2012 (Bronze Age crucibles, bronze)",
+      "verdict": "confirmed as comparable; the technology is older but the same in kind"
+    },
+    {
+      "claim": "Pot bellows shown in Rekhmire's tomb, worked by the feet, crucible lifted with green sticks",
+      "first": "Met image text via BAS library",
+      "second": "Davies 1922 (search summary)",
+      "verdict": "confirmed; foot action detail medium"
+    },
+    {
+      "claim": "Rekhmire's date about 1450 BC",
+      "first": "Met 1479-1396 BC",
+      "second": "Met 31.6.25 about 1504-1425 BC",
+      "verdict": "confirmed (Thutmose III to Amenhotep II)"
+    },
+    {
+      "claim": "Pot bellows and pipe sizes",
+      "first": "estimate",
+      "second": "none found",
+      "verdict": "doubtful: game estimates"
+    },
+    {
+      "claim": "Cast bronze about 100 HV, cold-worked about 170 HV",
+      "first": "encyclopedia.com",
+      "second": "Southampton palstave tests show hardness rises with use and sharpening (no values seen)",
+      "verdict": "doubtful: one source for the numbers"
+    },
+    {
+      "claim": "High-tin bronze (over about 15%) is brittle",
+      "first": "general metallurgy",
+      "second": "not re-fetched",
+      "verdict": "doubtful: not re-verified this round"
+    },
+    {
+      "claim": "Palstave about 150-170 mm, 280-575 g",
+      "first": "Museum Wales records",
+      "second": "several records agree",
+      "verdict": "confirmed (British palstaves are 1400-1275 BC, slightly later)"
+    },
+    {
+      "claim": "Which kind of bellows British Bronze Age smiths used",
+      "first": "lore: docs/data/lore/smithy.json (bellows: the leather has rotted away)",
+      "second": "none found",
+      "verdict": "not known: the cards and the room say so; skin bags are shown in the room and world, pot bellows in the guided build"
+    },
+    {
+      "claim": "Copper reached British smiths as bun-shaped (plano-convex) ingots",
+      "first": "general archaeology: plano-convex ingot pieces common in British hoards",
+      "second": "not re-fetched",
+      "verdict": "doubtful for 1500 BC: such ingots are mostly Late Bronze Age; marked (est) in the room's look"
+    },
+    {
+      "claim": "Porosity from gas; cold shut from premature cooling",
+      "first": "Getty vol. 1 ch. 3",
+      "second": "general foundry paper (search)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Shaduf pivot about one-fifth from the end",
+      "first": "Wikipedia 'Shadoof'",
+      "second": "second general description (search)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Shaduf output 39-130 L/min over 1.8-6.2 m",
+      "first": "Wikipedia (Mirti et al. 1999)",
+      "second": "Farmonaut blog citing the same study (0.65-2.18 L/s = 39-131 L/min)",
+      "verdict": "confirmed, but both rest on one study"
+    },
+    {
+      "claim": "Shaduf in Egypt from the 18th dynasty",
+      "first": "Wikipedia",
+      "second": "Nenci: earliest convincing depiction 19th dynasty (Ipuy, about 1250 BC); Moreno Garcia: introduced mid-2nd millennium",
+      "verdict": "corrected: card says 'by the mid-2nd millennium; clearly painted about 1250 BC'"
+    },
+    {
+      "claim": "Royal cubit 52.3-52.9 cm, 7 palms, 28 fingers",
+      "first": "Turning Points nile (Wikipedia 'Cubit')",
+      "second": "standard Egyptology",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Elephantine nilometer stair: 90 steps",
+      "first": "Wikipedia 'Elephantine'",
+      "second": "Wikipedia 'Nilometer' 52; Madain 'some forty'",
+      "verdict": "doubtful: no count given in the record"
+    },
+    {
+      "claim": "Pliny's cubit ladder 12-16",
+      "first": "Latin Library",
+      "second": "Bostock on Perseus (Turning Points check)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Djehutihotep colossus about 58 t, 172 men, water poured",
+      "first": "Wikipedia 'Djehutihotep'",
+      "second": "Physics World and UvA (water poured, pull halved)",
+      "verdict": "confirmed; the date is about 1900 BC (Physics World gives 1880 and 1800 in one article)"
+    },
+    {
+      "claim": "Wet sand halves friction at about 5% water; worse than dry at 10%",
+      "first": "Physics World",
+      "second": "UvA release (pull halved; twice as stiff)",
+      "verdict": "confirmed; the absolute dry coefficient was not read and is an estimate"
+    },
+    {
+      "claim": "Hatnub ramp 20% slope, Khufu",
+      "first": "Archaeology magazine",
+      "second": "Live Science",
+      "verdict": "confirmed (both secondary)"
+    },
+    {
+      "claim": "Vitruvius' crane: three timbers",
+      "first": "Gwilt translation (LacusCurtius English)",
+      "second": "Latin 10.2.1 'tigna duo'",
+      "verdict": "corrected: two timbers"
+    },
+    {
+      "claim": "Trispastos 3, pentaspastos 5 pulleys",
+      "first": "Vitruvius 10.2.3",
+      "second": "Landels (5:1)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Polyspastos 3 t with four men at a winch, 6 t with a treadwheel",
+      "first": "Wikipedia (uncited)",
+      "second": "own calculation: 2 x 700 N x 13.3 x 5 with 30% losses = about 6.5 t",
+      "verdict": "confirmed as an estimate"
+    },
+    {
+      "claim": "Trajan's Column capital 53.3 t lifted about 34 m",
+      "first": "Wikipedia citing Lancaster 1999",
+      "second": "not re-fetched",
+      "verdict": "doubtful: single chain"
+    },
+    {
+      "claim": "Parthenon architraves about 9 t",
+      "first": "Landels",
+      "second": "Wikipedia: classical temple blocks under 15-20 t",
+      "verdict": "confirmed (consistent)"
+    },
+    {
+      "claim": "Greek cranes from the late 6th century BC",
+      "first": "Wikipedia citing Coulton 1974",
+      "second": "lifting holes in temple blocks (Lewis 1993 cited)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Screw inclined on the 3-4-5 triangle (about 37 degrees)",
+      "first": "Vitruvius 10.6.4 (English and Latin)",
+      "second": "Landels (about 37 degrees)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Screw core L/16, outer L/8, eight blades",
+      "first": "Vitruvius 10.6",
+      "second": "Landels (eight blades about 5.9 cm apart in a 1 ft case, which matches pitch = core circumference)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Screw stops above about 45 degrees",
+      "first": "Landels",
+      "second": "geometry: blade angle at the core is 45 degrees when pitch equals core circumference",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Screw output about 35-50 gal/min for one man",
+      "first": "Landels (his guesswork)",
+      "second": "own calculation from 75 W, 50%, 1.2 m: about 190 L/min = 42 imperial gal/min",
+      "verdict": "confirmed as an estimate"
+    },
+    {
+      "claim": "Diodorus names Archimedes for the Delta screw",
+      "first": "Diodorus 1.34.2 (LacusCurtius)",
+      "second": "Wikipedia (Dalley and Oleson)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Archimedes invented the screw",
+      "first": "Diodorus, Posidonius",
+      "second": "Oleson; Dalley (earlier Assyrian screws argued)",
+      "verdict": "doubtful: card says 'credited to'"
+    },
+    {
+      "claim": "Vitruvius' mill: the horizontal wheel larger than the drum",
+      "first": "Gwilt English 'a larger horizontal toothed wheel'",
+      "second": "Latin 'tympanum maius <minus>' (editor's emendation); Landels: perhaps geared down",
+      "verdict": "doubtful: the ratio is left to the player"
+    },
+    {
+      "claim": "Undershot wheel at best about 22% efficient; overshot 65-70%",
+      "first": "Landels",
+      "second": "not re-fetched",
+      "verdict": "doubtful: single source"
+    },
+    {
+      "claim": "Barbegal flour output",
+      "first": "Wikipedia 4.5 t/day",
+      "second": "Sürmelihindi et al. 2018: 25 t/day",
+      "verdict": "corrected: both given, as estimates"
+    },
+    {
+      "claim": "Barbegal 16 wheels, 2nd century AD",
+      "first": "Wikipedia",
+      "second": "Sürmelihindi et al. 2018",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Water mill at Cabira before 71 BC; Philo 3rd century BC",
+      "first": "Wikipedia 'Watermill'",
+      "second": "Wikipedia 'List of ancient watermills'",
+      "verdict": "confirmed (same family of sources)"
+    },
+    {
+      "claim": "Venafro wheel dimensions and gear counts",
+      "first": "recalled only",
+      "second": "not found online",
+      "verdict": "doubtful: left out"
+    },
+    {
+      "claim": "Hodometer: 4 ft wheel, 12.5 ft a turn, 400 teeth, 5,000 ft mile",
+      "first": "Vitruvius 10.9",
+      "second": "arithmetic (400 x 12.5 = 5,000)",
+      "verdict": "confirmed"
+    },
+    {
+      "claim": "Water clock: Amenemhet 16th century BC; Karnak 1417-1379 BC",
+      "first": "Wikipedia citing Cotterell and Kamminga",
+      "second": "not re-fetched",
+      "verdict": "doubtful: one chain"
+    },
+    {
+      "claim": "Ctesibius about 270 BC; Bolsena bronze pumps",
+      "first": "British Museum curator's notes (search)",
+      "second": "Wikipedia 'Water clock' (Ctesibius died 222 BC)",
+      "verdict": "confirmed"
+    }
+  ]
+}

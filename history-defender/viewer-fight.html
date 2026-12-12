@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>History Defender: a fight on the Nile (check page)</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  #help { position: fixed; right: 10px; top: 10px; max-width: 40vw; text-align: right; font: 11.5px/1.45 -apple-system, "Helvetica Neue", sans-serif; color: #f1e8d8; background: rgba(18, 13, 9, 0.7); padding: 5px 10px; border-radius: 3px; pointer-events: none; z-index: 3; }
+  #help b { color: #d4a45a; font-family: Menlo, monospace; font-weight: 600; }
+  body.clean #help { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui"></div>
+<div id="help">Check page, no mission, no sound. <b>Click</b> takes the mouse · <b>WASD</b> <b>Shift</b> · <b>Click</b> fire · <b>Right-click</b> aim · <b>R</b> recharge · <b>E</b> (hold) revive · <b>F</b> follow / hold · <b>G</b> go there / all on one · <b>K</b> be recalled · <b>P</b> pause · <b>?auto</b> plays itself</div>
+<script type="module" src="js/fight-page.js"></script>
+</body>
+</html>

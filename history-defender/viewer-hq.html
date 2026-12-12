@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>History Defender: headquarters (check page)</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  #help { position: fixed; right: 10px; top: 10px; max-width: 46vw; text-align: right; font: 11.5px/1.45 -apple-system, "Helvetica Neue", sans-serif; color: #f1e8d8; background: rgba(18, 13, 9, 0.7); padding: 5px 10px; border-radius: 3px; z-index: 3; }
+  #help b { color: #d4a45a; font-family: Menlo, monospace; font-weight: 600; }
+  body.clean #help { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui"></div>
+<div id="help">Check page: headquarters, no mission, no save, no sound. <b>1</b> a fresh save · <b>2</b> part way · <b>3</b> all healed · <b>0</b> all shut · <b>N</b> the map · <b>B</b> the armoury · drag to look, <b>WASD</b> to move the eye</div>
+<script type="module">
+// Headquarters (js/render/hq.js) with its portals in each state, and the two things read there:
+// the map of history (js/ui/history-map.js) and the armoury (js/ui/armoury.js). A check page: no
+// mission, no fight, no save (its progress is made here and thrown away), and no sound at all (no
+// audio is loaded).
+//   ?clean (no help line)  ?quality=low|high  ?save=port (shot(name) posts a PNG to 127.0.0.1:port; nothing else is sent anywhere)
+// For checking, window.__hq: {place, progress, preset(n), states(s), map(on, at), armoury(on),
+//   advance(secs), eye(from, to), info(), shot(name, {ui})}.
+import * as THREE from 'three';
+import { chooseQuality } from './js/render/quality.js';
+import { createRenderer } from './js/render/renderer.js';
+import { buildHQ } from './js/render/hq.js';
+import { ROOMS } from './js/core/rooms.js';
+import { freshProgress } from './js/core/save.js';
+import { MISSIONS } from './js/missions/index.js';
+import { buy } from './js/mission/upgrades.js';
+import { portalStates, createHistoryMap } from './js/ui/history-map.js';
+import { createArmoury } from './js/ui/armoury.js';
+import { GUARD_FILL } from './js/art/guard.js';
+
+const q = new URLSearchParams(location.search);
+document.body.classList.toggle('clean', q.has('clean'));
+const quality = chooseQuality(location.search, false);
+const canvas = document.getElementById('game');
+const view = createRenderer(canvas, quality);
+const { scene, camera, lighting } = view;
+const room = ROOMS.hq;
+const place = buildHQ(room, { quality, motes: Math.round(lighting.Q.motes * 0.5) });
+scene.add(place.group);
+camera.far = place.far; camera.updateProjectionMatrix();
+lighting.setRoom(place.light);
+GUARD_FILL.value.copy(lighting.fill);
+
+// The map needs a mission with words in it, and the missions are written by later tasks: this one
+// carries the test fixture's title, date and brief, word for word (tests/hq.test.js holds them equal).
+const SAMPLE = {
+  id: 'nile', n: 1, world: 'nile', anomalies: [], encounters: [],
+  title: 'The statues and the shadufs',
+  when: 'The Nile, about 1300 BC',
+  brief: 'The Collectors are on the Nile in the dry harvest season. Things are going missing from the temple, and something is wrong at the shadufs on the east bank. Find what does not belong, send the thieves back, and put the bank right.',
+};
+const missions = { ...MISSIONS, ...(MISSIONS.nile?.stub ? { nile: SAMPLE } : {}) };
+
+let progress = freshProgress();
+const PRESETS = {
+  0: (p) => { for (const r of Object.values(p.missions)) r.state = 'locked'; },
+  1: () => {},
+  2: (p) => {
+    Object.assign(p.missions.nile, { state: 'healed', act: 'done', best: { score: 1420, stars: 2, time: 1111 } });
+    Object.assign(p.missions.smithy, { state: 'healed', act: 'done', best: { score: 1650, stars: 3, time: 940 } });
+    p.missions.classical.state = 'active';
+    p.commendations = 9; buy(p, 'blaster'); buy(p, 'scanner');
+  },
+  3: (p) => { for (const r of Object.values(p.missions)) Object.assign(r, { state: 'healed', act: 'done', best: { score: 1500, stars: 3, time: 1000 } }); p.commendations = 25; for (const t of ['blaster', 'blaster', 'blaster', 'squad', 'squad', 'squad', 'scanner', 'scanner']) buy(p, t); },
+};
+function preset(n) { progress = freshProgress(); PRESETS[n]?.(progress); place.setPortals(portalStates(progress)); if (map.shown) map.open(progress); if (armoury.shown) armoury.open(progress); return portalStates(progress); }
+
+const ui = document.getElementById('ui');
+const map = createHistoryMap({ parent: ui, missions, onChoose: (id, o) => console.log('choose', id, o), onClose: () => {} });
+const armoury = createArmoury({ parent: ui, onBuy: (track) => buy(progress, track), onClose: () => {} });
+
+let T = 0, yaw = 0, pitch = -0.06, eye = null;
+const at = new THREE.Vector3(room.spawn.x, 1.7, room.spawn.z + 2.2);
+function draw(dt = 0) {
+  T += dt;
+  if (eye) { camera.position.set(...eye.from); camera.lookAt(...eye.to); } else {
+    camera.position.copy(at);
+    camera.lookAt(at.x - Math.sin(yaw) * Math.cos(pitch), at.y + Math.sin(pitch), at.z - Math.cos(yaw) * Math.cos(pitch));
+  }
+  place.update(T, camera, null);
+  view.render(dt);
+}
+const keys = new Set();
+addEventListener('keydown', (e) => {
+  if (map.shown) { map.key(e); return; }
+  if (armoury.shown) { armoury.key(e); return; }
+  keys.add(e.code);
+  const d = /^Digit([0-3])$/.exec(e.code);
+  if (d) preset(Number(d[1]));
+  if (e.code === 'KeyN') map.open(progress);
+  if (e.code === 'KeyB') armoury.open(progress);
+});
+addEventListener('keyup', (e) => keys.delete(e.code));
+addEventListener('mousemove', (e) => { if (e.buttons & 1 && !map.shown && !armoury.shown) { yaw -= e.movementX * 0.004; pitch = Math.max(-1.2, Math.min(1.2, pitch - e.movementY * 0.004)); } });
+addEventListener('resize', () => view.resize?.());
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min(0.1, (now - last) / 1000); last = now;
+  const f = (keys.has('KeyW') ? 1 : 0) - (keys.has('KeyS') ? 1 : 0), s = (keys.has('KeyD') ? 1 : 0) - (keys.has('KeyA') ? 1 : 0), v = 6 * dt;
+  at.x = Math.max(-12.5, Math.min(12.5, at.x + (-Math.sin(yaw) * f + Math.cos(yaw) * s) * v));
+  at.z = Math.max(-33.5, Math.min(-0.5, at.z + (-Math.cos(yaw) * f - Math.sin(yaw) * s) * v));
+  draw(dt);
+}
+
+/** An open card as a picture, to lay over the frame in a shot (the canvas alone has none of it). */
+async function uiPicture(el, w, h) {
+  const css = await (await fetch('style.css')).text();
+  const own = [...document.querySelectorAll('style[id]')].map((s) => s.textContent).join('\n');
+  const html = new XMLSerializer().serializeToString(el);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><foreignObject width="100%" height="100%"><div xmlns="http://www.w3.org/1999/xhtml" style="position:relative;width:${w}px;height:${h}px;color:#f1e8d8;font:15px/1.45 Georgia,serif"><style><![CDATA[${css} ${own} .hmap, .arm { position: absolute !important; opacity: 1 !important; } * { animation: none !important; transition: none !important; }]]></style>${html}</div></foreignObject></svg>`;
+  const img = new Image();
+  await new Promise((ok, no) => { img.onload = ok; img.onerror = () => no(new Error('the card would not draw')); img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`; });
+  return img;
+}
+
+window.__hq = {
+  place, camera, lighting, map, armoury,
+  get progress() { return progress; },
+  preset,
+  states(s) { place.setPortals(s); return Object.fromEntries(Object.entries(place.portals).map(([id, P]) => [id, P.state])); },
+  /** Run `secs` at once, then draw (a hidden tab gets no frames of its own). */
+  advance(secs = 1) { for (let k = 0; k < Math.round(secs * 30); k++) { T += 1 / 30; place.update(T, camera, null); } draw(0); return +T.toFixed(2); },
+  eye(from, to) { eye = from ? { from, to } : null; draw(0); },
+  info() { return { calls: view.renderer.info.render.calls, tris: view.renderer.info.render.triangles, lamps: place.lamps.length, lit: place.lamps.filter((l) => l.power > 0).length }; },
+  /** One frame as a PNG (with the open card over it if `ui`): posted to the receiver of ?save=port, or returned as a data URL. */
+  async shot(name = 'hq', { ui: withUI = false } = {}) {
+    draw(0);
+    const out = document.createElement('canvas'), k = Math.min(1, 1280 / canvas.width);
+    out.width = Math.round(canvas.width * k); out.height = Math.round(canvas.height * k);
+    const ctx = out.getContext('2d');
+    ctx.imageSmoothingQuality = 'high';
+    view.render(0);
+    ctx.drawImage(canvas, 0, 0, out.width, out.height);
+    const card = withUI ? (map.shown ? map.el : armoury.shown ? armoury.el : null) : null;
+    if (card) ctx.drawImage(await uiPicture(card, innerWidth, innerHeight), 0, 0, out.width, out.height);
+    const data = out.toDataURL('image/png'), port = q.get('save');
+    if (!port) return data;
+    const r = await fetch(`http://127.0.0.1:${port}/save?dir=shots&name=${encodeURIComponent(name)}`, { method: 'POST', body: data, headers: { 'Content-Type': 'text/plain' } });
+    return { name, ok: r.ok, bytes: data.length };
+  },
+};
+preset(1);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

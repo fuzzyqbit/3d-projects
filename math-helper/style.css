@@ -1,0 +1,202 @@
+:root {
+  --bg: #f5f5f0;
+  --accent: #2a4d7a;
+  --ok: #2a7a2a;
+  --bad: #a04040;
+  --warn: #a08040;
+  --dim: #888;
+  --card: #fff;
+  --border: #d8d8d2;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: #222;
+  font-family: -apple-system, Helvetica, Arial, sans-serif;
+  line-height: 1.4;
+}
+
+#app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
+}
+
+button {
+  font: inherit;
+  padding: 8px 14px;
+  border: 1px solid #bbb;
+  background: #f0f0e9;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: #e7e7e0; }
+button:disabled { opacity: 0.45; cursor: default; }
+button.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+button.primary:hover:not(:disabled) { background: #213e63; }
+
+input[type="text"], input.answer {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background: #fff;
+}
+
+h1 { color: var(--accent); margin: 0 0 6px; font-size: 26px; }
+h2.cat { color: var(--accent); margin: 18px 0 6px; font-size: 17px; }
+h3 { margin: 16px 0 6px; font-size: 14px; }
+.subtitle { margin: 0 0 14px; color: #444; }
+.cat-tag { color: #777; font-style: italic; margin: 0 0 14px; }
+
+/* home */
+.home .logo { display: block; max-width: 140px; margin: 0 0 8px; border-radius: 8px; }
+.topic-list { display: flex; flex-direction: column; gap: 4px; }
+.topic-row { display: flex; align-items: center; gap: 12px; padding-left: 16px; }
+.topic-btn { text-align: left; width: 280px; }
+.badge { font-size: 12px; font-style: italic; }
+.badge.mastered { color: var(--ok); font-weight: 600; }
+.badge.ok { color: var(--warn); }
+.badge.dim { color: var(--dim); }
+
+/* lesson */
+.lesson .example, .lesson .ex-row {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.walk { padding-left: 24px; margin: 0 0 18px; }
+.walk li { margin: 4px 0; }
+.diff-row { display: flex; gap: 14px; align-items: center; margin: 8px 0 18px; }
+.diff-label { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+.btn-row { display: flex; gap: 10px; justify-content: space-between; margin-top: 14px; flex-wrap: wrap; }
+.intro .btn-row { justify-content: center; }
+
+/* fraction widget */
+.frac { display: inline-flex; flex-direction: column; align-items: center; font-size: 18px; }
+.frac-num, .frac-den { padding: 0 6px; }
+.frac-bar { height: 2px; background: #000; align-self: stretch; margin: 2px 0; }
+
+/* practice + test */
+.subhead { color: var(--dim); margin: 0 0 12px; font-size: 13px; }
+.q-row { display: flex; gap: 14px; align-items: flex-start; margin: 8px 0 12px; }
+.question { font-size: 17px; margin: 0; flex: 1; }
+.diagram {
+  background: #fff;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+.head-row { display: flex; justify-content: space-between; align-items: center; }
+.timer { color: var(--bad); font-weight: 700; font-size: 16px; }
+
+.entry-row { display: flex; gap: 8px; align-items: center; margin: 10px 0 6px; flex-wrap: wrap; }
+.entry-row .answer { width: 220px; }
+
+.feedback {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  font-size: 13px;
+  background: transparent;
+  min-height: 1em;
+}
+.feedback.ok { color: var(--ok); background: #eaf5ea; }
+.feedback.bad { color: var(--bad); background: #f7e7e7; }
+.feedback.warn { color: var(--warn); background: #f7f1e2; }
+
+.warning { color: var(--bad); margin: 6px 0; min-height: 1em; font-size: 13px; }
+.quit { margin-top: 18px; }
+.dim { color: var(--dim); }
+
+/* scratchpad */
+.scratchpad { margin: 8px 0 12px; }
+.pad-toolbar { display: flex; gap: 6px; align-items: center; margin-bottom: 4px; }
+.pad-label { font-weight: 600; margin-right: 8px; font-size: 12px; }
+.pad-btn { padding: 4px 10px; font-size: 12px; }
+.pad-btn.pressed { background: #d6d6cc; border-color: #999; }
+.pad-canvas {
+  display: block;
+  background: #fff;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  touch-action: none;
+  max-width: 100%;
+}
+
+/* calculator */
+.calc-wrap { margin: 6px 0 10px; }
+.calc-toggle { font-size: 13px; }
+.calc-holder { margin-top: 6px; }
+.calculator {
+  display: inline-block;
+  border: 1px solid #bbb;
+  background: #fafaf6;
+  padding: 8px;
+  border-radius: 6px;
+}
+.calc-head { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+.calc-head .dim { font-weight: 400; }
+.calc-display {
+  width: 100%;
+  padding: 6px 8px;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 14px;
+  border: 2px solid #999;
+  border-radius: 3px;
+  text-align: right;
+  margin-bottom: 6px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 4px;
+}
+.calc-grid button { padding: 8px 0; font-size: 13px; }
+.calc-eq {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  background: #dde6f0;
+  font-weight: 700;
+  padding: 8px;
+}
+
+/* results */
+.score { font-size: 20px; font-weight: 700; margin: 4px 0; }
+.score.ok { color: var(--ok); }
+.score.warn { color: var(--warn); }
+.score.bad { color: var(--bad); }
+.msg { font-style: italic; margin: 0 0 14px; }
+.results .btn-row { justify-content: center; margin-bottom: 18px; }
+.review { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto;
+          padding-right: 4px; }
+.rev-item { padding: 6px 10px; border-radius: 4px; border-left: 4px solid; }
+.rev-item.ok { border-color: var(--ok); background: #f1f8f1; }
+.rev-item.bad { border-color: var(--bad); background: #fbeded; }
+.rev-head { font-weight: 700; font-size: 13px; }
+.rev-detail { font-size: 12px; color: #555; padding-left: 18px; }
+.rev-why { font-size: 12px; font-style: italic; color: var(--bad); padding-left: 18px; }
+
+/* small screens */
+@media (max-width: 640px) {
+  #app { padding: 16px 12px 40px; }
+  .topic-btn { width: 200px; }
+  .q-row { flex-direction: column; }
+  .diagram { align-self: center; }
+  .calc-grid { grid-template-columns: repeat(5, 1fr); }
+}

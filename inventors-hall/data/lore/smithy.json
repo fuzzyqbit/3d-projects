@@ -1,0 +1,310 @@
+{
+  "id": "smithy",
+  "era": {
+    "name": "a copper-mining village, about 1500 BC",
+    "in": "in the Bronze Age village",
+    "summary": "A hillside village of Bronze Age Britain, like those by the copper mines of the Great Orme in north Wales. People lived in round thatched houses, grew barley and wheat in small fields, and kept cattle, sheep and pigs. On the crag above, miners dug green copper ore with stone hammers and bone tools, and smiths made it into bronze with tin brought from far away.",
+    "source": "No one here could write: we know them from their mines, house sites, fields and bronze tools, and from modern experiments.",
+    "refs": [
+      "general history (well established): the Great Orme Bronze Age copper mines, Llandudno, north Wales",
+      "general history (well established): Bronze Age roundhouses, field systems and farming in Britain",
+      "~/code/InventorsHall/docs/research/workshops-ancient.md (Pot bellows and charcoal hearth; Casting a bronze axe; Fact-check)",
+      "~/code/Turning Points/docs/research/bronze-age/how-it-worked.md (1. Copper; 2. Tin: The western claim)",
+      "~/code/Turning Points/docs/research/bronze-age/advisors-text-verification.md (row 101 and correction C52: the Haifa tin traced to Cornwall, date unsure)"
+    ]
+  },
+  "sights": [
+    {
+      "id": "copper-crag",
+      "title": "The copper crag",
+      "text": "The grey rock is stained green where copper ore runs through it. At the Great Orme in north Wales, people dug copper ore like this for centuries of the Bronze Age, first from the surface and then in tunnels following the green veins deep into the hill. Archaeologists think the mines there were busiest around this time.",
+      "source": "The Great Orme mines were found again in the 1980s and dated by radiocarbon; their tunnels can still be visited.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the Great Orme copper mines, worked through much of the Bronze Age",
+        "~/code/InventorsHall/docs/js/worlds/smithy.js (header: the Great Orme's workings at their busiest about 1500 BC)"
+      ],
+      "place": "the open cut in the green-stained crag north-east of the smithy, at the top of the track from the yard",
+      "hint": "up the track, at the green crag"
+    },
+    {
+      "id": "spoil-heaps",
+      "title": "The spoil heaps",
+      "text": "Waste rock from the workings is tipped here. The miners had no metal to spare for picks: they pounded the rock with rounded cobbles carried up from the beach and scraped out the soft ore with tools made of animal bone. Thousands of both have been found in the Great Orme mines.",
+      "source": "Stone hammers and bone tools found in the Great Orme mines by archaeologists.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): stone hammers (beach cobbles) and bone tools from the Great Orme mines"
+      ],
+      "place": "the heaps of broken rock below the crag, where the ore is crushed",
+      "hint": "below the crag, on the waste heaps"
+    },
+    {
+      "id": "ore-heap",
+      "title": "The ore heap",
+      "text": "The green stones in this heap are copper ore, mostly malachite, soft enough to crush between stones. Copper on its own makes soft tools; melted with about one part tin to nine of copper it becomes bronze, which is harder. Britain's tin came from Cornwall and Devon. Tin ingots lost in the sea off Israel, most often dated to the 13th or 12th century BC, two or three centuries after this time, have been traced to Cornwall.",
+      "source": "Chemical studies of ancient metal and ore; the Cornish link rests on two recent studies that disagree about the date.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): malachite ore at the Great Orme; Cornwall and Devon as Britain's tin source",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Casting a bronze axe: bronzeRecipe; Fact-check: one part tin to nine of copper)",
+        "~/code/Turning Points/docs/research/bronze-age/how-it-worked.md (2. Tin: The western claim, Berger et al. 2019)",
+        "~/code/Turning Points/docs/research/bronze-age/advisors-text-verification.md (row 101; correction C52: Williams et al. 2025 give c. 1400-1300 BC)"
+      ],
+      "place": "the heap of green and rust-red ore in the yard, a few steps from the smelting furnace, its crushing stone beside it",
+      "hint": "in the yard, by the furnace"
+    },
+    {
+      "id": "smelting-furnace",
+      "title": "The smelting furnace",
+      "text": "Heated hard in charcoal with a strong blast of air, copper ore gives up its metal, leaving glassy waste called slag. Oddly, very few Bronze Age smelting places have been found in Britain, so how it was done here is partly guesswork: probably in small clay furnaces or pits like this one, blown with bellows.",
+      "source": "The scarcity of smelting sites is a known puzzle; the method is worked out from experiments and finds elsewhere.",
+      "certainty": "low",
+      "refs": [
+        "general history (well established): few Bronze Age smelting sites known in Britain",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Pot bellows and charcoal hearth: How it works)"
+      ],
+      "place": "the clay furnace in the yard west of the smithy, with the slag heap beside it",
+      "hint": "in the yard, west of the smithy"
+    },
+    {
+      "id": "bellows",
+      "title": "The bellows",
+      "text": "Without forced air charcoal only glows red. Pumped steadily with bellows, the bed in front of the clay nozzle reaches about 1,200 °C, hotter than the 1,085 °C at which copper melts. Bellows of clay pots and loose leather, worked by the feet, are painted in an Egyptian tomb of about 1450 BC. In Britain the leather has rotted away, so we cannot tell what kind smiths used.",
+      "source": "Experiments with bellows hearths, and a wall painting in the tomb of Rekhmire at Thebes.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Pot bellows and charcoal hearth: How it works; History card; Fact-check)",
+        "~/code/InventorsHall/docs/data/inventions.json (pot-bellows-hearth card)"
+      ],
+      "place": "the two skin bellows on the ground at the smelting furnace in the yard, where a man kneels pumping them",
+      "hint": "where the man pumps the fire"
+    },
+    {
+      "id": "charcoal-clamp",
+      "title": "The charcoal-burners' clamp",
+      "text": "Charcoal burns far hotter and cleaner than wood, and every smelt and every casting needed baskets of it. Wood heated while starved of air turns to charcoal. Later charcoal burners stacked wood under turf and earth and let it smoulder for days; how Bronze Age people made theirs is less certain, perhaps in pits or in covered heaps like this one.",
+      "source": "Charcoal is found on Bronze Age metalworking sites; the clamp method is known from much later times.",
+      "certainty": "low",
+      "refs": [
+        "general history (well established): charcoal as smiths' fuel; earth-covered clamps used by later charcoal burners",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Pot bellows and charcoal hearth: Parts, charcoal)"
+      ],
+      "place": "the smoking clamp in the wood to the north-west, with its stacked cordwood",
+      "hint": "smoking in the wood, north-west"
+    },
+    {
+      "id": "casting-an-axe",
+      "title": "Casting an axe",
+      "text": "Copper and tin melted together are poured into a two-piece stone mould, bound tight and warmed bone-dry, since a damp mould makes the metal spit and leaves the axe full of holes. The rough axe is hammered cold along its edge to harden it, then ground sharp on a whetstone. Axes of the kind called palstaves, found in Wales and made a little after this time, are about 15 to 17 cm long.",
+      "source": "Casting experiments, and palstaves in the collections of Museum Wales.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Casting a bronze axe: Assembly steps; Real failure modes; Fact-check: palstaves 1400-1275 BC)",
+        "~/code/InventorsHall/docs/data/inventions.json (bronze-axe-casting card)"
+      ],
+      "place": "inside the smithy, the room the player comes from: the stone axe moulds (one bound shut) and the whetstones on the mud ledge by the west wall",
+      "hint": "inside the smithy"
+    },
+    {
+      "id": "roundhouses",
+      "title": "The roundhouses",
+      "text": "Each house is a ring of wall, wattle and daub or stone, under a cone of thatch, with a hearth in the middle and no chimney: the smoke seeps out through the roof. Most Bronze Age roundhouses in Britain have their doors facing east or south-east, perhaps towards the rising sun, perhaps away from the wind.",
+      "source": "The rings of post-holes and stone walls of many excavated houses, and full-size reconstructions.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Bronze Age roundhouses in Britain and their south-easterly doorways"
+      ],
+      "place": "the round thatched houses on their platforms west and east of the smithy; read at the first house past the yard, its door and porch to the south-east, smoke seeping from its thatch",
+      "hint": "at a house door"
+    },
+    {
+      "id": "granary",
+      "title": "The granary on legs",
+      "text": "Grain for the winter, and seed for next year, had to be kept dry and away from rats. Archaeologists often find four big post-holes in a square near houses, and many think they held small raised stores like this one, though some may have been something else.",
+      "source": "Four-post structures found on excavated sites; what they were for is an interpretation.",
+      "certainty": "low",
+      "refs": [
+        "general history (well established): four-post structures on prehistoric British sites, often read as raised granaries"
+      ],
+      "place": "the small store on four legs among the houses west of the smithy",
+      "hint": "among the houses, on four legs"
+    },
+    {
+      "id": "harvest-fields",
+      "title": "The harvest fields",
+      "text": "Small fields of barley and wheat, ploughed with a simple scratch plough pulled by oxen, are being reaped. Over the years soil creeping downhill piles up against a field's lower edge as a bank, called a lynchet. On Dartmoor, long stone field boundaries laid out in the Bronze Age still run across the moor.",
+      "source": "Plough marks, charred grain and field banks found by archaeologists; the Dartmoor boundaries can still be walked.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Bronze Age fields, ard ploughing, lynchets and the Dartmoor reaves"
+      ],
+      "place": "the fields across the stream to the south, where the reapers are at work",
+      "hint": "across the stream, with the reapers"
+    },
+    {
+      "id": "garden-plots",
+      "title": "The garden plots",
+      "text": "Beside the houses grow beans and flax. The beans are a small kind of broad bean, known from Bronze Age sites in Britain. Flax gave seeds to eat and fibre to spin into linen; wool from the sheep was the other cloth.",
+      "source": "Seeds and plant remains preserved on excavated sites.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Celtic bean and flax in prehistoric Britain"
+      ],
+      "place": "the small plots of beans and flax beside the houses",
+      "hint": "beside the houses, where she hoes"
+    },
+    {
+      "id": "burnt-mound",
+      "title": "The burnt mound",
+      "text": "A crescent of cracked, burnt stones round a trough by the water. Stones were heated in a fire and dropped into the trough to heat the water; hot stone cracks, and the broken pieces were thrown aside, building the mound. Thousands are known in Britain and Ireland, many from the Bronze Age, but what the hot water was for is argued over: cooking, bathing, brewing, or washing wool or leather.",
+      "source": "Thousands of these mounds have been found and dated; their purpose is still debated.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): burnt mounds in Britain and Ireland; their purpose uncertain"
+      ],
+      "place": "the mound of fire-cracked stone round a timber trough beside the stream, west of the stepping stones",
+      "hint": "by the stream, west of the stones"
+    },
+    {
+      "id": "cattle-and-pigs",
+      "title": "The cattle and pig pens",
+      "text": "Cattle gave milk, meat, leather and the strength to pull the plough, and a family's herd was probably its main wealth. Bronze Age cattle were smaller than modern breeds. Pigs rooted in the woods for acorns, and sheep grazed the higher ground.",
+      "source": "Animal bones from excavated settlements.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Bronze Age livestock in Britain from animal bones"
+      ],
+      "place": "the hurdle pens east of the smithy",
+      "hint": "east of the smithy, in the pens"
+    }
+  ],
+  "people": [
+    {
+      "id": "bellows-worker",
+      "role": "a bellows worker",
+      "lines": [
+        "Press one skin down, then the other, all afternoon. Stop for a moment and the fire fades from yellow back to dull red, and the copper won't melt.",
+        "The clay nozzle keeps the fire off the pipes. Push it too deep into the coals and its tip glazes and slumps, so we always keep spares."
+      ],
+      "source": "Experiments with ancient bellows hearths show how the heat rises and falls.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Pot bellows and charcoal hearth: Assembly steps 7-8; Real failure modes)"
+      ],
+      "fits": "the man kneeling at the furnace's two skin bellows in the yard (who 'bronzeman', act 'grind', at the furnace)"
+    },
+    {
+      "id": "miner",
+      "role": "a miner",
+      "lines": [
+        "My hammer is a round stone from the beach. I pound the rock till it cracks, then scrape the soft green ore out with a bone tool.",
+        "Where the green veins run on into the hill, miners follow them in tunnels so narrow that only the smallest of us can crawl along them."
+      ],
+      "source": "Stone hammers, bone tools and very narrow passages found in the Great Orme mines.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Great Orme stone hammers, bone tools and narrow passages"
+      ],
+      "fits": "the miners swinging mauls in the open cut (who 'bronzeman', act 'hoe', item 'palette')"
+    },
+    {
+      "id": "ore-crusher",
+      "role": "an ore crusher",
+      "lines": [
+        "I break the ore on a flat stone and pick out the green bits by hand. The grey rock goes on the heap; the green goes down to the furnace in baskets."
+      ],
+      "source": "Hammerstones, anvil stones and crushed waste found beside Bronze Age mines.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): ore crushed and sorted by hand at Bronze Age mines",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Casting a bronze axe: Parts, hammerstone and anvil stone)"
+      ],
+      "fits": "the women breaking ore on anvil stones by the spoil heaps (who 'bronzewoman', act 'grind', at the foot of the crag)"
+    },
+    {
+      "id": "charcoal-carrier",
+      "role": "a charcoal carrier",
+      "lines": [
+        "Another basket down from the clamp. Charcoal is light to carry and burns much hotter than plain wood, but the furnace eats it faster than you would believe.",
+        "It takes a great deal of wood to make a little charcoal, so we are always cutting trees."
+      ],
+      "source": "Charcoal on Bronze Age metalworking sites; experiments show how much a melt uses.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): charcoal as smiths' fuel; wood felled for fuel",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Pot bellows and charcoal hearth: Parts, charcoal 3-5 kg a melt, est)"
+      ],
+      "fits": "the people carrying back-baskets down the track from the clamp (act 'walk', item 'basket', on the clamp path)"
+    },
+    {
+      "id": "quern-grinder",
+      "role": "a woman at the quern",
+      "lines": [
+        "Push the stone forward, pull it back, over and over: that's flour. Grinding enough for the family takes a good part of every day.",
+        "A little grit from the stones always gets into the bread. It wears your teeth down in the end."
+      ],
+      "source": "Saddle querns from many Bronze Age sites, and the worn teeth of ancient people.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): saddle querns in Bronze Age Britain; tooth wear from gritty flour",
+        "~/code/InventorsHall/docs/data/inventions.json (vitruvian-water-mill card: grinding grain by hand took hours every day)"
+      ],
+      "fits": "the women grinding grain at saddle querns by the house doors (who 'bronzewoman', act 'grind', at a door)"
+    },
+    {
+      "id": "reaper",
+      "role": "a reaper",
+      "lines": [
+        "The grain is ripe, so everyone is in the fields while the weather holds. I grab a handful of stalks and cut them with my sickle.",
+        "The best of the grain is kept back as seed for next year's sowing."
+      ],
+      "source": "Sickles and charred grain found on Bronze Age sites.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): barley and wheat harvested with sickles in Bronze Age Britain"
+      ],
+      "fits": "the reapers in the barley and the woman reaping the wheat (act 'reap', item 'sickle')"
+    },
+    {
+      "id": "herdsman",
+      "role": "a herdsman",
+      "lines": [
+        "Our sheep are small, brown and nimble on the hill. In early summer their fleece loosens and we pluck it off by hand for spinning.",
+        "At night they come down to the fold, safe from the wolves."
+      ],
+      "source": "Animal bones, and old breeds like the Soay sheep, which still shed their fleece; plucking is an informed guess.",
+      "certainty": "low",
+      "refs": [
+        "general history (well established): small prehistoric sheep like the Soay; wolves in Bronze Age Britain; wool plucked before iron shears (inference)"
+      ],
+      "fits": "the herdsman walking behind the sheep on the knoll (who 'bronzeman', act 'walk', item 'staff', on the HERD loop)"
+    },
+    {
+      "id": "water-carrier",
+      "role": "a water carrier",
+      "lines": [
+        "There's no well up here, so every drop comes up from the stream in a clay pot. Mind the stepping stones: they're slippery when the stream is up."
+      ],
+      "source": "Villages like this were built near streams; their pots are found on every site.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Bronze Age settlements beside water; pottery on settlement sites"
+      ],
+      "fits": "the women carrying jars up from the stepping stones to the village (act 'walk', item 'jar')"
+    },
+    {
+      "id": "gardener",
+      "role": "a gardener",
+      "lines": [
+        "These are beans, small and hard; they dry well and keep through the winter. The flax over there gives us oily seeds to eat and fibre for linen."
+      ],
+      "source": "Seeds and plant remains preserved on excavated sites.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Celtic bean and flax in prehistoric Britain"
+      ],
+      "fits": "the gardener hoeing her beans (who 'bronzewoman', act 'hoe', item 'hoe')"
+    }
+  ]
+}

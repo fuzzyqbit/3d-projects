@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound peaks</title>
+<style>
+  body { font: 14px/1.4 -apple-system, system-ui, sans-serif; background: #1d1a16; color: #eee4d2; margin: 24px; }
+  table { border-collapse: collapse; } td, th { padding: 2px 12px; text-align: right; } td:first-child, th:first-child { text-align: left; }
+  .hot { color: #ff8a65; }
+</style>
+</head>
+<body>
+<h1>Sound peaks</h1>
+<p>Every sound, room and loop rendered offline through the whole mix. Nothing here reaches the speakers: it uses only an OfflineAudioContext.</p>
+<pre id="out">Rendering...</pre>
+<script type="module">
+  import { measureCues, measureRooms, measureLoops, measureWorst, measureStack } from './js/audio/peaks.js';
+  const out = document.getElementById('out');
+  const row = (name, m) => `${name.padEnd(14)} peak ${m.peakDb.toFixed(1).padStart(6)} dBFS   rms ${m.rmsDb.toFixed(1).padStart(6)} dBFS${m.nan ? '   NaN ' + m.nan : ''}`;
+  const lines = [];
+  const cues = await measureCues();
+  lines.push('Cues (gain 1, alone):', ...Object.entries(cues).map(([n, m]) => row(n, m)), '');
+  const rooms = await measureRooms();
+  lines.push('Rooms (20 s):', ...Object.entries(rooms).map(([n, m]) => row(n, m)), '');
+  const loops = await measureLoops();
+  lines.push('Loops (full, over lab1700):', ...Object.entries(loops).map(([n, m]) => row(n, m)), '');
+  lines.push('Six bangs at once: ' + row('bang x6', await measureStack('bang')));
+  lines.push('Worst case:        ' + row('worst', await measureWorst()));
+  out.textContent = lines.join('\n');
+  window.__peaks = { cues, rooms, loops };
+</script>
+</body>
+</html>

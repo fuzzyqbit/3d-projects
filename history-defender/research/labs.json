@@ -1,0 +1,2024 @@
+[
+ {
+  "id": "air-pump",
+  "room": "lab1660",
+  "name": "Boyle's air pump: what happens when the air is taken away",
+  "substances": [
+   "common-air"
+  ],
+  "tools": [
+   "boyle-air-pump"
+  ],
+  "newTools": [
+   {
+    "id": "boyle-air-pump",
+    "name": "Boyle and Hooke's air pump: a glass receiver of about 30 wine quarts on a brass cylinder about 14 inches long, worked by a rack and handle",
+    "knownFrom": "1660",
+    "year": 1660,
+    "controls": [
+     {
+      "id": "inside",
+      "label": "In the receiver",
+      "options": [
+       {
+        "id": "bladder",
+        "label": "a lamb's bladder, tied off with a little air in it"
+       },
+       {
+        "id": "candle",
+        "label": "a lit candle"
+       },
+       {
+        "id": "watch",
+        "label": "a ticking watch hung on a thread"
+       },
+       {
+        "id": "tube",
+        "label": "a tube of quicksilver standing in a dish (a Torricelli tube)"
+       }
+      ],
+      "start": "bladder"
+     },
+     {
+      "id": "air",
+      "label": "The receiver",
+      "hidden": true,
+      "options": [
+       {
+        "id": "full",
+        "label": "full of air"
+       },
+       {
+        "id": "out",
+        "label": "pumped out"
+       }
+      ],
+      "start": "full"
+     }
+    ],
+    "uses": [
+     {
+      "id": "pump",
+      "label": "Work the pump: turn the handle up and down, turning the stopcock and valve each stroke"
+     },
+     {
+      "id": "let-in",
+      "label": "Open the stopcock and let the air back in"
+     }
+    ],
+    "outcomes": [
+     {
+      "use": "pump",
+      "when": {
+       "inside": "bladder"
+      },
+      "sets": {
+       "air": "out"
+      },
+      "cue": "bladder-swells",
+      "text": "As the air around it is drawn out, the limp bladder swells until it looks fully blown up. Boyle saw a bladder blown full in the same way swell and burst. The air inside it has a spring, and nothing outside now presses back."
+     },
+     {
+      "use": "pump",
+      "when": {
+       "inside": "candle"
+      },
+      "sets": {
+       "air": "out"
+      },
+      "cue": "candle-out",
+      "text": "The flame shrinks and dims as you pump, and goes out about two minutes after the pumping began."
+     },
+     {
+      "use": "pump",
+      "when": {
+       "inside": "watch"
+      },
+      "sets": {
+       "air": "out"
+      },
+      "cue": "watch-silent",
+      "text": "The ticking grows fainter with each stroke, until even with your ear at the glass you can hardly hear it."
+     },
+     {
+      "use": "pump",
+      "when": {
+       "inside": "tube"
+      },
+      "sets": {
+       "air": "out"
+      },
+      "cue": "mercury-falls",
+      "text": "At the first stroke the quicksilver in the tube drops; with each stroke it falls further, down towards the dish, though it never quite all runs out. In a small receiver Boyle saw it fall 18½ inches at the first stroke."
+     },
+     {
+      "use": "let-in",
+      "when": {
+       "air": "out",
+       "inside": "bladder"
+      },
+      "sets": {
+       "air": "full"
+      },
+      "cue": "air-in",
+      "text": "Air rushes in with a hiss and the bladder goes limp again."
+     },
+     {
+      "use": "let-in",
+      "when": {
+       "air": "out",
+       "inside": "candle"
+      },
+      "sets": {
+       "air": "full"
+      },
+      "cue": "air-in",
+      "text": "Air rushes in with a hiss. The candle stays out: it has to be lit again."
+     },
+     {
+      "use": "let-in",
+      "when": {
+       "air": "out",
+       "inside": "watch"
+      },
+      "sets": {
+       "air": "full"
+      },
+      "cue": "watch-heard",
+      "text": "Air rushes in, and the ticking can be heard again, even from about two feet away."
+     },
+     {
+      "use": "let-in",
+      "when": {
+       "air": "out",
+       "inside": "tube"
+      },
+      "sets": {
+       "air": "full"
+      },
+      "cue": "mercury-rises",
+      "text": "Air rushes in, and at once the quicksilver is pushed back up the tube to where it stood before. It is the weight and spring of the air outside that holds it up."
+     },
+     {
+      "use": "let-in",
+      "when": {
+       "air": "full"
+      },
+      "cue": "nothing",
+      "text": "Nothing happens: the receiver is already full of air."
+     }
+    ],
+    "sources": [
+     "Boyle, New Experiments Physico-Mechanicall, Touching the Spring of the Air (Oxford, 1660), the pump's description and Experiments 5, 10, 17 and 27: https://distantreader.org/stacks/earlyprint/txt/A29003.txt",
+     "Science History Institute digitised copy: https://digital.sciencehistory.org/works/j3860811k",
+     "Eureka: docs/lab-data/tools.json air-pump (knownFrom 1660)"
+    ],
+    "certainty": "medium"
+   }
+  ],
+  "steps": [
+   {
+    "do": "Put the tied lamb's bladder in the glass receiver and seal it on the pump.",
+    "see": "A limp, wrinkled bladder sits under the glass dome.",
+    "act": {
+     "type": "set",
+     "apparatus": "boyle-air-pump",
+     "control": "inside",
+     "option": "bladder"
+    }
+   },
+   {
+    "do": "Work the pump handle up and down, turning the stopcock each stroke.",
+    "see": "With every stroke the bladder fills out, until it looks blown up.",
+    "act": {
+     "type": "use",
+     "apparatus": "boyle-air-pump",
+     "use": "pump"
+    }
+   },
+   {
+    "do": "Open the stopcock.",
+    "see": "Air hisses in and the bladder sags again.",
+    "act": {
+     "type": "use",
+     "apparatus": "boyle-air-pump",
+     "use": "let-in"
+    }
+   },
+   {
+    "do": "Hang a ticking watch inside, seal the receiver and pump again.",
+    "see": "The ticking grows fainter and fainter until it can hardly be heard. Let the air in and the ticking comes back: sound needs the air.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "boyle-air-pump",
+      "control": "inside",
+      "option": "watch"
+     },
+     {
+      "type": "use",
+      "apparatus": "boyle-air-pump",
+      "use": "pump"
+     },
+     {
+      "type": "use",
+      "apparatus": "boyle-air-pump",
+      "use": "let-in"
+     }
+    ]
+   },
+   {
+    "do": "Stand a Torricelli tube of quicksilver in its dish inside the receiver, and pump.",
+    "see": "The column of quicksilver, about 29 inches tall to start, falls with each stroke. Let the air in and it rises again: the air's weight held it up all along.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "boyle-air-pump",
+      "control": "inside",
+      "option": "tube"
+     },
+     {
+      "type": "use",
+      "apparatus": "boyle-air-pump",
+      "use": "pump"
+     },
+     {
+      "type": "use",
+      "apparatus": "boyle-air-pump",
+      "use": "let-in"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Open the stopcock before pumping.",
+    "happens": "Nothing happens: the receiver is already full of air."
+   },
+   {
+    "do": "Put a lit candle in and pump.",
+    "happens": "Not wrong, but sad: the flame dims and goes out about two minutes after pumping began, and letting air back in does not relight it. Boyle timed such trials with a minute-watch."
+   },
+   {
+    "do": "Leave a gap in the seal at the rim of the receiver.",
+    "happens": "A leaky seal lets air back in as fast as you pump, so nothing in the receiver changes. (Game rule: the pump refuses to start until the receiver is seated.)"
+   }
+  ],
+  "safety": "In real life: a glass receiver pumped empty can burst inwards and throw glass, and Boyle's Torricelli tube was full of poisonous quicksilver. Boyle also put birds and mice in the receiver; the game never shows animals, and uses the bladder, candle, watch and tube instead. The game shows glass under strain as a faint creak, never an implosion, and a mercury warning on the tube.",
+  "card": {
+   "who": "Robert Boyle, with Robert Hooke",
+   "when": "1659–60, printed 1660",
+   "where": "Oxford",
+   "why": "It showed the air has weight and a spring, and that sound and fire need it.",
+   "text": "Boyle read of Otto von Guericke's air pump and had Robert Hooke build him a better one, with a large glass globe he could see into. With it he showed that a bladder swells when the air around it is taken away, that a candle goes out, that a ticking watch grows faint, and that the quicksilver in a Torricelli tube sinks. His book, New Experiments Physico-Mechanicall, Touching the Spring of the Air, came out in 1660."
+  },
+  "certainty": "medium",
+  "simplifications": [
+   "Boyle's pump leaked and needed many strokes; the game gives each demonstration in one 'pump' action, as Eureka's apparatus table does.",
+   "The bladder bursting (Boyle's Experiment 5) is told in the text, not shown, so the bladder can be reused."
+  ],
+  "sources": [
+   "Boyle, New Experiments Physico-Mechanicall (Oxford, 1660), full text: https://distantreader.org/stacks/earlyprint/txt/A29003.txt (pump description; Exp. 5 bladder; Exp. 10 candle 'about two minutes'; Exp. 17 quicksilver fell 18½ inches at the first stroke in a small receiver and rose when air was let in; Exp. 27 watch)",
+   "Wellcome Collection record of the 1660 Oxford edition: https://wellcomecollection.org/works/axzp9jds",
+   "Eureka: docs/research/entries-early.md #1 (Boyle at Oxford; animal note: the 1660 air-pump experiments killed birds and mice)",
+   "Eureka: docs/research/lab-reactions.md D (mercury instruments)"
+  ]
+ },
+ {
+  "id": "spring-of-the-air",
+  "room": "lab1660",
+  "name": "The spring of the air (Boyle's law) in the J-tube",
+  "eurekaCard": "e1",
+  "known": [],
+  "substances": [
+   "common-air",
+   "mercury"
+  ],
+  "tools": [
+   "j-tube"
+  ],
+  "steps": [
+   {
+    "do": "Pour a little quicksilver into the bend of the tall J-tube until it stands level in both legs. This traps air in the short, sealed leg.",
+    "see": "The trapped air fills 48 spaces (12 inches marked in quarter inches). The quicksilver stands level: the air is at the pressure of the atmosphere, 29⅛ inches of quicksilver on the barometer.",
+    "act": {
+     "type": "add",
+     "vessel": "chamber",
+     "substance": "common-air",
+     "grams": 0.1
+    }
+   },
+   {
+    "do": "Pour more quicksilver into the long leg until the trapped air is squeezed into 24 spaces.",
+    "see": "To halve the air you need 29 11/16 inches more quicksilver in the long leg than in the short: a total pressure of 58 13/16 inches, about twice the atmosphere (the rule predicts 58 2/8).",
+    "act": {
+     "type": "compress",
+     "vessel": "chamber",
+     "atm": 2
+    }
+   },
+   {
+    "do": "Keep pouring until the air is down to 12 spaces.",
+    "see": "Now the long leg stands 88 7/16 inches above the short: 117 9/16 inches in all, about four times the atmosphere (the rule predicts 116 4/8). Twice the pressure, half the space, again.",
+    "act": {
+     "type": "compress",
+     "vessel": "chamber",
+     "atm": 4
+    }
+   },
+   {
+    "do": "Let the quicksilver run out again.",
+    "see": "The air springs back to fill its 48 spaces.",
+    "act": {
+     "type": "expand",
+     "vessel": "chamber"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Try to squeeze the air to five times the atmosphere.",
+    "happens": "The engine refuses: 'Your strongest pump squeezes a gas to 4 atmospheres.' Boyle's tube was already so tall it hung on a staircase."
+   },
+   {
+    "do": "Pour too fast.",
+    "happens": "Not modelled by Eureka. In the game the long leg fills only in measured pours (Boyle's table steps), so the readings stay his."
+   },
+   {
+    "do": "Squeeze to an in-between pressure, such as 1.5 atmospheres.",
+    "happens": "Allowed: the air takes 0.67 of its first space (32 spaces). Boyle's table has a row every one or two spaces; show the nearest."
+   }
+  ],
+  "safety": "In real life: quicksilver vapour is poisonous, and a tall tube full of quicksilver is heavy and breaks easily. Boyle stood the tube in a wooden box to catch spills. The game shows the box and a mercury warning; a broken tube is never shown.",
+  "card": {
+   "who": "Robert Boyle and Robert Hooke",
+   "when": "1661–62, printed 1662",
+   "where": "Oxford, probably in Boyle's lodgings on the High Street (his text names only 'a lightsome pair of stairs', where the tube hung)",
+   "why": "The first law of how a gas behaves: squeeze air to half its space and its pressure doubles.",
+   "text": "Boyle trapped air in the sealed short leg of a tall J-shaped tube and poured quicksilver into the long leg, reading the air's length each time. Doubling the pressure halved the space the air took up. Richard Towneley and Henry Power had found the same in 1660–61, and Edme Mariotte printed it in Paris in 1679, so in France it is called Mariotte's law."
+  },
+  "numbers": {
+   "boyleTable": {
+    "note": "Boyle's 1662 compression table. A = spaces of trapped air (quarter inches); B = inches of quicksilver added to the long leg beyond the short; D = total pressure, B plus the barometer's 29 1/8 inches; E = what his rule predicts. All in inches of quicksilver. 1 atmosphere is about 29.92 inches today.",
+    "rows": [
+     [
+      "48",
+      "0",
+      "29 2/16",
+      "29 2/16"
+     ],
+     [
+      "46",
+      "1 7/16",
+      "30 9/16",
+      "30 6/16"
+     ],
+     [
+      "44",
+      "2 13/16",
+      "31 15/16",
+      "31 12/16"
+     ],
+     [
+      "42",
+      "4 6/16",
+      "33 8/16",
+      "33 1/7"
+     ],
+     [
+      "40",
+      "6 3/16",
+      "35 5/16",
+      "35"
+     ],
+     [
+      "38",
+      "7 14/16",
+      "37",
+      "36 15/19"
+     ],
+     [
+      "36",
+      "10 2/16",
+      "39 5/16",
+      "38 7/8"
+     ],
+     [
+      "34",
+      "12 8/16",
+      "41 10/16",
+      "41 2/17"
+     ],
+     [
+      "32",
+      "15 1/16",
+      "44 3/16",
+      "43 11/16"
+     ],
+     [
+      "30",
+      "17 15/16",
+      "47 1/16",
+      "46 3/5"
+     ],
+     [
+      "28",
+      "21 3/16",
+      "50 5/16",
+      "50"
+     ],
+     [
+      "26",
+      "25 3/16",
+      "54 5/16",
+      "53 10/13"
+     ],
+     [
+      "24",
+      "29 11/16",
+      "58 13/16",
+      "58 2/8"
+     ],
+     [
+      "23",
+      "32 3/16",
+      "61 5/16",
+      "60 18/23"
+     ],
+     [
+      "22",
+      "34 15/16",
+      "64 1/16",
+      "63 6/11"
+     ],
+     [
+      "21",
+      "37 15/16",
+      "67 1/16",
+      "66 4/7"
+     ],
+     [
+      "20",
+      "41 9/16",
+      "70 11/16",
+      "70"
+     ],
+     [
+      "19",
+      "45",
+      "74 2/16",
+      "73 11/19"
+     ],
+     [
+      "18",
+      "48 12/16",
+      "77 14/16",
+      "77 2/3"
+     ],
+     [
+      "17",
+      "53 11/16",
+      "82 12/16",
+      "82 4/17"
+     ],
+     [
+      "16",
+      "58 2/16",
+      "87 14/16",
+      "87 3/8"
+     ],
+     [
+      "15",
+      "63 15/16",
+      "93 1/16",
+      "93 1/5"
+     ],
+     [
+      "14",
+      "71 5/16",
+      "100 7/16",
+      "99 6/7"
+     ],
+     [
+      "13",
+      "78 11/16",
+      "107 13/16",
+      "107 7/13"
+     ],
+     [
+      "12",
+      "88 7/16",
+      "117 9/16",
+      "116 4/8"
+     ]
+    ],
+    "columns": [
+     "A spaces",
+     "B added",
+     "D total",
+     "E predicted"
+    ],
+    "source": "https://www.chemteam.info/GasLaw/Gas-Boyle-Data.html, from Boyle's Defence (1662): https://distantreader.org/stacks/earlyprint/txt/A28956.txt"
+   }
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #1",
+   "Eureka: docs/settings/elements-hunt/steps.json card e1",
+   "Eureka: docs/lab-data/tools.json j-tube",
+   "https://www.chemteam.info/GasLaw/Gas-Boyle-Data.html (the full table)"
+  ]
+ },
+ {
+  "id": "newton-prism",
+  "room": "lab1660",
+  "name": "White light is made of colours",
+  "eurekaCard": "e38",
+  "known": [
+   "e1",
+   "e2"
+  ],
+  "substances": [],
+  "tools": [
+   "newton-prism"
+  ],
+  "steps": [
+   {
+    "do": "Close the shutters. Let a sunbeam through the 1/4-inch hole in the shutter and through the prism, onto the far wall 22 feet away.",
+    "see": "Not a round spot but a long band of colours, 13¼ inches long and 2⅝ wide, about five times longer than wide. Red is at the end bent least, then orange, yellow, green, blue, indigo and violet at the end bent most.",
+    "act": {
+     "type": "use",
+     "apparatus": "newton-prism",
+     "use": "shine"
+    }
+   },
+   {
+    "do": "Let only one colour through a hole in a board, into a second prism.",
+    "see": "That colour is bent again, but it stays the same colour. Violet is always bent more than red."
+   },
+   {
+    "do": "Put a second prism in the band, turned the other way, and let the sunbeam through again.",
+    "see": "The second prism gathers the colours back into white light.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "newton-prism",
+      "control": "second",
+      "option": "reversed"
+     },
+     {
+      "type": "use",
+      "apparatus": "newton-prism",
+      "use": "shine"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Stand the wall close to the prism.",
+    "happens": "The band is short and the colours overlap; Newton needed the 22-foot throw to see its odd long shape. (Eureka has no outcome for distance; the game should keep the wall at 22 feet.)"
+   },
+   {
+    "do": "Turn the second prism the same way as the first.",
+    "happens": "Eureka has no outcome for this, so the engine says it won't guess. Physically the band spreads further; do not offer this option until it has a source."
+   },
+   {
+    "do": "Look along the beam towards the Sun.",
+    "happens": "Refused, with the safety note."
+   }
+  ],
+  "safety": "In real life: never look at the Sun, or through a prism, lens or telescope pointed at it. It blinds. The game never lets the camera look up the beam.",
+  "card": {
+   "who": "Isaac Newton",
+   "when": "his own account says 1666; printed February 1672",
+   "where": "Cambridge or Woolsthorpe (not settled)",
+   "why": "White light is a mixture of colours, each bent by its own amount.",
+   "text": "Newton sent a thin sunbeam through a glass prism in a darkened room and found a long band of colours on the far wall instead of a round spot. A single colour sent through a second prism bent again but did not change colour, and a prism turned the other way made the colours white again. His letter to the Royal Society was printed in 1672; the order of his steps is his own tidy retelling."
+  },
+  "numbers": {
+   "colours1672": "Newton's 1672 letter: 'The Original or primary colours are, Red, Yellow, Green, Blew, and a Violet-purple, together with Orange, Indico'. Opticks (1704) fixed the seven: red, orange, yellow, green, blue, indigo, violet."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #38",
+   "Eureka: docs/settings/elements-hunt/steps.json card e38",
+   "Eureka: docs/lab-data/tools.json newton-prism",
+   "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00006 (the 1672 letter: colour list; red refracted least, violet most; a single colour never changes)",
+   "https://www.whipplelib.hps.cam.ac.uk/special/exhibitions-and-displays/colour-science/isaac-newton-opticks (Opticks, 1704: seven colours)"
+  ]
+ },
+ {
+  "id": "florentine-thermometer",
+  "room": "lab1660",
+  "name": "A sealed thermometer: the Florentine fifty-degree glass",
+  "substances": [],
+  "tools": [
+   "florentine-thermometer"
+  ],
+  "newTools": [
+   {
+    "id": "florentine-thermometer",
+    "name": "A Florentine thermometer: a sealed glass bulb and stem of spirit of wine (alcohol), marked in fifty degrees with enamel dots",
+    "knownFrom": "1660",
+    "year": 1660,
+    "controls": [
+     {
+      "id": "in",
+      "label": "The bulb is in",
+      "options": [
+       {
+        "id": "room",
+        "label": "the air of the room"
+       },
+       {
+        "id": "ice",
+        "label": "melting ice (snow and water)"
+       },
+       {
+        "id": "sun",
+        "label": "the summer sun"
+       }
+      ],
+      "start": "room"
+     },
+     {
+      "id": "glass",
+      "label": "The tube is",
+      "options": [
+       {
+        "id": "sealed",
+        "label": "sealed at the top"
+       },
+       {
+        "id": "open",
+        "label": "an open air-thermoscope, its tube dipping in water"
+       }
+      ],
+      "start": "sealed"
+     }
+    ],
+    "uses": [
+     {
+      "id": "read",
+      "label": "Read where the spirit stands"
+     }
+    ],
+    "outcomes": [
+     {
+      "use": "read",
+      "when": {
+       "in": "ice",
+       "glass": "sealed"
+      },
+      "cue": "mark-13",
+      "text": "The spirit sinks and stops at 13½ degrees. In melting ice it stops there every time."
+     },
+     {
+      "use": "read",
+      "when": {
+       "in": "sun",
+       "glass": "sealed"
+      },
+      "cue": "mark-40",
+      "text": "The spirit climbs to about 40 degrees. The top of the scale, 50, was set by the hottest summer sun."
+     },
+     {
+      "use": "read",
+      "when": {
+       "in": "room",
+       "glass": "sealed"
+      },
+      "cue": "reading",
+      "text": "The spirit stands somewhere between the ice mark and the summer mark."
+     },
+     {
+      "use": "read",
+      "when": {
+       "glass": "open"
+      },
+      "cue": "drifts",
+      "text": "The open thermoscope's level moves with the weather as well as with heat, because the air outside presses on the water in its tube. Sealing the glass is what made a thermometer whose readings could be compared."
+     }
+    ],
+    "sources": [
+     "Museo Galileo, Thermometric scales of the Accademia del Cimento: https://catalogue.museogalileo.it/indepth/ThermometricScalesAccademiaCimento.html (melting ice at 13.5 on the 50-degree thermometer; top set by the summer sun; 'nearly always reached about 40 degrees'; liquid acquarzente)",
+     "Museo Galileo, Fifty-degree thermometer (inv. 173): https://catalogue.museogalileo.it/object/FiftydegreeThermometer.html",
+     "Museo Galileo, Spiral thermometers (enamel buttons mark the degrees): https://catalogue.museogalileo.it/object/SpiralThermometers.html",
+     "Museo Galileo, From thermoscope to thermometer: https://catalogue.museogalileo.it/multimedia/FromThermoscopeToThermometerBis.html"
+    ],
+    "certainty": "medium"
+   }
+  ],
+  "steps": [
+   {
+    "do": "Hold the sealed glass and read where the spirit of wine stands in the room.",
+    "see": "A thin column of spirit (clear or tinted) stands among tiny enamel dots on the glass, one colour of dot for each degree and another for every ten.",
+    "act": {
+     "type": "use",
+     "apparatus": "florentine-thermometer",
+     "use": "read"
+    }
+   },
+   {
+    "do": "Bury the bulb in melting snow and water, and read it.",
+    "see": "The spirit sinks to 13½ degrees and stays there. Try again: it stops at the same dot.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "florentine-thermometer",
+      "control": "in",
+      "option": "ice"
+     },
+     {
+      "type": "use",
+      "apparatus": "florentine-thermometer",
+      "use": "read"
+     }
+    ]
+   },
+   {
+    "do": "Set it in the summer sun at the window, and read it.",
+    "see": "The spirit climbs to about 40 degrees.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "florentine-thermometer",
+      "control": "in",
+      "option": "sun"
+     },
+     {
+      "type": "use",
+      "apparatus": "florentine-thermometer",
+      "use": "read"
+     }
+    ]
+   },
+   {
+    "do": "Compare it with the old open air-thermoscope beside it.",
+    "see": "The open one's water level wanders with the weather; the sealed one does not.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "florentine-thermometer",
+      "control": "glass",
+      "option": "open"
+     },
+     {
+      "type": "use",
+      "apparatus": "florentine-thermometer",
+      "use": "read"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Heat the bulb in a candle flame.",
+    "happens": "Refused: the research gives no reading for it, and a sealed spirit glass heated in a flame can burst."
+   },
+   {
+    "do": "Expect 13½ to mean 13½ °C.",
+    "happens": "The card says no: the Florentine degrees are their own scale, not Celsius or Fahrenheit, which came decades later."
+   }
+  ],
+  "safety": "In real life: spirit of wine burns, and a sealed glass heated too far can burst. Low hazard as used here.",
+  "card": {
+   "who": "The Accademia del Cimento, the Medici academy of experiment (Grand Duke Ferdinando II is credited with sealing the tube)",
+   "when": "mid-1600s; described in the Academy's Saggi, 1667",
+   "where": "Florence",
+   "why": "Sealing the glass made a thermometer that air pressure could not fool, so readings in different places could be compared.",
+   "text": "Earlier thermoscopes were open to the air, so their level moved with the weather as well as with heat. The Florentines sealed spirit of wine in fine glass and marked it with tiny enamel dots, in scales of 50, 100 and more degrees. On the 50-degree glass, melting ice stood at 13½ and the summer sun near 40. The Medici used these glasses in a network of weather stations."
+  },
+  "certainty": "medium",
+  "alternative": "For a fully fact-checked thermometer, Eureka's card e41 (Fahrenheit, Amsterdam, 1724) is given below as 'fahrenheit-thermometer' in the 1700s room.",
+  "sources": [
+   "https://catalogue.museogalileo.it/indepth/ThermometricScalesAccademiaCimento.html",
+   "https://catalogue.museogalileo.it/object/FiftydegreeThermometer.html",
+   "https://catalogue.museogalileo.it/object/SpiralThermometers.html",
+   "https://catalogue.museogalileo.it/multimedia/MediciMeteorologicalNetwork.html",
+   "https://galileo.ou.edu/exhibits/essays-natural-experiences-1667.html (the Saggi, Florence 1667)"
+  ]
+ },
+ {
+  "id": "catching-gases",
+  "room": "lab1700",
+  "name": "Catching gases over water (Hales's trough)",
+  "eurekaCard": "e3",
+  "known": [
+   "e1",
+   "e2"
+  ],
+  "substances": [
+   "red-lead",
+   "lead-oxide",
+   "oxygen",
+   "water"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough",
+   "balance"
+  ],
+  "steps": [
+   {
+    "do": "Put about 20 g of red lead in the retort.",
+    "see": "A scarlet to brownish-red powder in the bottom of the glass retort.",
+    "act": {
+     "type": "add",
+     "vessel": "retort",
+     "substance": "red-lead",
+     "grams": 20
+    }
+   },
+   {
+    "do": "Fill a jar with water, turn it upside down in the trough, and lead the retort's pipe under its mouth.",
+    "see": "A tall glass jar stands full of water, mouth down in a tub of water. Nothing in it yet."
+   },
+   {
+    "do": "Heat the retort in the furnace to about 550 °C.",
+    "see": "The red powder turns yellow (litharge) and an air comes off. Bubbles rise up the pipe.",
+    "act": {
+     "type": "setTemp",
+     "vessel": "retort",
+     "temp": 550
+    }
+   },
+   {
+    "do": "Collect the air in the jar.",
+    "see": "Bubbles rise into the jar and push the water down: about 0.35 litres of an air nobody has named yet.",
+    "act": {
+     "type": "collect",
+     "from": "retort",
+     "into": "jar"
+    }
+   },
+   {
+    "do": "Weigh what is left in the retort.",
+    "see": "The balance reads 19.53 g: the red lead lost about 0.47 g, the weight of the air in the jar.",
+    "act": {
+     "type": "weigh",
+     "vessel": "retort"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Heat the red lead to only 450 °C.",
+    "happens": "Nothing visible: the retort is at 450 °C and no air comes off. The rule needs 500 °C or more."
+   },
+   {
+    "do": "Try to collect before heating.",
+    "happens": "'There is no gas to collect.'"
+   },
+   {
+    "do": "Put the hot retort itself into the water.",
+    "happens": "Refused. Hales kept the hot vessel apart from the collecting jar; hot glass plunged in water cracks."
+   }
+  ],
+  "safety": "In real life: lead and its oxides are poisonous, hot powders burn, and a blocked heated vessel can burst. The game shows a lead warning on the jar label and never lets the pipe be blocked while heating.",
+  "card": {
+   "who": "Stephen Hales",
+   "when": "1720s, printed 1727 in Vegetable Staticks",
+   "where": "Teddington, near London",
+   "why": "It gave chemists a way to catch, measure and keep gases, which led to fixed air, hydrogen and oxygen.",
+   "text": "Hales was a village parson who did science in his spare time. He heated all kinds of things in a retort and led the air they gave off into a vessel full of water standing upside down in a tub, measuring it by how far the water fell. A cubic inch of pyrites gave him about 83 cubic inches of air. He thought every gas was the same 'air' and did not tell them apart."
+  },
+  "certainty": "high",
+  "simplifications": [
+   "The engine treats fixed air as caught fully over water; really some dissolves (lab-reactions B #3). The game should say so on the trough label."
+  ],
+  "sources": [
+   "Eureka: docs/research/entries-early.md #3",
+   "Eureka: docs/research/lab-reactions.md B #3",
+   "Eureka: docs/research/lab-substances.md B4 (lead oxides)",
+   "Eureka: docs/settings/elements-hunt/steps.json card e3",
+   "Eureka: docs/lab-data/rules.json red-lead-heat"
+  ]
+ },
+ {
+  "id": "fixed-air",
+  "room": "lab1700",
+  "name": "Fixed air (carbon dioxide)",
+  "eurekaCard": "e4",
+  "known": [
+   "e3"
+  ],
+  "substances": [
+   "chalk",
+   "spirit-of-salt",
+   "limewater",
+   "carbon-dioxide",
+   "quicklime",
+   "calcium-chloride",
+   "water"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough",
+   "balance"
+  ],
+  "steps": [
+   {
+    "do": "Put about 10 g of chalk in the flask.",
+    "see": "A heap of white powder.",
+    "act": {
+     "type": "add",
+     "vessel": "flask",
+     "substance": "chalk",
+     "grams": 10
+    }
+   },
+   {
+    "do": "Pour on about 50 g of spirit of salt.",
+    "see": "The chalk fizzes hard and disappears. Bubbles of an air pour off.",
+    "act": {
+     "type": "add",
+     "vessel": "flask",
+     "substance": "spirit-of-salt",
+     "grams": 50
+    }
+   },
+   {
+    "do": "Collect the air in a jar over water.",
+    "see": "About 2.4 litres of a clear air fill the jar.",
+    "act": {
+     "type": "collect",
+     "from": "flask",
+     "into": "jar"
+    }
+   },
+   {
+    "do": "Lower a lighted taper into the jar.",
+    "see": "The flame goes out at once.",
+    "act": {
+     "type": "flame",
+     "vessel": "jar"
+    }
+   },
+   {
+    "do": "Pour a little limewater into the jar and swirl it.",
+    "see": "The clear limewater turns milky: a fine white powder of chalk forms in it.",
+    "act": {
+     "type": "add",
+     "vessel": "jar",
+     "substance": "limewater",
+     "grams": 20
+    }
+   },
+   {
+    "do": "Put 12 g of chalk in the retort, weigh it, and heat it red-hot (900 °C).",
+    "see": "The balance reads 12 g. In the fierce heat the chalk crumbles to white lumps of quicklime and gives off the same air.",
+    "act": [
+     {
+      "type": "add",
+      "vessel": "retort",
+      "substance": "chalk",
+      "grams": 12
+     },
+     {
+      "type": "weigh",
+      "vessel": "retort"
+     },
+     {
+      "type": "setTemp",
+      "vessel": "retort",
+      "temp": 900
+     }
+    ]
+   },
+   {
+    "do": "Collect the air, then weigh the retort again.",
+    "see": "About 2.9 litres of air bubble into the jar, and the limewater still in it turns milky again: it is the same air. The quicklime weighs 6.72 g: the chalk lost 44% of its weight. Black measured 43.3%.",
+    "act": [
+     {
+      "type": "collect",
+      "from": "retort",
+      "into": "jar"
+     },
+     {
+      "type": "weigh",
+      "vessel": "retort"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Heat the chalk to only 600 °C.",
+    "happens": "Nothing visible: the retort is at 600 °C. Chalk needs about 825 °C."
+   },
+   {
+    "do": "Weigh the hot retort without collecting the air first.",
+    "happens": "It still reads 12 g: the air is still inside the retort. Lead it off first."
+   },
+   {
+    "do": "Use oil of vitriol (dilute sulfuric acid) on the chalk instead.",
+    "happens": "The engine won't guess. (Really a coat of gypsum soon stops the fizzing unless shaken: lab-reactions A.2 and B #6; not yet a rule.)"
+   },
+   {
+    "do": "Put the glowing splint in the jar.",
+    "happens": "The glowing splint goes out at once."
+   }
+  ],
+  "safety": "In real life: acid can splash, hot solids burn, quicklime burns skin and eyes, and limewater can be sucked back into a hot tube. Fixed air can suffocate in a closed space. The game shows the acid bottle's warning and never lets the limewater tube touch a hot retort.",
+  "card": {
+   "who": "Joseph Black",
+   "when": "1753–55; read June 1755, printed 1756",
+   "where": "Edinburgh",
+   "why": "The first air shown to be a different substance from ordinary air, found by weighing.",
+   "text": "Black was a medical student when he found that chalk loses almost half its weight when burned to quicklime, and that the lost weight is an air 'fixed' in the solid. The same air fizzes out of chalk in acid, puts out a flame, and turns limewater milky. Later he showed that the air we breathe out holds it too."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #4",
+   "Eureka: docs/research/lab-reactions.md A.2, A.3 and B #4",
+   "Eureka: docs/settings/elements-hunt/steps.json card e4",
+   "Eureka: docs/lab-data/rules.json chalk-spirit, limewater-fixed-air, chalk-heat, fixed-air-flame, fixed-air-splint"
+  ]
+ },
+ {
+  "id": "inflammable-air",
+  "room": "lab1700",
+  "name": "Inflammable air (hydrogen)",
+  "eurekaCard": "e5",
+  "known": [
+   "e3",
+   "e4"
+  ],
+  "substances": [
+   "zinc",
+   "iron",
+   "tin",
+   "vitriol",
+   "spirit-of-salt",
+   "hydrogen",
+   "white-vitriol",
+   "zinc-chloride",
+   "iron-chloride"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough",
+   "balance"
+  ],
+  "steps": [
+   {
+    "do": "Put about 5 g of spelter (zinc) in the flask.",
+    "see": "Bluish-white lumps of metal.",
+    "act": {
+     "type": "add",
+     "vessel": "flask",
+     "substance": "zinc",
+     "grams": 5
+    }
+   },
+   {
+    "do": "Pour on about 50 g of oil of vitriol thinned with water.",
+    "see": "The zinc fizzes steadily and dissolves. Bubbles rise through the liquid; the flask grows warm.",
+    "act": {
+     "type": "add",
+     "vessel": "flask",
+     "substance": "vitriol",
+     "grams": 50
+    }
+   },
+   {
+    "do": "Collect the gas in a jar over water.",
+    "see": "About 1.8 litres of a clear gas fill the jar.",
+    "act": {
+     "type": "collect",
+     "from": "flask",
+     "into": "jar"
+    }
+   },
+   {
+    "do": "Bring a flame to the mouth of the jar of pure gas.",
+    "see": "It does not explode: it burns quietly with a pale, almost invisible flame, and leaves a dew of water on the glass.",
+    "act": {
+     "type": "flame",
+     "vessel": "jar"
+    }
+   },
+   {
+    "do": "Add more spelter to the acid left in the flask, and bring a lighted splint to the gas there, where it mixes with air.",
+    "see": "A loud pop (in a small test tube, the 'squeaky pop'), and a mist of water on the glass.",
+    "act": [
+     {
+      "type": "add",
+      "vessel": "flask",
+      "substance": "zinc",
+      "grams": 5
+     },
+     {
+      "type": "flame",
+      "vessel": "flask"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Use copper instead of zinc.",
+    "happens": "Nothing happens. Copper does not dissolve in oil of vitriol that has been thinned with water."
+   },
+   {
+    "do": "Use iron.",
+    "happens": "It works: the iron fizzes gently, the liquid turns pale green, and the same gas comes off (about 2.2 litres from 5 g in spirit of salt)."
+   },
+   {
+    "do": "Use aqua fortis (nitric acid).",
+    "happens": "The engine won't guess. Cavendish found the gas from aqua fortis 'not at all inflammable' (brown fumes); this needs a rule before the game offers aqua fortis here."
+   },
+   {
+    "do": "Test the gas with a glowing (not flaming) splint.",
+    "happens": "The engine won't guess: there is no rule. Keep the guided step to a lighted splint."
+   },
+   {
+    "do": "Bring a flame near the flask while the acid is still pouring on.",
+    "happens": "This is how the bang happens. The game shows the pop only in the small amounts the rule gives, with the safety note."
+   }
+  ],
+  "safety": "In real life: acids burn skin and eyes, and hydrogen mixed with air explodes when lit, anywhere from about 4% to 75% hydrogen. Chemists use eye protection and keep flames away. The game shows the pop as a sharp sound and flash at the mouth of the vessel, no flying glass, and the note.",
+  "card": {
+   "who": "Henry Cavendish",
+   "when": "printed 1766",
+   "where": "London",
+   "why": "He showed that the gas from metals in acid is a substance of its own, far lighter than air and able to burn.",
+   "text": "Cavendish dissolved weighed zinc, iron and tin in dilute acids and caught the gas over water. It was the same gas whichever acid he used, and it burned only when mixed with air: three parts of it to seven of air made 'a very loud noise'. He weighed it at about eleven times lighter than air; today's figure is about fourteen. Lavoisier later named it hydrogen, 'water-former'."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #5",
+   "Eureka: docs/research/lab-reactions.md A.1, A.6 and B #5",
+   "Eureka: docs/research/lab-reactions.md D (Hydrogen)",
+   "Eureka: docs/settings/elements-hunt/steps.json card e5",
+   "Eureka: docs/lab-data/rules.json zinc-vitriol, hydrogen-burn, hydrogen-pop, copper-vitriol-inert"
+  ]
+ },
+ {
+  "id": "oxygen",
+  "room": "lab1700",
+  "name": "Oxygen from red calx of mercury",
+  "eurekaCard": "e8",
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7"
+  ],
+  "jarOver": "mercury",
+  "substances": [
+   "red-calx",
+   "mercury",
+   "oxygen"
+  ],
+  "tools": [
+   "furnace",
+   "burning-lens",
+   "water-trough",
+   "mercury-trough",
+   "balance"
+  ],
+  "steps": [
+   {
+    "do": "Put about 20 g of red calx of mercury in the retort.",
+    "see": "A bright red, heavy powder.",
+    "act": {
+     "type": "add",
+     "vessel": "retort",
+     "substance": "red-calx",
+     "grams": 20
+    }
+   },
+   {
+    "do": "Focus the sun through the burning lens on the calx until it reaches about 500 °C.",
+    "see": "Shiny drops of quicksilver gather on the cool glass, and a gas comes off.",
+    "act": {
+     "type": "setTemp",
+     "vessel": "retort",
+     "temp": 500
+    }
+   },
+   {
+    "do": "Catch the gas in a jar standing in the mercury trough.",
+    "see": "About 1.1 litres of a clear gas.",
+    "act": {
+     "type": "collect",
+     "from": "retort",
+     "into": "jar"
+    }
+   },
+   {
+    "do": "Lower a lighted candle into the jar.",
+    "see": "The candle burns with a far brighter flame than in air: Priestley's 'remarkably vigorous flame'.",
+    "act": {
+     "type": "flame",
+     "vessel": "jar"
+    }
+   },
+   {
+    "do": "Blow out a splint so it only glows, and put it in the jar.",
+    "see": "The glowing splint flares up and bursts back into flame. This is today's test for oxygen; Priestley's own was red-hot wood that 'sparkled'.",
+    "act": {
+     "type": "splint",
+     "vessel": "jar"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Heat the calx to only 300 °C.",
+    "happens": "Nothing visible: the retort is at 300 °C. The rule needs about 500 °C."
+   },
+   {
+    "do": "Pour limewater into the jar of the new gas.",
+    "happens": "The engine won't guess (no rule yet). Really it stays clear, which tells oxygen from fixed air; see Gaps."
+   },
+   {
+    "do": "Collect over water instead of mercury.",
+    "happens": "It works too (about 1.1 litres): oxygen dissolves only a little. Priestley used mercury."
+   }
+  ],
+  "safety": "In real life: red calx of mercury is very poisonous, and heated it gives off poisonous mercury vapour; pure oxygen makes things burn fiercely. The game shows a mercury warning on the calx and the retort, and the flare is bright but contained.",
+  "card": {
+   "who": "Joseph Priestley (and Carl Wilhelm Scheele before him; Antoine Lavoisier explained and named it)",
+   "when": "1 August 1774, printed 1775",
+   "where": "Bowood House, Wiltshire",
+   "why": "The gas that burning and breathing use, the key to the new chemistry.",
+   "text": "Priestley focused sunlight through a burning lens 12 inches across onto red calx of mercury. It gave drops of mercury and an air in which a candle burned with a dazzling flame. Scheele in Sweden had made the same gas by 1772, but his book was printed only in 1777. Lavoisier saw it was an element, explained burning with it, and named it oxygen."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #8",
+   "Eureka: docs/research/lab-reactions.md A.5 and B #8",
+   "Eureka: docs/research/lab-reactions.md D (Heating mercury oxide)",
+   "Eureka: docs/settings/elements-hunt/steps.json card e8",
+   "Eureka: docs/lab-data/rules.json calx-heat, oxygen-flame, oxygen-splint"
+  ]
+ },
+ {
+  "id": "leyden-jar",
+  "room": "lab1700",
+  "name": "Storing electricity: the Leyden jar",
+  "eurekaCard": "e46",
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45"
+  ],
+  "substances": [],
+  "tools": [
+   "leyden-experiment",
+   "leyden-jar"
+  ],
+  "steps": [
+   {
+    "do": "Hold the jar of water in one hand, with its wire through the cork, while an assistant turns the friction machine and charges the wire.",
+    "see": "The machine's glass globe spins under the rubber. The jar shows nothing.",
+    "act": {
+     "type": "use",
+     "apparatus": "leyden-experiment",
+     "use": "charge"
+    }
+   },
+   {
+    "do": "Touch the wire with your other hand.",
+    "see": "A big spark leaps to your finger and a violent shock goes through both arms and the chest.",
+    "act": {
+     "type": "use",
+     "apparatus": "leyden-experiment",
+     "use": "touch"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Touch the wire before it is charged.",
+    "happens": "The engine has no outcome for touching an uncharged jar, so it won't guess; the game should say 'Nothing happens: the jar holds no charge yet' only once a source is added (see Gaps)."
+   },
+   {
+    "do": "Stand the jar on an insulating stand instead of holding it.",
+    "happens": "Not modelled. Cunaeus got his shock because he held the jar in his hand; he did not know it should stand on an insulator."
+   }
+  ],
+  "safety": "In real life: a charged jar can give a dangerous shock, and big jars can kill. Never build or charge one at home. The game shows the spark and the character flinching, with the note, and no injury.",
+  "card": {
+   "who": "Pieter van Musschenbroek and Andreas Cunaeus (and, first, Ewald Georg von Kleist)",
+   "when": "January 1746 (Kleist, October 1745)",
+   "where": "Leiden (Kleist: Cammin, Pomerania)",
+   "why": "The first way to store electricity: today's capacitor.",
+   "text": "Kleist found it first with a medicine bottle and a nail, but told only a few people by letter. In Leiden, Cunaeus held a jar of water while its wire was charged, touched the wire and got a violent shock. Musschenbroek called it 'a new but terrible experiment' and said he would not take that shock again for the whole kingdom of France. Tin-foil coatings came in 1747."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #46",
+   "Eureka: docs/research/lab-tools-spectra.md A3",
+   "Eureka: docs/settings/elements-hunt/steps.json card e46",
+   "Eureka: docs/lab-data/tools.json leyden-experiment, leyden-jar"
+  ]
+ },
+ {
+  "id": "water-from-two-airs",
+  "room": "lab1700",
+  "name": "Bonus: water is made of inflammable air and dephlogisticated air",
+  "eurekaCard": "e11",
+  "known": [
+   "e5",
+   "e8",
+   "e46"
+  ],
+  "substances": [
+   "hydrogen",
+   "oxygen",
+   "water"
+  ],
+  "tools": [
+   "leyden-jar",
+   "water-trough",
+   "balance"
+  ],
+  "steps": [
+   {
+    "do": "Put about 2 g of inflammable air in the sealed glass globe, then about 16 g of dephlogisticated air: two measures to one.",
+    "see": "The two gases mix. Nothing happens until a flame or a spark sets them off.",
+    "act": [
+     {
+      "type": "add",
+      "vessel": "chamber",
+      "substance": "hydrogen",
+      "grams": 2
+     },
+     {
+      "type": "add",
+      "vessel": "chamber",
+      "substance": "oxygen",
+      "grams": 16
+     }
+    ]
+   },
+   {
+    "do": "Weigh the globe.",
+    "see": "The balance reads 18 g of gas.",
+    "act": {
+     "type": "weigh",
+     "vessel": "chamber"
+    }
+   },
+   {
+    "do": "Pass a spark from a charged Leyden jar through the globe.",
+    "see": "A flash and a thud. Dew forms on the inside of the glass.",
+    "act": {
+     "type": "spark",
+     "vessel": "chamber"
+    }
+   },
+   {
+    "do": "Weigh the globe again.",
+    "see": "Still 18 g: the two airs have become about 17.9 g of water, with a trace of oxygen left over.",
+    "act": {
+     "type": "weigh",
+     "vessel": "chamber"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Spark with no Leyden jar on the bench.",
+    "happens": "'There is no Leyden jar on the bench to make a spark.'"
+   },
+   {
+    "do": "Bring a flame to the open mixture instead.",
+    "happens": "A sharp bang and drops of water. The game shows this only with the safety screen up."
+   },
+   {
+    "do": "Spark ordinary air alone.",
+    "happens": "The engine won't guess."
+   }
+  ],
+  "safety": "In real life: hydrogen and oxygen together explode violently and can shatter glass. Chemists use tiny amounts behind screens. Never try it. The game shows a thick-walled globe behind a screen, a flash, a thud and the note.",
+  "card": {
+   "who": "Henry Cavendish (Antoine Lavoisier and Pierre-Simon Laplace by burning)",
+   "when": "summer 1781; read 15 January 1784 (Lavoisier's memoir 12 November 1783)",
+   "where": "London (Lavoisier: Paris)",
+   "why": "Water is not an element: it is made of two gases.",
+   "text": "Cavendish sparked inflammable air with air in a closed globe and found dew, and the weight hardly changed. With pure dephlogisticated air it took about two measures to one. Lavoisier and Laplace made water by burning the two gases together. Priestley had seen the dew first, and James Watt also claimed the idea, so it was not a two-way race."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #11",
+   "Eureka: docs/research/lab-reactions.md A.10 and B #11",
+   "Eureka: docs/settings/elements-hunt/steps.json card e11",
+   "Eureka: docs/lab-data/rules.json hydrogen-oxygen-mix, hydrogen-oxygen-spark, hydrogen-oxygen-bang"
+  ]
+ },
+ {
+  "id": "mass-never-lost",
+  "room": "lab1700",
+  "name": "Bonus: mass is never lost (Lavoisier's sealed tin)",
+  "eurekaCard": "e10",
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "tin",
+    "grams": 20
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "common-air",
+    "grams": 1
+   }
+  ],
+  "substances": [
+   "tin",
+   "common-air",
+   "tin-calx",
+   "nitrogen"
+  ],
+  "tools": [
+   "furnace",
+   "balance"
+  ],
+  "steps": [
+   {
+    "do": "Weigh the sealed glass vessel with its tin and air.",
+    "see": "The balance reads 21 g.",
+    "act": {
+     "type": "weigh",
+     "vessel": "chamber"
+    }
+   },
+   {
+    "do": "Heat it until the tin melts (250 °C).",
+    "see": "At 231.9 °C the tin melts. A black powder forms and sinks under the metal: part of the tin has become a calx.",
+    "act": {
+     "type": "setTemp",
+     "vessel": "chamber",
+     "temp": 250
+    }
+   },
+   {
+    "do": "Weigh it again, still sealed.",
+    "see": "Still 21 g.",
+    "act": {
+     "type": "weigh",
+     "vessel": "chamber"
+    }
+   },
+   {
+    "do": "Break the seal.",
+    "see": "Air rushes in with a hiss.",
+    "act": {
+     "type": "expand",
+     "vessel": "chamber"
+    }
+   },
+   {
+    "do": "Weigh it once more.",
+    "see": "Now 21.2 g: the calx took its extra weight from the air inside, and fresh air came in to fill the gap.",
+    "act": {
+     "type": "weigh",
+     "vessel": "chamber"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Heat the tin in an open retort instead.",
+    "happens": "The melted tin slowly turns into calx of tin, taking something from the air; with the vessel open you cannot tell where the weight came from. Boyle made this mistake in 1673."
+   },
+   {
+    "do": "Weigh with no balance on the bench.",
+    "happens": "'There is no balance on the bench.'"
+   }
+  ],
+  "safety": "In real life: a heated sealed vessel can burst. The game keeps the sealed vessel's heat at the rule's 250 °C.",
+  "card": {
+   "who": "Antoine Lavoisier",
+   "when": "1774; the law printed 1789",
+   "where": "Paris",
+   "why": "Nothing is made and nothing is lost in a chemical change: the law of conservation of mass.",
+   "text": "Lavoisier sealed tin in a glass retort with air and weighed it before and after heating. It weighed the same, though part of the tin had become a calx. When he broke the seal, air rushed in and the vessel grew heavier, by almost exactly what the tin had gained. Boyle had done almost the same in 1673 but opened the flask before weighing."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #10",
+   "Eureka: docs/research/lab-reactions.md B #10",
+   "Eureka: docs/settings/elements-hunt/steps.json card e10",
+   "Eureka: docs/lab-data/rules.json tin-air-sealed, tin-open-heat"
+  ]
+ },
+ {
+  "id": "fahrenheit-thermometer",
+  "room": "lab1700",
+  "name": "Bonus: a thermometer you can trust (Fahrenheit's mercury scale)",
+  "eurekaCard": "e41",
+  "known": [
+   "e1",
+   "e2",
+   "e38",
+   "e40"
+  ],
+  "substances": [],
+  "tools": [
+   "fahrenheit-thermometer"
+  ],
+  "steps": [
+   {
+    "do": "Put the bulb of the sealed mercury tube in a freezing mixture of ice, water and sal ammoniac, and mark where the mercury stops.",
+    "see": "The mercury sinks and stops. You mark it 0.",
+    "act": {
+     "type": "use",
+     "apparatus": "fahrenheit-thermometer",
+     "use": "mark"
+    }
+   },
+   {
+    "do": "Put it in ice and water, and mark it.",
+    "see": "The mercury stops higher up. You mark it 32.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "fahrenheit-thermometer",
+      "control": "in",
+      "option": "ice"
+     },
+     {
+      "type": "use",
+      "apparatus": "fahrenheit-thermometer",
+      "use": "mark"
+     }
+    ]
+   },
+   {
+    "do": "Put it in the mouth or armpit of a healthy person, and mark it.",
+    "see": "The mercury rises and stops. You mark it 96.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "fahrenheit-thermometer",
+      "control": "in",
+      "option": "body"
+     },
+     {
+      "type": "use",
+      "apparatus": "fahrenheit-thermometer",
+      "use": "mark"
+     }
+    ]
+   },
+   {
+    "do": "Put it in boiling rain water.",
+    "see": "The mercury climbs to about 212 on the same scale.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "fahrenheit-thermometer",
+      "control": "in",
+      "option": "boiling"
+     },
+     {
+      "type": "use",
+      "apparatus": "fahrenheit-thermometer",
+      "use": "mark"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Believe the story that 0 was the coldest day in Danzig.",
+    "happens": "The card says there is no good evidence for it: his own paper says he used a freezing mixture."
+   }
+  ],
+  "safety": "In real life: mercury is poisonous if a thermometer breaks, and freezing mixtures can cause frostbite.",
+  "card": {
+   "who": "Daniel Gabriel Fahrenheit",
+   "when": "printed 1724",
+   "where": "Amsterdam",
+   "why": "Thermometers that agreed with each other, on a scale still used today.",
+   "text": "Fahrenheit made fine sealed mercury thermometers and marked them at 0 in a freezing mixture, 32 in ice and water and 96 in a healthy body, with even steps between. Two of his thermometers would agree. Freezing at exactly 32 and boiling at exactly 212 were fixed later, by a Royal Society committee led by Cavendish."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-early.md #41",
+   "Eureka: docs/settings/elements-hunt/steps.json card e41",
+   "Eureka: docs/lab-data/tools.json fahrenheit-thermometer"
+  ]
+ },
+ {
+  "id": "volta-pile",
+  "room": "lab1800",
+  "name": "The battery: Volta's pile",
+  "eurekaCard": "e13",
+  "known": [
+   "e40",
+   "e42",
+   "e46"
+  ],
+  "substances": [],
+  "tools": [
+   "voltaic-pile"
+  ],
+  "steps": [
+   {
+    "do": "Stack a disc of silver, a disc of zinc and a disc of card soaked in salt water, and repeat, about 20 pairs high.",
+    "see": "A column of coin-sized discs (about an inch across), wet card darkening between them. Modern estimate: about 0.7–1 volt a pair, so roughly 14–20 volts."
+   },
+   {
+    "do": "Touch the top and bottom with wet fingers.",
+    "see": "Small shocks in your wet fingers, again and again.",
+    "act": {
+     "type": "use",
+     "apparatus": "voltaic-pile",
+     "use": "touch"
+    }
+   },
+   {
+    "do": "Build the pile up to 40 or 50 pairs and touch it again.",
+    "see": "The shocks are felt up both arms (modern estimate: roughly 30–50 volts).",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "voltaic-pile",
+      "control": "pairs",
+      "option": "40"
+     },
+     {
+      "type": "use",
+      "apparatus": "voltaic-pile",
+      "use": "touch"
+     }
+    ]
+   },
+   {
+    "do": "Touch it again and again.",
+    "see": "It shocks every time. Unlike a Leyden jar, the pile needs no charging: it keeps on working by itself.",
+    "act": {
+     "type": "use",
+     "apparatus": "voltaic-pile",
+     "use": "again"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Stack the discs with dry card.",
+    "happens": "Not modelled by Eureka. Volta soaked the card in brine or lye; the game should refuse to stack dry card ('the pile needs wet card between the pairs') until a source for the dry result is added."
+   },
+   {
+    "do": "Put two zinc discs together, out of order.",
+    "happens": "Not modelled. Volta stacked the same order again and again; the game should refuse the step."
+   }
+  ],
+  "safety": "In real life: a big battery gives real electric shocks, and the acids used in later batteries burn. Never try it at home. The game shows a flinch and a tingle, never harm.",
+  "card": {
+   "who": "Alessandro Volta",
+   "when": "letter dated 20 March 1800, read 26 June 1800",
+   "where": "Como",
+   "why": "The first steady electric current: the start of electrochemistry and of every battery since.",
+   "text": "Volta stacked discs of silver and zinc with card soaked in salt water between each pair. About 20 pairs gave small shocks; 40 or 50 were felt up both arms, and the pile never needed charging. He meant it to copy the shocking organ of the torpedo fish. The volt is named after him."
+  },
+  "numbers": {
+   "voltsPerPair": "Modern estimate, not Volta's: a zinc-brine-copper (or silver) pair gives a little under 1 volt (roughly 0.7–1 V), less once current flows. Volta had no voltmeter; show volts only as 'today we would say about ...'. Source: Eureka lab-reactions B #13."
+  },
+  "certainty": "high",
+  "sources": [
+   "Eureka: docs/research/entries-late.md #13",
+   "Eureka: docs/research/lab-reactions.md B #13",
+   "Eureka: docs/research/lab-tools-spectra.md A3",
+   "Eureka: docs/settings/elements-hunt/steps.json card e13",
+   "Eureka: docs/lab-data/tools.json voltaic-pile"
+  ]
+ },
+ {
+  "id": "splitting-water",
+  "room": "lab1800",
+  "name": "Splitting water with a battery",
+  "eurekaCard": "e14",
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e8",
+   "e11",
+   "e13"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "water",
+    "grams": 20
+   }
+  ],
+  "substances": [
+   "water",
+   "hydrogen",
+   "oxygen"
+  ],
+  "tools": [
+   "voltaic-pile"
+  ],
+  "steps": [
+   {
+    "do": "Fill a glass tube with water and lead two platinum wires into it from the ends of the pile, about 1¾ inches apart. Stand a small water-filled phial over each wire.",
+    "see": "Two thin wires in water, each under its own upturned phial. The pile has 68 pairs (modern estimate: roughly 50–70 volts)."
+   },
+   {
+    "do": "Close the circuit and let it run.",
+    "see": "A plentiful stream of tiny bubbles rises from the − wire (joined to the silver end), and a smaller stream from the + wire (the zinc end). It is slow: the engine's result is what 13 hours gave.",
+    "act": {
+     "type": "current",
+     "vessel": "flask"
+    }
+   },
+   {
+    "do": "Compare the two phials.",
+    "see": "The − phial holds twice as much gas as the + phial: about 9.3 mL of inflammable air against 4.6 mL of dephlogisticated air. Nicholson and Carlisle's gases pushed out 143 and 72 grains of water: about 2 to 1."
+   },
+   {
+    "do": "Bring a lighted splint to the gas from the − wire.",
+    "see": "It pops: inflammable air. (Keep the two gases apart: mixed, they go off with a sharp bang.)"
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Use brass wires.",
+    "happens": "Only the − wire gives gas; the + wire tarnishes, first deep orange, then black, as the oxygen joins the brass (Nicholson and Carlisle's first try). Not yet an engine rule; see Gaps."
+   },
+   {
+    "do": "Pass a current with no battery on the bench.",
+    "happens": "'There is no battery on the bench.'"
+   },
+   {
+    "do": "Collect both wires' gas into one jar and light it.",
+    "happens": "The mixture goes off with a sharp bang, and drops of water form on the glass."
+   },
+   {
+    "do": "Add common salt to the water first.",
+    "happens": "The engine won't guess (brine gives chlorine at + in lab-reactions A.9, but there is no rule yet)."
+   }
+  ],
+  "safety": "In real life: hydrogen and oxygen together explode. Never try it at home. The game keeps the gases in separate phials and shows the warning if they are mixed.",
+  "card": {
+   "who": "William Nicholson and Anthony Carlisle",
+   "when": "May 1800, printed July 1800",
+   "where": "London",
+   "why": "The first chemical change made by a battery: electricity can pull a compound apart.",
+   "text": "Weeks after Volta wrote about his pile, Nicholson and Carlisle built one from silver half-crown coins, zinc and wet pasteboard. With two wires in water, bubbles rose from both: twice as much inflammable air at one as vital air at the other. In Amsterdam, Paets van Troostwijk and Deiman had split water with sparks from a friction machine in 1789, so this was the first time with a battery, not the first with electricity."
+  },
+  "numbers": {
+   "engine": "rule water-current: limit 0.00695 g of water per action → 0.00078 g hydrogen (9.3 mL) and 0.0062 g oxygen (4.6 mL) at 20 °C; matches 143 and 72 grains of water displaced (9.3 and 4.7 mL)."
+  },
+  "certainty": "high",
+  "simplifications": [
+   "Eureka's rule puts both gases in the same vessel and names which wire each comes from in its text; the 3-D bench should draw each gas rising into its own phial (hydrogen at −, oxygen at +).",
+   "Their water had no acid or salt added (lab-reactions B #14), which is why it was so slow."
+  ],
+  "sources": [
+   "Eureka: docs/research/entries-late.md #14",
+   "Eureka: docs/research/lab-reactions.md A.9 and B #14",
+   "Eureka: docs/settings/elements-hunt/steps.json card e14",
+   "Eureka: docs/lab-data/rules.json water-current"
+  ]
+ },
+ {
+  "id": "electromagnet",
+  "room": "lab1800",
+  "name": "The electromagnet",
+  "substances": [],
+  "tools": [
+   "electromagnet-bench"
+  ],
+  "newTools": [
+   {
+    "id": "electromagnet-bench",
+    "name": "A compass needle and a wire; Sturgeon's horseshoe of soft iron, varnished, with bare copper wire wound round it in about 18 turns; a single battery cell; an iron bar with a hook for weights",
+    "knownFrom": "ih-1825",
+    "year": 1825,
+    "controls": [
+     {
+      "id": "setup",
+      "label": "On the bench",
+      "options": [
+       {
+        "id": "compass",
+        "label": "a wire stretched over a compass needle (Ørsted, 1820)"
+       },
+       {
+        "id": "sturgeon",
+        "label": "Sturgeon's varnished horseshoe with 18 turns of bare wire (1825)"
+       },
+       {
+        "id": "steel",
+        "label": "the same coil on a horseshoe of hard steel instead of soft iron"
+       }
+      ],
+      "start": "compass"
+     },
+     {
+      "id": "circuit",
+      "label": "The circuit",
+      "options": [
+       {
+        "id": "open",
+        "label": "open"
+       },
+       {
+        "id": "closed",
+        "label": "closed"
+       }
+      ],
+      "start": "open"
+     }
+    ],
+    "uses": [
+     {
+      "id": "watch",
+      "label": "Watch the needle or the iron bar"
+     }
+    ],
+    "outcomes": [
+     {
+      "use": "watch",
+      "when": {
+       "setup": "compass",
+       "circuit": "closed"
+      },
+      "cue": "needle-swings",
+      "text": "The moment the current flows, the compass needle swings round across the wire. Break the circuit and it swings back to north."
+     },
+     {
+      "use": "watch",
+      "when": {
+       "setup": "compass",
+       "circuit": "open"
+      },
+      "cue": "needle-north",
+      "text": "The needle points north and the wire has no effect."
+     },
+     {
+      "use": "watch",
+      "when": {
+       "setup": "sturgeon",
+       "circuit": "closed"
+      },
+      "cue": "holds",
+      "text": "The horseshoe grips the iron bar. Hang on weights: it holds about 9 pounds (4 kg), many times its own weight of about 7 ounces."
+     },
+     {
+      "use": "watch",
+      "when": {
+       "setup": "sturgeon",
+       "circuit": "open"
+      },
+      "cue": "drops",
+      "text": "Break the circuit and the soft iron lets go: the bar and its weights drop at once."
+     },
+     {
+      "use": "watch",
+      "when": {
+       "setup": "steel",
+       "circuit": "open"
+      },
+      "cue": "steel-keeps",
+      "text": "The steel horseshoe keeps some of its magnetism after the current stops, so it does not let the bar go cleanly. Soft iron is what lets the magnet switch off."
+     }
+    ],
+    "sources": [
+     "DSB, Sturgeon, William: https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sturgeon-william (soft iron bar in a solenoid; shellac on the bar insulated it from the bare wires; Society of Arts silver medal and 30 guineas; Henry later insulated the wires themselves)",
+     "Linda Hall Library, William Sturgeon: https://www.lindahall.org/about/news/scientist-of-the-day/william-sturgeon/ (horseshoe of soft iron, 18 turns; announced 1825 in the Society of Arts Transactions)",
+     "Grace's Guide, William Sturgeon: https://gracesguide.co.uk/William_Sturgeon (7-ounce magnet supporting 9 pounds with a single cell)",
+     "Science Museum Group, reconstruction of one of the first electromagnets, 1825: https://collection.sciencemuseumgroup.org.uk/objects/co6684/one-of-the-first-electromagnets-1825-reconstruction",
+     "Smithsonian Libraries, Ørsted's Experimenta circa effectum conflictus electrici in acum magneticam (1820): https://library.si.edu/es/digital-library/book/experimentacirc00orst"
+    ],
+    "certainty": "medium"
+   }
+  ],
+  "steps": [
+   {
+    "do": "Stretch a wire from the pile over a compass needle, along the needle's length, and close the circuit.",
+    "see": "The needle swings round across the wire. Open the circuit and it swings back to north. A current makes magnetism.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "electromagnet-bench",
+      "control": "circuit",
+      "option": "closed"
+     },
+     {
+      "type": "use",
+      "apparatus": "electromagnet-bench",
+      "use": "watch"
+     }
+    ]
+   },
+   {
+    "do": "Take Sturgeon's horseshoe: soft iron, varnished so the bare wire cannot touch the iron, with 18 turns of copper wire round it. Join the ends to a single cell.",
+    "see": "A varnished horseshoe of iron on a stand, with a loose coil of bare copper wire round it.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "electromagnet-bench",
+      "control": "circuit",
+      "option": "open"
+     },
+     {
+      "type": "set",
+      "apparatus": "electromagnet-bench",
+      "control": "setup",
+      "option": "sturgeon"
+     }
+    ]
+   },
+   {
+    "do": "Close the circuit and lift the iron bar to its poles, then hang weights on it.",
+    "see": "It holds about 9 pounds, many times its own weight.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "electromagnet-bench",
+      "control": "circuit",
+      "option": "closed"
+     },
+     {
+      "type": "use",
+      "apparatus": "electromagnet-bench",
+      "use": "watch"
+     }
+    ]
+   },
+   {
+    "do": "Break the circuit.",
+    "see": "The bar and weights drop at once: the magnet switches off.",
+    "act": [
+     {
+      "type": "set",
+      "apparatus": "electromagnet-bench",
+      "control": "circuit",
+      "option": "open"
+     },
+     {
+      "type": "use",
+      "apparatus": "electromagnet-bench",
+      "use": "watch"
+     }
+    ]
+   }
+  ],
+  "wrong": [
+   {
+    "do": "Wind many layers of bare wire tightly on top of each other.",
+    "happens": "The bare turns touch and the current takes the short way through them, so the extra turns do nothing. Sturgeon varnished the iron and kept his few turns apart; Joseph Henry later insulated the wire itself so he could wind many layers."
+   },
+   {
+    "do": "Use a hard steel horseshoe.",
+    "happens": "It keeps some magnetism when the current stops and does not let the bar drop cleanly."
+   },
+   {
+    "do": "Close the circuit with no battery.",
+    "happens": "Nothing: no current, no magnet."
+   }
+  ],
+  "safety": "Low hazard as shown. In real life, a wire joined straight across a big battery gets hot enough to burn, and later lifting magnets crush fingers. The game shows the bar dropping onto a padded block.",
+  "card": {
+   "who": "William Sturgeon (Hans Christian Ørsted found the effect; Joseph Henry made it strong)",
+   "when": "Ørsted 1820; Sturgeon 1825; Henry 1831",
+   "where": "Copenhagen; London (Sturgeon lectured at the Royal Military College, Addiscombe); Albany, New York",
+   "why": "A magnet you can switch on and off: the heart of motors, the telegraph, the telephone and the doorbell.",
+   "text": "In 1820 Ørsted saw a compass needle swing when a current flowed in a wire above it. In 1825 Sturgeon, a self-taught former soldier, wound bare copper wire round a varnished horseshoe of soft iron: with a single cell it held about 9 pounds, and let go the instant the current stopped. The Society of Arts gave him a silver medal and thirty guineas. In 1831 Joseph Henry insulated the wire so he could wind many layers, and his magnet for Yale lifted 2,063 pounds."
+  },
+  "numbers": {
+   "henryYale1831": "Henry's Yale magnet (1831): core about 59½ lb, held 2,063 lb (Smithsonian Archives). His Albany magnet held 750 lb.",
+   "sturgeon1825": "About 18 turns (Linda Hall); a 7-ounce magnet holding 9 lb with one cell (Grace's Guide; the 1825 Transactions not read)."
+  },
+  "certainty": "medium",
+  "sources": [
+   "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sturgeon-william",
+   "https://www.lindahall.org/about/news/scientist-of-the-day/william-sturgeon/",
+   "https://gracesguide.co.uk/William_Sturgeon",
+   "https://collection.sciencemuseumgroup.org.uk/objects/co6684/one-of-the-first-electromagnets-1825-reconstruction",
+   "https://siarchives.si.edu/collections/siris_sic_12432 (Henry's Yale magnet, January 1831)",
+   "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/joseph-henry/ (insulated wire; Yale magnet over 2,000 lb)",
+   "https://library.si.edu/es/digital-library/book/experimentacirc00orst (Ørsted 1820)",
+   "https://www.lindahall.org/about/news/scientist-of-the-day/hans-christian-oersted/ (Ørsted: April 1820 discovery, 21 July 1820 pamphlet)"
+  ]
+ }
+]

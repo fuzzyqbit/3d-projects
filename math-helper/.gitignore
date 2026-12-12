@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+progress.json
+python-original/progress.json
+.idea/
+.vscode/
+.claude/

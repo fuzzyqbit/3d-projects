@@ -1,0 +1,1160 @@
+{
+ "rooms": [
+  {
+   "id": "hq",
+   "name": "Headquarters",
+   "kind": "hq",
+   "period": "the time-guard, outside time",
+   "size": {
+    "x0": -13,
+    "x1": 13,
+    "z0": -34,
+    "z1": 0,
+    "height": 9
+   },
+   "spawn": {
+    "x": 0,
+    "z": -4,
+    "yaw": 0
+   },
+   "surfaces": {
+    "floor": "flags",
+    "wall": "stone",
+    "roof": "plaster"
+   },
+   "area": "hall",
+   "sun": {
+    "dir": [
+     0.3,
+     -1,
+     -0.28
+    ],
+    "color": "#eef3ff",
+    "intensity": 2.0
+   },
+   "hemi": {
+    "sky": "#c8d2e0",
+    "ground": "#8f8a7e",
+    "intensity": 0.45
+   },
+   "look": {
+    "kind": "hall",
+    "sky": "#1c2028",
+    "wall": "#cfc8b8",
+    "floor": "#a8a294",
+    "light": "#fff1dc",
+    "haze": "#3a4048",
+    "accent": "#d4a45a"
+   },
+   "portals": [
+    {
+     "to": "nile",
+     "x": -13,
+     "z": -9,
+     "yaw": -1.5707963267948966,
+     "w": 2.8,
+     "h": 4.4
+    },
+    {
+     "to": "smithy",
+     "x": -13,
+     "z": -21,
+     "yaw": -1.5707963267948966,
+     "w": 2.8,
+     "h": 4.4
+    },
+    {
+     "to": "classical",
+     "x": 0,
+     "z": -34,
+     "yaw": 3.141592653589793,
+     "w": 2.8,
+     "h": 4.4
+    },
+    {
+     "to": "lab1660",
+     "x": 13,
+     "z": -21,
+     "yaw": 1.5707963267948966,
+     "w": 2.8,
+     "h": 4.4
+    },
+    {
+     "to": "steam",
+     "x": 13,
+     "z": -9,
+     "yaw": 1.5707963267948966,
+     "w": 2.8,
+     "h": 4.4
+    },
+    {
+     "to": "vault",
+     "x": 8.5,
+     "z": 0,
+     "yaw": 0,
+     "w": 2.8,
+     "h": 4.4,
+     "sealed": true
+    }
+   ],
+   "benches": [
+    {
+     "id": "map",
+     "kind": "map",
+     "x": 0,
+     "z": -17,
+     "yaw": 0,
+     "w": 3.2,
+     "d": 1.6
+    },
+    {
+     "id": "casebook",
+     "kind": "desk",
+     "x": 5.5,
+     "z": -5,
+     "yaw": -1.5707963267948966
+    },
+    {
+     "id": "armoury",
+     "kind": "armoury",
+     "x": -5.5,
+     "z": -5,
+     "yaw": 1.5707963267948966
+    }
+   ],
+   "lamps": [
+    {
+     "x": 0,
+     "y": 6.6,
+     "z": -9,
+     "color": "#fff1dc",
+     "power": 520,
+     "range": 18,
+     "shadow": true
+    },
+    {
+     "x": 0,
+     "y": 6.6,
+     "z": -21,
+     "color": "#fff1dc",
+     "power": 520,
+     "range": 18,
+     "shadow": true
+    },
+    {
+     "x": 0,
+     "y": 6.6,
+     "z": -31,
+     "color": "#fff1dc",
+     "power": 520,
+     "range": 18,
+     "shadow": true
+    },
+    {
+     "x": 5.72,
+     "y": 1.5,
+     "z": -5.55,
+     "color": "#ffb060",
+     "power": 60,
+     "range": 5,
+     "flicker": 0.04,
+     "what": "the lamp on the casebook desk"
+    },
+    {
+     "x": -5.85,
+     "y": 1.9,
+     "z": -5,
+     "color": "#8fd0ff",
+     "power": 45,
+     "range": 4.5,
+     "what": "the blue of the cells on the armoury rack"
+    },
+    {
+     "x": 0,
+     "y": 1.7,
+     "z": -19.2,
+     "color": "#9cc4ff",
+     "power": 70,
+     "range": 5,
+     "what": "the river of time on the map table"
+    }
+   ],
+   "solids": [
+    {
+     "x": 0,
+     "z": -20,
+     "w": 3.2,
+     "d": 4.4,
+     "h": 0.92,
+     "what": "the map table, running on from its bench down the middle of the hall"
+    },
+    {
+     "x": -6.25,
+     "z": -5,
+     "w": 0.5,
+     "d": 2.4,
+     "h": 2.4,
+     "what": "the armoury rack"
+    },
+    {
+     "x": 6.25,
+     "z": -5,
+     "w": 0.5,
+     "d": 2.4,
+     "h": 2.6,
+     "what": "the shelves of casebooks"
+    },
+    {
+     "x": -2.25,
+     "z": -19.3,
+     "w": 0.9,
+     "d": 4.2,
+     "h": 1.8,
+     "what": "the squad, waiting along the map table"
+    },
+    {
+     "x": 2.25,
+     "z": -19.3,
+     "w": 0.9,
+     "d": 4.2,
+     "h": 1.8,
+     "what": "the rest of the squad, waiting along the map table's other side"
+    }
+   ]
+  },
+  {
+   "id": "nile",
+   "name": "On the Nile",
+   "kind": "workshop",
+   "period": "Egypt, about 1300 BC",
+   "size": {
+    "x0": -8,
+    "x1": 8,
+    "z0": -14,
+    "z1": 0,
+    "height": 3.2
+   },
+   "spawn": {
+    "x": 0,
+    "z": -2.6,
+    "yaw": 0
+   },
+   "portalBack": {
+    "to": "hq",
+    "x": 0,
+    "z": 0,
+    "yaw": 0,
+    "w": 2.8,
+    "h": 4.4
+   },
+   "surfaces": {
+    "floor": "mud",
+    "wall": "mud",
+    "roof": null
+   },
+   "area": "day",
+   "look": {
+    "kind": "nile",
+    "sky": "#6aa2dc",
+    "wall": "#c8a070",
+    "floor": "#d8b47a",
+    "light": "#fff2d0",
+    "haze": "#e8d2a8",
+    "accent": "#5a7a9a"
+   },
+   "benches": [
+    {
+     "id": "yard-bench",
+     "x": -3.6,
+     "z": -6.5,
+     "yaw": 0
+    },
+    {
+     "id": "by-the-water",
+     "x": 3.6,
+     "z": -9.5,
+     "yaw": 0
+    }
+   ],
+   "lamps": [],
+   "sun": {
+    "dir": [
+     -0.45,
+     -1,
+     -0.35
+    ],
+    "color": "#fff1d8",
+    "intensity": 3.4
+   },
+   "hemi": {
+    "sky": "#9ec2e8",
+    "ground": "#c8a070",
+    "intensity": 1.1
+   },
+   "sky": true,
+   "solids": [
+    {
+     "x": 5.35,
+     "z": -13.55,
+     "w": 0.36,
+     "d": 0.36,
+     "h": 1.95,
+     "what": "shaduf pillar"
+    },
+    {
+     "x": 6.45,
+     "z": -13.55,
+     "w": 0.36,
+     "d": 0.36,
+     "h": 1.95,
+     "what": "shaduf pillar"
+    },
+    {
+     "x": -7.15,
+     "z": -6.975,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.113,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -7.725,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.225,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -8.475,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.338,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -9.225,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.45,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -9.975,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.562,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -10.725,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.675,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -11.475,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.787,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -12.225,
+     "w": 1.6,
+     "d": 0.75,
+     "h": 0.9,
+     "what": "the ramp, rising"
+    },
+    {
+     "x": -7.15,
+     "z": -13.275,
+     "w": 1.6,
+     "d": 1.35,
+     "h": 0.9,
+     "what": "the limestone course at the ramp top"
+    },
+    {
+     "x": -7.15,
+     "z": -4.825,
+     "w": 0.9,
+     "d": 2.15,
+     "h": 0.85,
+     "what": "the block on its sledge"
+    },
+    {
+     "x": -4.4,
+     "z": -13.2,
+     "w": 1.2,
+     "d": 0.8,
+     "h": 0.65,
+     "what": "a block being dressed"
+    },
+    {
+     "x": 6.05,
+     "z": -10.7,
+     "w": 0.22,
+     "d": 0.22,
+     "h": 3.0,
+     "what": "shade-roof post"
+    },
+    {
+     "x": 6.05,
+     "z": -7.7,
+     "w": 0.22,
+     "d": 0.22,
+     "h": 3.0,
+     "what": "shade-roof post"
+    },
+    {
+     "x": 6.05,
+     "z": -4.7,
+     "w": 0.22,
+     "d": 0.22,
+     "h": 3.0,
+     "what": "shade-roof post"
+    },
+    {
+     "x": 6.05,
+     "z": -2.3,
+     "w": 0.22,
+     "d": 0.22,
+     "h": 3.0,
+     "what": "shade-roof post"
+    },
+    {
+     "x": -7.1,
+     "z": -1.1,
+     "w": 0.4,
+     "d": 0.4,
+     "h": 4.0,
+     "what": "palm"
+    },
+    {
+     "x": -5.6,
+     "z": -11.9,
+     "w": 0.4,
+     "d": 0.4,
+     "h": 4.0,
+     "what": "palm"
+    },
+    {
+     "x": 7.45,
+     "z": -12.75,
+     "w": 0.4,
+     "d": 0.4,
+     "h": 4.0,
+     "what": "palm"
+    }
+   ]
+  },
+  {
+   "id": "smithy",
+   "name": "A Bronze Age smithy",
+   "kind": "workshop",
+   "period": "about 1500 BC",
+   "size": {
+    "x0": -6,
+    "x1": 6,
+    "z0": -11,
+    "z1": 0,
+    "height": 4.4
+   },
+   "spawn": {
+    "x": 0,
+    "z": -2.6,
+    "yaw": 0
+   },
+   "portalBack": {
+    "to": "hq",
+    "x": 0,
+    "z": 0,
+    "yaw": 0,
+    "w": 2.8,
+    "h": 4.4
+   },
+   "surfaces": {
+    "floor": "mud",
+    "wall": "mud",
+    "roof": "timber"
+   },
+   "area": "fire",
+   "look": {
+    "kind": "smithy",
+    "sky": "#1a100a",
+    "wall": "#4a3020",
+    "floor": "#3a2818",
+    "light": "#ff7424",
+    "haze": "#5a3a26",
+    "accent": "#ffb050"
+   },
+   "benches": [
+    {
+     "id": "anvil-stone",
+     "x": -2.6,
+     "z": -6.2,
+     "yaw": 0
+    },
+    {
+     "id": "casting-bench",
+     "x": 2.8,
+     "z": -5.4,
+     "yaw": 0
+    }
+   ],
+   "lamps": [
+    {
+     "x": 0,
+     "y": 0.7,
+     "z": -8.6,
+     "color": "#ff8a40",
+     "power": 760,
+     "range": 10,
+     "flicker": 0.22
+    },
+    {
+     "x": -3,
+     "y": 2.6,
+     "z": -3,
+     "color": "#ffb070",
+     "power": 132,
+     "range": 6,
+     "flicker": 0.05
+    }
+   ],
+   "sun": {
+    "dir": [
+     0.25,
+     -1,
+     0.15
+    ],
+    "color": "#ffe2bc",
+    "intensity": 2.2
+   },
+   "hemi": {
+    "sky": "#9a948a",
+    "ground": "#4a3828",
+    "intensity": 1.0
+   },
+   "solids": [
+    {
+     "x": 0,
+     "z": -8.6,
+     "w": 1.4,
+     "d": 1.4,
+     "h": 0.55
+    },
+    {
+     "x": -5.76,
+     "z": -7.325,
+     "w": 0.48,
+     "d": 6.55,
+     "h": 0.6,
+     "what": "the mud ledge and the crucibles on it"
+    },
+    {
+     "x": 4.55,
+     "z": -9.75,
+     "w": 2.3,
+     "d": 1.9,
+     "h": 0.55,
+     "what": "the charcoal heap"
+    }
+   ]
+  },
+  {
+   "id": "classical",
+   "name": "Greek and Roman engineers",
+   "kind": "workshop",
+   "period": "about 250 BC to AD 100",
+   "size": {
+    "x0": -8,
+    "x1": 8,
+    "z0": -15,
+    "z1": 0,
+    "height": 6.5
+   },
+   "spawn": {
+    "x": 0,
+    "z": -2.6,
+    "yaw": 0
+   },
+   "portalBack": {
+    "to": "hq",
+    "x": 0,
+    "z": 0,
+    "yaw": 0,
+    "w": 2.8,
+    "h": 4.4
+   },
+   "surfaces": {
+    "floor": "flags",
+    "wall": "stone",
+    "roof": "timber"
+   },
+   "area": "day",
+   "look": {
+    "kind": "classical",
+    "sky": "#5f98d6",
+    "wall": "#e0d2b4",
+    "floor": "#b8a88a",
+    "light": "#fff4dc",
+    "haze": "#e8dcc4",
+    "accent": "#b5603a"
+   },
+   "benches": [
+    {
+     "id": "screw-bench",
+     "x": -4,
+     "z": -6,
+     "yaw": 0
+    },
+    {
+     "id": "crane-bench",
+     "x": 4,
+     "z": -6,
+     "yaw": 0
+    },
+    {
+     "id": "mill-bench",
+     "x": 0,
+     "z": -11,
+     "yaw": 0
+    }
+   ],
+   "lamps": [
+    {
+     "x": 6.5,
+     "y": 2.2,
+     "z": -13,
+     "color": "#ffc070",
+     "power": 88,
+     "range": 5,
+     "flicker": 0.08
+    }
+   ],
+   "sun": {
+    "dir": [
+     0.5,
+     -1,
+     -0.45
+    ],
+    "color": "#fff3dc",
+    "intensity": 2.8
+   },
+   "hemi": {
+    "sky": "#a8c8ec",
+    "ground": "#b8a080",
+    "intensity": 0.9
+   },
+   "sky": true,
+   "solids": [
+    {
+     "x": 6.45,
+     "z": -13.8,
+     "w": 0.6,
+     "d": 0.6,
+     "h": 4.5,
+     "what": "portico column"
+    },
+    {
+     "x": 6.45,
+     "z": -10.9,
+     "w": 0.6,
+     "d": 0.6,
+     "h": 4.5,
+     "what": "portico column"
+    },
+    {
+     "x": 6.45,
+     "z": -8.0,
+     "w": 0.6,
+     "d": 0.6,
+     "h": 4.5,
+     "what": "portico column"
+    },
+    {
+     "x": 6.45,
+     "z": -5.1,
+     "w": 0.6,
+     "d": 0.6,
+     "h": 4.5,
+     "what": "portico column"
+    },
+    {
+     "x": 6.45,
+     "z": -2.2,
+     "w": 0.6,
+     "d": 0.6,
+     "h": 4.5,
+     "what": "portico column"
+    },
+    {
+     "x": -6.0,
+     "z": -13.0,
+     "w": 4,
+     "d": 1.5,
+     "h": 4.1,
+     "what": "the treadwheel"
+    },
+    {
+     "x": -6.6,
+     "z": -11.25,
+     "w": 0.5,
+     "d": 0.5,
+     "h": 3.0,
+     "what": "crane foot"
+    },
+    {
+     "x": -6.6,
+     "z": -14.75,
+     "w": 0.5,
+     "d": 0.5,
+     "h": 3.0,
+     "what": "crane foot"
+    },
+    {
+     "x": -3.6,
+     "z": -13.0,
+     "w": 1.6,
+     "d": 0.8,
+     "h": 0.8,
+     "what": "the block on the hoist"
+    },
+    {
+     "x": -0.35,
+     "z": -14.6,
+     "w": 14.5,
+     "d": 0.8,
+     "h": 1.35,
+     "what": "the mill race"
+    },
+    {
+     "x": -7.1,
+     "z": -7.4,
+     "w": 0.8,
+     "d": 5.4,
+     "h": 1.1,
+     "what": "squared timbers"
+    },
+    {
+     "x": -7.25,
+     "z": -2.6,
+     "w": 0.7,
+     "d": 3.2,
+     "h": 0.65,
+     "what": "logs"
+    },
+    {
+     "x": -4.35,
+     "z": -9.85,
+     "w": 3.1,
+     "d": 3.5,
+     "h": 0.8,
+     "what": "stone being worked"
+    },
+    {
+     "x": 3.8,
+     "z": -10.6,
+     "w": 3.2,
+     "d": 0.3,
+     "h": 1.37,
+     "what": "timber on saw trestles"
+    },
+    {
+     "x": 7.35,
+     "z": -10.1,
+     "w": 0.9,
+     "d": 4.6,
+     "h": 1.26,
+     "what": "the water screw on trestles"
+    }
+   ]
+  },
+  {
+   "id": "lab1660",
+   "name": "A natural philosopher's laboratory",
+   "kind": "lab",
+   "period": "the 1660s",
+   "size": {
+    "x0": -6,
+    "x1": 6,
+    "z0": -10,
+    "z1": 0,
+    "height": 4.6
+   },
+   "spawn": {
+    "x": 0,
+    "z": -2.6,
+    "yaw": 0
+   },
+   "portalBack": {
+    "to": "hq",
+    "x": 0,
+    "z": 0,
+    "yaw": 0,
+    "w": 2.8,
+    "h": 4.4
+   },
+   "surfaces": {
+    "floor": "planks",
+    "wall": "panel",
+    "roof": "timber"
+   },
+   "area": "lamp",
+   "look": {
+    "kind": "lab1660",
+    "sky": "#1a120a",
+    "wall": "#4a2e18",
+    "floor": "#5a3c22",
+    "light": "#ffb85a",
+    "haze": "#3a2614",
+    "accent": "#a8b8cc"
+   },
+   "benches": [
+    {
+     "id": "pump-table",
+     "x": -2.6,
+     "z": -5.5,
+     "yaw": 0
+    },
+    {
+     "id": "optics-table",
+     "x": 2.8,
+     "z": -5.5,
+     "yaw": 0
+    }
+   ],
+   "lamps": [
+    {
+     "x": -2.6,
+     "y": 1.35,
+     "z": -5.9,
+     "color": "#ffa848",
+     "power": 154,
+     "range": 5,
+     "shadow": true,
+     "flicker": 0.12
+    },
+    {
+     "x": 2.8,
+     "y": 1.35,
+     "z": -5.9,
+     "color": "#ffa848",
+     "power": 154,
+     "range": 5,
+     "shadow": true,
+     "flicker": 0.12
+    },
+    {
+     "x": 0,
+     "y": 3.6,
+     "z": -3,
+     "color": "#ffb060",
+     "power": 300,
+     "range": 12,
+     "flicker": 0.06
+    }
+   ],
+   "sun": {
+    "dir": [
+     1,
+     -0.55,
+     0.1
+    ],
+    "color": "#c8d4e6",
+    "intensity": 0.9
+   },
+   "hemi": {
+    "sky": "#6a7080",
+    "ground": "#2a1a0e",
+    "intensity": 0.7
+   },
+   "solids": [
+    {
+     "x": 4.94,
+     "z": -1.5,
+     "w": 0.72,
+     "d": 0.5,
+     "h": 1.55,
+     "what": "Boyle's air pump"
+    },
+    {
+     "x": 5.34,
+     "z": -4.4,
+     "w": 1.26,
+     "d": 2.0,
+     "h": 0.8,
+     "what": "the side table and stools"
+    },
+    {
+     "x": 5.055,
+     "z": -8.555,
+     "w": 1.29,
+     "d": 2.09,
+     "h": 1.13,
+     "what": "the globes"
+    },
+    {
+     "x": -5.73,
+     "z": -1.095,
+     "w": 0.44,
+     "d": 1.31,
+     "h": 1.2,
+     "what": "the tube table"
+    },
+    {
+     "x": -4.1,
+     "z": -0.36,
+     "w": 1.14,
+     "d": 0.58,
+     "h": 0.82,
+     "what": "the chest"
+    },
+    {
+     "x": -5.555,
+     "z": -8.6,
+     "w": 0.89,
+     "d": 1.16,
+     "h": 2.7,
+     "what": "Newton's stand"
+    },
+    {
+     "x": -4.4,
+     "z": -9.8,
+     "w": 2.6,
+     "d": 0.4,
+     "h": 2.8,
+     "what": "bookcase"
+    },
+    {
+     "x": 2.75,
+     "z": -9.8,
+     "w": 2.2,
+     "d": 0.4,
+     "h": 2.8,
+     "what": "bookcase"
+    },
+    {
+     "x": 0.0,
+     "z": -9.65,
+     "w": 2.4,
+     "d": 0.7,
+     "h": 1.2,
+     "what": "the fireplace"
+    }
+   ]
+  },
+  {
+   "id": "steam",
+   "name": "An engine house",
+   "kind": "workshop",
+   "period": "the steam age, 1712 to 1790",
+   "size": {
+    "x0": -7,
+    "x1": 7,
+    "z0": -16,
+    "z1": 0,
+    "height": 11
+   },
+   "spawn": {
+    "x": 0,
+    "z": -2.6,
+    "yaw": 0
+   },
+   "portalBack": {
+    "to": "hq",
+    "x": 0,
+    "z": 0,
+    "yaw": 0,
+    "w": 2.8,
+    "h": 4.4
+   },
+   "surfaces": {
+    "floor": "flags",
+    "wall": "brick",
+    "roof": "timber"
+   },
+   "area": "fire",
+   "look": {
+    "kind": "steam",
+    "sky": "#6a6e72",
+    "wall": "#5a3424",
+    "floor": "#3a3632",
+    "light": "#ff6a20",
+    "haze": "#8a8e92",
+    "accent": "#d8dce0"
+   },
+   "benches": [
+    {
+     "id": "fitting-bench",
+     "x": -4,
+     "z": -5,
+     "yaw": 0
+    },
+    {
+     "id": "valve-bench",
+     "x": 4,
+     "z": -5,
+     "yaw": 0
+    }
+   ],
+   "lamps": [
+    {
+     "x": 0,
+     "y": 0.9,
+     "z": -14.8,
+     "color": "#ff8a40",
+     "power": 900,
+     "range": 12,
+     "flicker": 0.2
+    },
+    {
+     "x": -4,
+     "y": 3.4,
+     "z": -5.2,
+     "color": "#ffb466",
+     "power": 264,
+     "range": 7,
+     "flicker": 0.05
+    }
+   ],
+   "sun": {
+    "dir": [
+     0.6,
+     -1,
+     0.3
+    ],
+    "color": "#d8dce4",
+    "intensity": 2.6
+   },
+   "hemi": {
+    "sky": "#9aa0a8",
+    "ground": "#3a3430",
+    "intensity": 0.9
+   },
+   "solids": [
+    {
+     "x": 0,
+     "z": -14.6,
+     "w": 3.2,
+     "d": 2.2,
+     "h": 2.2
+    },
+    {
+     "x": 3.75,
+     "z": -13.0,
+     "w": 1.3,
+     "d": 1.3,
+     "h": 3.95,
+     "what": "the cylinder bed"
+    },
+    {
+     "x": 2.27,
+     "z": -11.82,
+     "w": 0.24,
+     "d": 0.24,
+     "h": 3.0,
+     "what": "platform post"
+    },
+    {
+     "x": 4.95,
+     "z": -11.0,
+     "w": 1.2,
+     "d": 0.9,
+     "h": 0.75,
+     "what": "the hot well"
+    },
+    {
+     "x": -3.3,
+     "z": -14.5,
+     "w": 3.0,
+     "d": 2.5,
+     "h": 1.2,
+     "what": "the coal heap"
+    },
+    {
+     "x": -6.575,
+     "z": -2.05,
+     "w": 0.75,
+     "d": 2.1,
+     "h": 0.95,
+     "what": "Watt's bench"
+    },
+    {
+     "x": -6.55,
+     "z": -0.5,
+     "w": 0.5,
+     "d": 0.4,
+     "h": 1.0,
+     "what": "the stove"
+    }
+   ]
+  },
+  {
+   "id": "vault",
+   "name": "The Vault",
+   "kind": "vault",
+   "period": "the far future",
+   "size": {
+    "x0": -10,
+    "x1": 10,
+    "z0": -18,
+    "z1": 0,
+    "height": 7
+   },
+   "spawn": {
+    "x": 0,
+    "z": -3,
+    "yaw": 0
+   },
+   "portalBack": {
+    "to": "hq",
+    "x": 0,
+    "z": 0,
+    "yaw": 0,
+    "w": 2.8,
+    "h": 4.4
+   },
+   "surfaces": {
+    "floor": "vaultfloor",
+    "wall": "vaultwall"
+   },
+   "sky": true,
+   "area": "vault",
+   "look": {
+    "kind": "vault",
+    "sky": "#03030a",
+    "wall": "#1b1e2a",
+    "floor": "#0e1018",
+    "light": "#8f6bff",
+    "haze": "#33245e",
+    "accent": "#7a44ff"
+   },
+   "benches": [],
+   "lamps": [],
+   "sun": {
+    "dir": [
+     0.3,
+     -1,
+     0.44
+    ],
+    "color": "#aebcff",
+    "intensity": 2.0
+   },
+   "hemi": {
+    "sky": "#3a4272",
+    "ground": "#16131f",
+    "intensity": 0.62
+   },
+   "solids": []
+  }
+ ]
+}

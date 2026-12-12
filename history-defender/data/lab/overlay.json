@@ -1,0 +1,5149 @@
+{
+  "about": "Inventors' Hall additions to Eureka's lab data (docs/data/lab/*.json, which stay exact copies). Merged at load time by docs/js/core/lab/load.js (mergeOverlay) and checked by validateLabData, hallProblems and findRuleTies. Every substance, tool and rule here has sources and a certainty: high = two independent reliable sources agree, medium = one reliable source, low = unconfirmed. 'Eureka: docs/research/...' sources are the owner's fact-checked Eureka research at ~/code/Eureka. The colours are drawing choices taken from each substance's own look words, not facts; each names the word it comes from.",
+  "substances": [
+    {
+      "id": "nitrogen-dioxide",
+      "name": "nitrogen dioxide",
+      "oldNames": [
+        "nitrous vapour"
+      ],
+      "formula": "NO₂",
+      "kind": "compound",
+      "molarMass": 46.005,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "gas": "a red-brown gas with a choking smell"
+      },
+      "group": "gas",
+      "knownFrom": "1660",
+      "hazard": "Very poisonous to breathe.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B1b (Nitrogen dioxide: red fumes seen by 1660 from aqua fortis on metals)",
+        "https://en.wikipedia.org/wiki/Nitrogen_dioxide"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 0,
+        "max": 150,
+        "why": "The lab treats the fumes as a gas only: mixed with air they do not condense at room temperature (the pure substance boils at 21 °C)."
+      },
+      "offShelf": true,
+      "dissolvesInWater": true
+    },
+    {
+      "id": "sulfur-dioxide",
+      "name": "sulfur dioxide",
+      "oldNames": [],
+      "formula": "SO₂",
+      "kind": "compound",
+      "molarMass": 64.058,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "gas": "a colourless gas with a choking smell"
+      },
+      "group": "gas",
+      "knownFrom": "1660",
+      "hazard": "Choking and poisonous.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.6 (sulfur burns to SO2: G4, GA4, W-S)",
+        "https://en.wikipedia.org/wiki/Sulfur_dioxide"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 0,
+        "max": 1300,
+        "why": "The lab treats it as a gas only (it boils at −10 °C)."
+      },
+      "offShelf": true,
+      "dissolvesInWater": true
+    },
+    {
+      "id": "zinc-nitrate",
+      "name": "zinc nitrate",
+      "oldNames": [],
+      "formula": "Zn(NO₃)₂",
+      "kind": "compound",
+      "molarMass": 189.388,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zinc_nitrate"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "copper-nitrate",
+      "name": "copper nitrate",
+      "oldNames": [],
+      "formula": "Cu(NO₃)₂",
+      "kind": "compound",
+      "molarMass": 187.554,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a salt dissolved in the liquid, green while the acid is strong and blue when thinned"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B4 (Copper(II) nitrate)",
+        "Eureka: docs/research/lab-reactions.md A.1 (green in strong acid, blue with water: R9, R1)"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "silver-nitrate",
+      "name": "silver nitrate",
+      "oldNames": [],
+      "formula": "AgNO₃",
+      "kind": "compound",
+      "molarMass": 169.872,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a colourless salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": "Stains skin black.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silver_nitrate"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "mercury-nitrate",
+      "name": "mercury nitrate",
+      "oldNames": [],
+      "formula": "Hg(NO₃)₂",
+      "kind": "compound",
+      "molarMass": 324.6,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a colourless salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": "Very poisonous.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mercury(II)_nitrate"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "calcium-nitrate",
+      "name": "calcium nitrate",
+      "oldNames": [],
+      "formula": "Ca(NO₃)₂",
+      "kind": "compound",
+      "molarMass": 164.086,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calcium_nitrate"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "calcium-sulfate",
+      "name": "calcium sulfate",
+      "oldNames": [
+        "gypsum"
+      ],
+      "formula": "CaSO₄",
+      "kind": "compound",
+      "molarMass": 136.134,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a white crust"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.2 (G6)",
+        "https://en.wikipedia.org/wiki/Calcium_sulfate"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is a crust in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "caustic-soda",
+      "name": "caustic soda",
+      "oldNames": [],
+      "formula": "NaOH",
+      "kind": "compound",
+      "molarMass": 39.997,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": "Burns skin and eyes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chloralkali_process"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "potassium-sulfate",
+      "name": "potassium sulfate",
+      "oldNames": [
+        "vitriolated tartar"
+      ],
+      "formula": "K₂SO₄",
+      "kind": "compound",
+      "molarMass": 174.252,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Potassium_sulfate"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "sodium-bisulfate",
+      "name": "sodium hydrogen sulfate",
+      "oldNames": [],
+      "formula": "NaHSO₄",
+      "kind": "compound",
+      "molarMass": 120.054,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a white solid left in the acid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://www.chemguide.co.uk/inorganic/group7/halideions.html"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 300,
+        "why": "Left in the strong acid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "aqua-regia",
+      "name": "aqua regia",
+      "oldNames": [],
+      "formula": "1 HNO₃ to 3 HCl",
+      "kind": "mixture",
+      "molarMass": 172.386,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "liquid": "a yellow to orange fuming liquid"
+      },
+      "group": "acid",
+      "knownFrom": "1660",
+      "hazard": "Gives off chlorine and other poisonous fumes.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B3 (Aqua regia: Boyle 1664 mixed aqua fortis with spirit of salt; colourless at first, turning yellow to orange)",
+        "https://cameochemicals.noaa.gov/chemical/21245"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Made fresh and used at once; it soon breaks down."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "gold-chloride",
+      "name": "gold chloride",
+      "oldNames": [
+        "gold dissolved in aqua regia"
+      ],
+      "formula": "HAuCl₄",
+      "kind": "compound",
+      "molarMass": 339.775,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a yellow salt dissolved in the liquid"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.1 (aqua regia: LBMA, W-Au, R7)",
+        "https://edu.rsc.org/magnificent-molecules/aqua-regia/3007792.article"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 0,
+        "max": 90,
+        "why": "Here it is dissolved in the liquid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "amalgam",
+      "name": "amalgam",
+      "oldNames": [],
+      "formula": "mercury with another metal",
+      "kind": "mixture",
+      "molarMass": 1,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a soft, silvery paste"
+      },
+      "group": "metal",
+      "knownFrom": "1660",
+      "hazard": "Gives off mercury vapour.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amalgam_(chemistry)",
+        "Eureka: docs/research/lab-reactions.md A.12 item 6 (WP-Amalgam)"
+      ],
+      "certainty": "medium",
+      "vouch": {
+        "min": -38.83,
+        "max": 300,
+        "why": "A paste of mercury and another metal. The lab treats it as one substance; its amounts are its own (one unit is one gram)."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "syrup-of-violets",
+      "name": "syrup of violets",
+      "oldNames": [],
+      "formula": "a syrup of violet flowers",
+      "kind": "mixture",
+      "molarMass": 1000,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "liquid": "a violet-blue syrup"
+      },
+      "group": "other",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 1,
+        "max": 90,
+        "why": "A plant syrup; the lab treats it as one substance and its amounts are its own."
+      }
+    },
+    {
+      "id": "violets-red",
+      "name": "reddened syrup of violets",
+      "oldNames": [],
+      "formula": "syrup of violets turned by an acid",
+      "kind": "mixture",
+      "molarMass": 1000,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "liquid": "a red syrup"
+      },
+      "group": "other",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 1,
+        "max": 90,
+        "why": "Syrup of violets after an acid."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "violets-green",
+      "name": "greened syrup of violets",
+      "oldNames": [],
+      "formula": "syrup of violets turned by an alkali",
+      "kind": "mixture",
+      "molarMass": 1000,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "liquid": "a green syrup"
+      },
+      "group": "other",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 1,
+        "max": 90,
+        "why": "Syrup of violets after an alkali."
+      },
+      "offShelf": true
+    },
+    {
+      "id": "iron-hydroxide",
+      "name": "iron hydroxide",
+      "oldNames": [],
+      "formula": "Fe(OH)₂",
+      "kind": "compound",
+      "molarMass": 89.859,
+      "melt": null,
+      "boil": null,
+      "sublime": null,
+      "neverCondenses": false,
+      "look": {
+        "solid": "a dirty green, jelly-like solid that slowly darkens in the air"
+      },
+      "group": "salt",
+      "knownFrom": "1660",
+      "hazard": null,
+      "sources": [
+        "https://www.chemguide.co.uk/inorganic/transition/iron.html",
+        "https://edu.rsc.org/download?ac=513938",
+        "https://en.wikipedia.org/wiki/Iron(II)_hydroxide"
+      ],
+      "certainty": "high",
+      "vouch": {
+        "min": 0,
+        "max": 60,
+        "why": "A solid that settles out of the liquid."
+      },
+      "offShelf": true
+    }
+  ],
+  "tools": [
+    {
+      "id": "boyle-air-pump",
+      "name": "Boyle and Hooke's air pump: a glass receiver of about 30 wine quarts on a brass cylinder about 14 inches long, worked by a rack and handle",
+      "knownFrom": "1660",
+      "year": 1660,
+      "controls": [
+        {
+          "id": "inside",
+          "label": "In the receiver",
+          "options": [
+            {
+              "id": "bladder",
+              "label": "a lamb's bladder, tied off with a little air in it"
+            },
+            {
+              "id": "candle",
+              "label": "a lit candle"
+            },
+            {
+              "id": "watch",
+              "label": "a ticking watch hung on a thread"
+            },
+            {
+              "id": "tube",
+              "label": "a tube of quicksilver standing in a dish (a Torricelli tube)"
+            }
+          ],
+          "start": "bladder"
+        },
+        {
+          "id": "air",
+          "label": "The receiver",
+          "hidden": true,
+          "options": [
+            {
+              "id": "full",
+              "label": "full of air"
+            },
+            {
+              "id": "out",
+              "label": "pumped out"
+            }
+          ],
+          "start": "full"
+        }
+      ],
+      "uses": [
+        {
+          "id": "pump",
+          "label": "Work the pump: turn the handle up and down, turning the stopcock and valve each stroke"
+        },
+        {
+          "id": "let-in",
+          "label": "Open the stopcock and let the air back in"
+        }
+      ],
+      "outcomes": [
+        {
+          "use": "pump",
+          "when": {
+            "inside": "bladder"
+          },
+          "sets": {
+            "air": "out"
+          },
+          "cue": "bladder-swells",
+          "text": "As the air around it is drawn out, the limp bladder swells until it looks fully blown up. Boyle saw a bladder blown full in the same way swell and burst. The air inside it has a spring, and nothing outside now presses back."
+        },
+        {
+          "use": "pump",
+          "when": {
+            "inside": "candle"
+          },
+          "sets": {
+            "air": "out"
+          },
+          "cue": "candle-out",
+          "text": "The flame shrinks and dims as you pump, and goes out about two minutes after the pumping began."
+        },
+        {
+          "use": "pump",
+          "when": {
+            "inside": "watch"
+          },
+          "sets": {
+            "air": "out"
+          },
+          "cue": "watch-silent",
+          "text": "The ticking grows fainter with each stroke, until even with your ear at the glass you can hardly hear it."
+        },
+        {
+          "use": "pump",
+          "when": {
+            "inside": "tube"
+          },
+          "sets": {
+            "air": "out"
+          },
+          "cue": "mercury-falls",
+          "text": "At the first stroke the quicksilver in the tube drops; with each stroke it falls further, down towards the dish, though it never quite all runs out. In a small receiver Boyle saw it fall 18½ inches at the first stroke."
+        },
+        {
+          "use": "let-in",
+          "when": {
+            "air": "out",
+            "inside": "bladder"
+          },
+          "sets": {
+            "air": "full"
+          },
+          "cue": "air-in",
+          "text": "Air rushes in with a hiss and the bladder goes limp again."
+        },
+        {
+          "use": "let-in",
+          "when": {
+            "air": "out",
+            "inside": "candle"
+          },
+          "sets": {
+            "air": "full"
+          },
+          "cue": "air-in",
+          "text": "Air rushes in with a hiss. The candle stays out: it has to be lit again."
+        },
+        {
+          "use": "let-in",
+          "when": {
+            "air": "out",
+            "inside": "watch"
+          },
+          "sets": {
+            "air": "full"
+          },
+          "cue": "watch-heard",
+          "text": "Air rushes in, and the ticking can be heard again, even from about two feet away."
+        },
+        {
+          "use": "let-in",
+          "when": {
+            "air": "out",
+            "inside": "tube"
+          },
+          "sets": {
+            "air": "full"
+          },
+          "cue": "mercury-rises",
+          "text": "Air rushes in, and at once the quicksilver is pushed back up the tube to where it stood before. It is the weight and spring of the air outside that holds it up."
+        },
+        {
+          "use": "let-in",
+          "when": {
+            "air": "full"
+          },
+          "cue": "nothing",
+          "text": "Nothing happens: the receiver is already full of air."
+        }
+      ],
+      "sources": [
+        "Boyle, New Experiments Physico-Mechanicall, Touching the Spring of the Air (Oxford, 1660), the pump's description and Experiments 5, 10, 17 and 27: https://distantreader.org/stacks/earlyprint/txt/A29003.txt",
+        "Science History Institute digitised copy: https://digital.sciencehistory.org/works/j3860811k",
+        "Eureka: docs/lab-data/tools.json air-pump (knownFrom 1660)"
+      ],
+      "certainty": "medium"
+    },
+    {
+      "id": "florentine-thermometer",
+      "name": "A Florentine thermometer: a sealed glass bulb and stem of spirit of wine (alcohol), marked in fifty degrees with enamel dots",
+      "knownFrom": "1660",
+      "year": 1660,
+      "controls": [
+        {
+          "id": "in",
+          "label": "The bulb is in",
+          "options": [
+            {
+              "id": "room",
+              "label": "the air of the room"
+            },
+            {
+              "id": "ice",
+              "label": "melting ice (snow and water)"
+            },
+            {
+              "id": "sun",
+              "label": "the summer sun"
+            }
+          ],
+          "start": "room"
+        },
+        {
+          "id": "glass",
+          "label": "The tube is",
+          "options": [
+            {
+              "id": "sealed",
+              "label": "sealed at the top"
+            },
+            {
+              "id": "open",
+              "label": "an open air-thermoscope, its tube dipping in water"
+            }
+          ],
+          "start": "sealed"
+        }
+      ],
+      "uses": [
+        {
+          "id": "read",
+          "label": "Read where the spirit stands"
+        }
+      ],
+      "outcomes": [
+        {
+          "use": "read",
+          "when": {
+            "in": "ice",
+            "glass": "sealed"
+          },
+          "cue": "mark-13",
+          "text": "The spirit sinks and stops at 13½ degrees. In melting ice it stops there every time."
+        },
+        {
+          "use": "read",
+          "when": {
+            "in": "sun",
+            "glass": "sealed"
+          },
+          "cue": "mark-40",
+          "text": "The spirit climbs to about 40 degrees. The top of the scale, 50, was set by the hottest summer sun."
+        },
+        {
+          "use": "read",
+          "when": {
+            "in": "room",
+            "glass": "sealed"
+          },
+          "cue": "reading",
+          "text": "The spirit stands somewhere between the ice mark and the summer mark."
+        },
+        {
+          "use": "read",
+          "when": {
+            "glass": "open"
+          },
+          "cue": "drifts",
+          "text": "The open thermoscope's level moves with the weather as well as with heat, because the air outside presses on the water in its tube. Sealing the glass is what made a thermometer whose readings could be compared."
+        }
+      ],
+      "sources": [
+        "Museo Galileo, Thermometric scales of the Accademia del Cimento: https://catalogue.museogalileo.it/indepth/ThermometricScalesAccademiaCimento.html (melting ice at 13.5 on the 50-degree thermometer; top set by the summer sun; 'nearly always reached about 40 degrees'; liquid acquarzente)",
+        "Museo Galileo, Fifty-degree thermometer (inv. 173): https://catalogue.museogalileo.it/object/FiftydegreeThermometer.html",
+        "Museo Galileo, Spiral thermometers (enamel buttons mark the degrees): https://catalogue.museogalileo.it/object/SpiralThermometers.html",
+        "Museo Galileo, From thermoscope to thermometer: https://catalogue.museogalileo.it/multimedia/FromThermoscopeToThermometerBis.html"
+      ],
+      "certainty": "medium"
+    },
+    {
+      "id": "electromagnet-bench",
+      "name": "A compass needle and a wire; Sturgeon's horseshoe of soft iron, varnished, with bare copper wire wound round it in about 18 turns; a single battery cell; an iron bar with a hook for weights",
+      "knownFrom": "ih-1825",
+      "year": 1825,
+      "controls": [
+        {
+          "id": "setup",
+          "label": "On the bench",
+          "options": [
+            {
+              "id": "compass",
+              "label": "a wire stretched over a compass needle (Ørsted, 1820)"
+            },
+            {
+              "id": "sturgeon",
+              "label": "Sturgeon's varnished horseshoe with 18 turns of bare wire (1825)"
+            },
+            {
+              "id": "steel",
+              "label": "the same coil on a horseshoe of hard steel instead of soft iron"
+            }
+          ],
+          "start": "compass"
+        },
+        {
+          "id": "circuit",
+          "label": "The circuit",
+          "options": [
+            {
+              "id": "open",
+              "label": "open"
+            },
+            {
+              "id": "closed",
+              "label": "closed"
+            }
+          ],
+          "start": "open"
+        }
+      ],
+      "uses": [
+        {
+          "id": "watch",
+          "label": "Watch the needle or the iron bar"
+        }
+      ],
+      "outcomes": [
+        {
+          "use": "watch",
+          "when": {
+            "setup": "compass",
+            "circuit": "closed"
+          },
+          "cue": "needle-swings",
+          "text": "The moment the current flows, the compass needle swings round across the wire. Break the circuit and it swings back to north."
+        },
+        {
+          "use": "watch",
+          "when": {
+            "setup": "compass",
+            "circuit": "open"
+          },
+          "cue": "needle-north",
+          "text": "The needle points north and the wire has no effect."
+        },
+        {
+          "use": "watch",
+          "when": {
+            "setup": "sturgeon",
+            "circuit": "closed"
+          },
+          "cue": "holds",
+          "text": "The horseshoe grips the iron bar. Hang on weights: it holds about 9 pounds (4 kg), many times its own weight of about 7 ounces."
+        },
+        {
+          "use": "watch",
+          "when": {
+            "setup": "sturgeon",
+            "circuit": "open"
+          },
+          "cue": "drops",
+          "text": "Break the circuit and the soft iron lets go: the bar and its weights drop at once."
+        },
+        {
+          "use": "watch",
+          "when": {
+            "setup": "steel",
+            "circuit": "open"
+          },
+          "cue": "steel-keeps",
+          "text": "The steel horseshoe keeps some of its magnetism after the current stops, so it does not let the bar go cleanly. Soft iron is what lets the magnet switch off."
+        }
+      ],
+      "sources": [
+        "DSB, Sturgeon, William: https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sturgeon-william (soft iron bar in a solenoid; shellac on the bar insulated it from the bare wires; Society of Arts silver medal and 30 guineas; Henry later insulated the wires themselves)",
+        "Linda Hall Library, William Sturgeon: https://www.lindahall.org/about/news/scientist-of-the-day/william-sturgeon/ (horseshoe of soft iron, 18 turns; announced 1825 in the Society of Arts Transactions)",
+        "Grace's Guide, William Sturgeon: https://gracesguide.co.uk/William_Sturgeon (7-ounce magnet supporting 9 pounds with a single cell)",
+        "Science Museum Group, reconstruction of one of the first electromagnets, 1825: https://collection.sciencemuseumgroup.org.uk/objects/co6684/one-of-the-first-electromagnets-1825-reconstruction",
+        "Smithsonian Libraries, Ørsted's Experimenta circa effectum conflictus electrici in acum magneticam (1820): https://library.si.edu/es/digital-library/book/experimentacirc00orst"
+      ],
+      "certainty": "medium"
+    },
+    {
+      "id": "brass-wires",
+      "name": "Brass wires for the water tube: the wires Nicholson and Carlisle first used, before platinum",
+      "knownFrom": "e14",
+      "wire": "brass",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.9 rule 3 (H-NC1800: Nicholson and Carlisle, Nicholson's Journal 4, 1800)",
+        "Eureka: docs/research/entries-late.md #14"
+      ],
+      "certainty": "medium"
+    }
+  ],
+  "toolPatches": {
+    "leyden-experiment": {
+      "addOutcomes": [
+        {
+          "use": "touch",
+          "when": {
+            "charged": "no"
+          },
+          "text": "Nothing happens: no spark and no shock. The jar has to be charged from the machine first.",
+          "cue": "nothing"
+        }
+      ]
+    }
+  },
+  "rules": [
+    {
+      "id": "hydrogen-splint-out",
+      "tier": "inert",
+      "trigger": "splint",
+      "inputs": [
+        "hydrogen"
+      ],
+      "when": {
+        "withAir": false
+      },
+      "consumes": {},
+      "produces": {},
+      "seen": "The glowing splint goes out inside {hydrogen}. The gas itself burns where it meets air, but nothing can burn inside it.",
+      "sources": [
+        "https://byjus.com/question-answer/explain-through-an-activity-that-hydrogen-is-a-combustible-gas-but-not-a-supporter-of",
+        "https://www.shaalaa.com/question-bank-solutions/give-reason-a-candle-brought-near-the-mouth-of-a-jar-containing-hydrogen-gas-starts-burning-but-is-extinguished-when-pushed-inside-the-jar_95279",
+        "https://www.creative-chemistry.org.uk/gcse/inorganic/chemical-analysis/gas-tests"
+      ],
+      "certainty": "medium",
+      "states": {
+        "hydrogen": "gas"
+      },
+      "cue": "goes-out",
+      "note": "Both sources show a burning taper going out inside a jar of hydrogen; that a glowing splint does too follows (it needs air even more). In an open vessel, where the gas meets air, the lab won't guess.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.1
+          },
+          {
+            "kind": "test-splint",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limewater-oxygen",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "limewater",
+        "oxygen"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The limewater stays clear.",
+      "sources": [
+        "https://www.chemguide.co.uk/14to16/analysis/gases.html",
+        "https://www.creative-chemistry.org.uk/gcse/inorganic/chemical-analysis/gas-tests",
+        "Eureka: docs/research/lab-reactions.md A.2 (only fixed air turns limewater milky: G6, R3)"
+      ],
+      "certainty": "high",
+      "states": {
+        "oxygen": "gas"
+      },
+      "cue": "clear",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "oxygen",
+            "grams": 1
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "limewater",
+            "grams": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "limewater-hydrogen",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "limewater",
+        "hydrogen"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The limewater stays clear.",
+      "sources": [
+        "https://www.chemguide.co.uk/14to16/analysis/gases.html",
+        "https://www.creative-chemistry.org.uk/gcse/inorganic/chemical-analysis/gas-tests",
+        "Eureka: docs/research/lab-reactions.md A.2 (only fixed air turns limewater milky: G6, R3)"
+      ],
+      "certainty": "high",
+      "states": {
+        "hydrogen": "gas"
+      },
+      "cue": "clear",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 1
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "limewater",
+            "grams": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-air-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "hydrogen",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix. Nothing happens until a flame or a spark sets them off.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.10 item 1 and C (hydrogen with oxygen or air, cold, no flame: no change; R5, WP-H)",
+        "https://en.wikipedia.org/wiki/Hydrogen_safety"
+      ],
+      "certainty": "high",
+      "states": {
+        "hydrogen": "gas",
+        "common-air": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.1
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "common-air",
+            "grams": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-air-flame",
+      "tier": "pair",
+      "trigger": "flame",
+      "inputs": [
+        "hydrogen",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {
+        "hydrogen": 2,
+        "common-air": 5
+      },
+      "produces": {
+        "water": 2,
+        "nitrogen": 4
+      },
+      "seen": "It goes off with a sharp pop: {hydrogen} mixed with air explodes when lit. The oxygen in the air is used up, a mist of water forms on the glass, and what is left is mostly {nitrogen}.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.6 and A.10 item 1 (Cavendish's dew: 2 volumes of hydrogen use the oxygen of 5 of air; R5, WP-H)",
+        "https://edu.rsc.org/resources/classic-chemistry-experiments-the-oxidation-of-hydrogen/438.article",
+        "https://en.wikipedia.org/wiki/Hydrogen_safety"
+      ],
+      "certainty": "high",
+      "states": {
+        "hydrogen": "gas",
+        "common-air": "gas"
+      },
+      "cue": "pop",
+      "safety": "In real life: hydrogen mixed with air can go off anywhere from about 4% to 75% hydrogen, and a larger amount shatters glass. Never try this at home.",
+      "simplification": "The lab sets the mixture off whatever its proportions. Really it explodes only between about 4% and 75% hydrogen; richer than that it burns quietly.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.1
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "common-air",
+            "grams": 1.5
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-air-spark",
+      "tier": "pair",
+      "trigger": "spark",
+      "inputs": [
+        "hydrogen",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {
+        "hydrogen": 2,
+        "common-air": 5
+      },
+      "produces": {
+        "water": 2,
+        "nitrogen": 4
+      },
+      "seen": "The spark sets it off with a sharp pop: {hydrogen} mixed with air explodes. The oxygen in the air is used up, a mist of water forms on the glass, and what is left is mostly {nitrogen}.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.6 and A.10 item 1 (Cavendish's dew: 2 volumes of hydrogen use the oxygen of 5 of air; R5, WP-H)",
+        "https://edu.rsc.org/resources/classic-chemistry-experiments-the-oxidation-of-hydrogen/438.article",
+        "https://en.wikipedia.org/wiki/Hydrogen_safety"
+      ],
+      "certainty": "high",
+      "states": {
+        "hydrogen": "gas",
+        "common-air": "gas"
+      },
+      "cue": "pop",
+      "safety": "In real life: hydrogen mixed with air can go off anywhere from about 4% to 75% hydrogen, and a larger amount shatters glass. Never try this at home.",
+      "simplification": "The lab sets the mixture off whatever its proportions. Really it explodes only between about 4% and 75% hydrogen; richer than that it burns quietly.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.1
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "common-air",
+            "grams": 1.5
+          },
+          {
+            "kind": "spark",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-flame",
+      "tier": "pair",
+      "trigger": "flame",
+      "inputs": [
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The candle burns steadily with its ordinary yellow flame, as it does in the room.",
+      "sources": [
+        "docs/research/labs.md (air-pump record: Boyle 1660, Exp. 10, a candle burning in the receiver until the air is drawn out)",
+        "Eureka: docs/research/lab-reactions.md A.6 (burning in air, brighter in oxygen: G4)",
+        "https://chemguide.uk/14to16/air/burning.html"
+      ],
+      "certainty": "high",
+      "states": {
+        "common-air": "gas"
+      },
+      "cue": "burn",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "chamber",
+            "substance": "common-air",
+            "grams": 1
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "chamber"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-splint",
+      "tier": "inert",
+      "trigger": "splint",
+      "inputs": [
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The glowing splint just glows on, as it does in the room. It bursts back into flame only in a gas richer in oxygen than air.",
+      "sources": [
+        "https://www.creative-chemistry.org.uk/gcse/inorganic/chemical-analysis/gas-tests",
+        "https://www.savemyexams.com/national-5/chemistry/sqa/19/revision-notes/chemistry-in-society/chemical-analysis/analytical-methods-gas-tests"
+      ],
+      "certainty": "medium",
+      "states": {
+        "common-air": "gas"
+      },
+      "cue": "keeps-glowing",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "chamber",
+            "substance": "common-air",
+            "grams": 1
+          },
+          {
+            "kind": "test-splint",
+            "vessel": "chamber"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-spark",
+      "tier": "inert",
+      "trigger": "spark",
+      "inputs": [
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The spark snaps across the air with a crack and a flash of light, and the air is unchanged. Only long, repeated sparking slowly joins a little of its nitrogen and oxygen (Cavendish, 1785).",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.10 item 3 (H-Cav1785, WP-Cav)",
+        "Eureka: docs/research/lab-reactions.md A.11 #51 (nitrogen and oxygen react only under long, repeated sparking)"
+      ],
+      "certainty": "medium",
+      "states": {
+        "common-air": "gas"
+      },
+      "cue": "crackle",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "chamber",
+            "substance": "common-air",
+            "grams": 1
+          },
+          {
+            "kind": "spark",
+            "vessel": "chamber"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zinc-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "zinc",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "zinc": 1,
+        "aqua-fortis": 4
+      },
+      "produces": {
+        "zinc-nitrate": 1,
+        "nitrogen-dioxide": 2,
+        "water": 2
+      },
+      "seen": "The zinc dissolves fiercely and the flask fills with choking red-brown fumes of {nitrogen-dioxide}. No inflammable air comes off: aqua fortis gives nitrous fumes instead.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.1 (nitric acid gives nitrogen oxides, not hydrogen: L1, WP-NO; red-brown NO2 from the concentrated acid)",
+        "Eureka: docs/research/lab-substances.md B2 note \"Aqua fortis on metals\"",
+        "https://www.vedantu.com/jee-main/the-reaction-of-zinc-with-dilute-and-chemistry-question-answer",
+        "https://byjus.com/question-answer/zinc-on-reaction-with-concentrated-nitric-acid-produces-gas-no-no-2-h-2-both"
+      ],
+      "certainty": "medium",
+      "cue": "fumes",
+      "safety": "In real life: the red-brown gas, nitrogen dioxide, can kill if breathed in, so chemists make it only inside a fume cupboard.",
+      "note": "Ruling: the lab's aqua fortis is the strong, fuming acid its look describes. Thinned aqua fortis gives a mixture of gases with zinc that the sources do not settle, so zinc in aqua fortis with water added stays \"won't guess\".",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "zinc",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "iron-aqua-fortis-passive",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "iron",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Almost nothing happens: at most a brief puff of brown fumes, then the iron stays bright. Strong aqua fortis makes iron \"passive\", and it is not attacked.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Passivation_(chemistry)",
+        "https://www.iupac.org/publications/pac/pdf/1999/pdf/7106x0951.pdf",
+        "Eureka: docs/research/lab-reactions.md A.1 (iron made passive: W-Fe, WP-Passivation)"
+      ],
+      "certainty": "high",
+      "note": "Keir (1790) saw iron in strong nitric acid keep its shine; Faraday studied it in the 1830s. With thinned acid iron does dissolve, so iron in aqua fortis with water added stays \"won't guess\".",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "iron",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "tin",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "tin": 1,
+        "aqua-fortis": 4
+      },
+      "produces": {
+        "tin-calx": 1,
+        "nitrogen-dioxide": 4,
+        "water": 2
+      },
+      "seen": "Strong aqua fortis attacks the tin fiercely with red-brown fumes of {nitrogen-dioxide}, but the tin does not dissolve: it turns into a white powder, {tin-calx}, that settles in the acid.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.1 and A.11 #4 (EB1911-Sn: insoluble metastannic acid; WP-HNO3: tin oxidised to SnO2)",
+        "Eureka: docs/research/lab-substances.md B2 (Tin: \"attacks it fiercely, with red-brown fumes\")",
+        "https://en.wikipedia.org/wiki/Nitric_acid"
+      ],
+      "certainty": "medium",
+      "cue": "fumes-powder",
+      "safety": "In real life: the red-brown gas, nitrogen dioxide, can kill if breathed in, so chemists make it only inside a fume cupboard.",
+      "simplification": "The white powder is really hydrated tin oxide (\"metastannic acid\"); the lab shows it as calx of tin.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "tin",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "chalk-vitriol",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "chalk",
+        "vitriol"
+      ],
+      "when": {},
+      "consumes": {
+        "chalk": 1,
+        "vitriol": 1
+      },
+      "produces": {
+        "calcium-sulfate": 1,
+        "water": 1,
+        "carbon-dioxide": 1
+      },
+      "seen": "The chalk fizzes briskly at first, giving off {carbon-dioxide}, but the fizzing soon slows and stops: a white crust of {calcium-sulfate} coats the lumps. Shaking the chalk with water keeps it going, as Priestley found.",
+      "sources": [
+        "https://chemguide.uk/14to16/acids/carbonates.html",
+        "Eureka: docs/research/lab-reactions.md A.2 (G6; H-Priestley1772: Priestley shook his chalk and water)",
+        "https://en.wikipedia.org/wiki/Calcium_sulfate"
+      ],
+      "certainty": "medium",
+      "cue": "bubbles",
+      "alongside": [
+        "water"
+      ],
+      "limit": {
+        "chalk": 0.5
+      },
+      "simplification": "Each pour reacts at most half a gram of chalk before the crust stops it; how much really reacts depends on the lumps and the shaking.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "chalk",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "brine-current",
+      "tier": "process",
+      "trigger": "current",
+      "inputs": [
+        "common-salt",
+        "water"
+      ],
+      "when": {},
+      "consumes": {
+        "common-salt": 2,
+        "water": 2
+      },
+      "produces": {
+        "caustic-soda": 2,
+        "hydrogen": 1,
+        "chlorine": 1
+      },
+      "seen": "Bubbles rise from both wires: {hydrogen} at the − wire and, at the + wire, a pale yellow-green gas with a choking smell, {chlorine}, while {caustic-soda} is left in the water. It is slow: this is about as much as the same pile splits from plain water in many hours.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chloralkali_process",
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_(Moore_et_al.)/17%3A_Electrochemical_Cells/17.03%3A_Electrolysis_of_Brine",
+        "Eureka: docs/research/lab-reactions.md A.9 rule 2 (concentrated brine: WP-Chloralkali; chlorides give chlorine: G7)",
+        "https://chemguide.uk/14to16/electrolysis/solutions1.html"
+      ],
+      "certainty": "high",
+      "states": {
+        "water": "liquid"
+      },
+      "cue": "bubbles",
+      "safety": "In real life: chlorine is a poisonous gas. Chemists use it only in a fume cupboard.",
+      "limit": {
+        "common-salt": 0.0451
+      },
+      "at": {
+        "hydrogen": "-",
+        "chlorine": "+"
+      },
+      "simplification": "The lab treats any salt in water as strong brine. Very weak salt water gives oxygen, not chlorine, at the + wire, and some chlorine dissolves in the water (and with the caustic soda makes bleach). One run splits as much salt as the water rule splits water: the same charge.",
+      "try": {
+        "room": "lab1800",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "common-salt",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "electrolyse",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brass-water-current",
+      "tier": "pair",
+      "trigger": "current",
+      "inputs": [
+        "water"
+      ],
+      "when": {
+        "tool": "brass-wires"
+      },
+      "consumes": {
+        "water": 2
+      },
+      "produces": {
+        "hydrogen": 2
+      },
+      "seen": "Bubbles of {hydrogen} rise from the − wire, but none from the + wire: the brass there tarnishes, first deep orange and then black, and sheds whitish clouds into the water. The oxygen has gone into the brass.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.9 rule 3 (H-NC1800: Nicholson and Carlisle, Nicholson's Journal 4, 1800)",
+        "Eureka: docs/research/lab-reactions.md A.11 #45 (G8: a reactive + wire dissolves instead of giving gas)",
+        "https://chemguide.uk/14to16/electrolysis/solutions2.html"
+      ],
+      "certainty": "medium",
+      "states": {
+        "water": "liquid"
+      },
+      "cue": "tarnish",
+      "limit": {
+        "water": 0.00695
+      },
+      "at": {
+        "hydrogen": "-"
+      },
+      "colour": "#c86a2a",
+      "colourWord": "orange",
+      "simplification": "The brass wire is not weighed, so the oxygen that tarnishes it leaves the lab's account of the water. Brass wires in brine or acid water: the lab won't guess.",
+      "try": {
+        "room": "lab1800",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 20
+          },
+          {
+            "kind": "electrolyse",
+            "vessel": "flask",
+            "wires": "brass"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copper-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "copper",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "copper": 1,
+        "aqua-fortis": 4
+      },
+      "produces": {
+        "copper-nitrate": 1,
+        "nitrogen-dioxide": 2,
+        "water": 2
+      },
+      "seen": "The copper dissolves fast with choking red-brown fumes of {nitrogen-dioxide}, and the liquid turns green: {copper-nitrate}. Thinned with water, it would turn blue.",
+      "sources": [
+        "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article",
+        "Eureka: docs/research/lab-reactions.md A.1 (copper and concentrated acid: NO2, green then blue with water: R1, R9)",
+        "https://en.wikipedia.org/wiki/Copper(II)_nitrate"
+      ],
+      "certainty": "high",
+      "cue": "fumes",
+      "safety": "In real life: the red-brown gas, nitrogen dioxide, can kill if breathed in, so chemists make it only inside a fume cupboard.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "copper",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "silver-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "silver",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "silver": 1,
+        "aqua-fortis": 2
+      },
+      "produces": {
+        "silver-nitrate": 1,
+        "nitrogen-dioxide": 1,
+        "water": 1
+      },
+      "seen": "The silver dissolves with red-brown fumes of {nitrogen-dioxide}, leaving a clear, colourless liquid: {silver-nitrate}. This is how aqua fortis parts silver from gold.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silver_nitrate",
+        "Eureka: docs/research/lab-reactions.md A.1 (silver dissolves in nitric acid: W-Ag)",
+        "Eureka: docs/research/lab-substances.md B2 (Silver; gold parting)"
+      ],
+      "certainty": "high",
+      "cue": "fumes",
+      "safety": "In real life: the red-brown gas, nitrogen dioxide, can kill if breathed in, so chemists make it only inside a fume cupboard.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "silver",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "mercury-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "mercury": 1,
+        "aqua-fortis": 4
+      },
+      "produces": {
+        "mercury-nitrate": 1,
+        "nitrogen-dioxide": 2,
+        "water": 2
+      },
+      "seen": "The quicksilver dissolves with red-brown fumes of {nitrogen-dioxide}, leaving a colourless liquid: {mercury-nitrate}.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mercury(II)_nitrate",
+        "Eureka: docs/research/lab-reactions.md A.1 (concentrated acid gives mercury(II) nitrate and nitrogen oxides: W-Hg)"
+      ],
+      "certainty": "medium",
+      "cue": "fumes",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed. Its fumes are poisonous too.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "gold-aqua-fortis-inert",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "gold",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. Gold does not dissolve in aqua fortis; only aqua regia, aqua fortis mixed with spirit of salt, dissolves it.",
+      "sources": [
+        "https://www.lbma.org.uk/articles/aqua-regia",
+        "https://en.wikipedia.org/wiki/Gold",
+        "Eureka: docs/research/lab-reactions.md C (gold row: LBMA, WP-Gold, W-Au)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "gold",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "lead-vitriol-inert",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "lead",
+        "vitriol"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Almost nothing happens: a few bubbles at most, then a thin white coat forms on the lead and stops the acid. Lead vessels were used to hold oil of vitriol for this reason.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandacids.html",
+        "Eureka: docs/research/lab-reactions.md A.1 and A.11 #6 (G1, W-Pb)",
+        "https://www.webelements.com/lead/chemistry.html"
+      ],
+      "certainty": "high",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "lead",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-vitriol-slow",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "tin",
+        "vitriol"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Hardly anything happens. In the cold, thinned acid the tin gives off bubbles only very slowly, scarcely at all in a few minutes.",
+      "sources": [
+        "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article",
+        "Eureka: docs/research/lab-reactions.md A.1 (tin row: R1; Cavendish 1766, \"scarce at all\" in cold thinned oil of vitriol)"
+      ],
+      "certainty": "medium",
+      "alongside": [
+        "water"
+      ],
+      "note": "Hot, strong spirit of salt dissolves tin fairly fast (Cavendish); the lab has no rule for that.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "tin",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "sulfur-vitriol-inert",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "sulfur",
+        "vitriol"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The yellow sulfur sits in the acid unchanged.",
+      "sources": [
+        "https://www.webelements.com/sulfur/chemistry.html",
+        "Eureka: docs/research/lab-reactions.md C (sulfur with dilute non-oxidising acids: W-S)"
+      ],
+      "certainty": "medium",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "sulfur",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "lead-spirit-of-salt-inert",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "lead",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Almost nothing happens: a few bubbles at most, then a thin white coat forms on the lead and stops the acid.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandacids.html",
+        "Eureka: docs/research/lab-reactions.md A.1 and A.11 #6 (G1, W-Pb)",
+        "https://www.webelements.com/lead/chemistry.html"
+      ],
+      "certainty": "high",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "lead",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-spirit-of-salt-slow",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "tin",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Hardly anything happens. In the cold, thinned acid the tin gives off bubbles only very slowly, scarcely at all in a few minutes.",
+      "sources": [
+        "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article",
+        "Eureka: docs/research/lab-reactions.md A.1 (tin row: R1; Cavendish 1766, \"scarce at all\" in cold thinned oil of vitriol)"
+      ],
+      "certainty": "medium",
+      "alongside": [
+        "water"
+      ],
+      "note": "Hot, strong spirit of salt dissolves tin fairly fast (Cavendish); the lab has no rule for that.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "tin",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "sulfur-spirit-of-salt-inert",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "sulfur",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The yellow sulfur sits in the acid unchanged.",
+      "sources": [
+        "https://www.webelements.com/sulfur/chemistry.html",
+        "Eureka: docs/research/lab-reactions.md C (sulfur with dilute non-oxidising acids: W-S)"
+      ],
+      "certainty": "medium",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "sulfur",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "chalk-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "chalk",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "chalk": 1,
+        "aqua-fortis": 2
+      },
+      "produces": {
+        "calcium-nitrate": 1,
+        "water": 1,
+        "carbon-dioxide": 1
+      },
+      "seen": "The chalk fizzes hard and disappears as {carbon-dioxide} bubbles off, leaving {calcium-nitrate} in the liquid.",
+      "sources": [
+        "https://chemguide.uk/14to16/acids/carbonates.html",
+        "Eureka: docs/research/lab-reactions.md A.2 (acid + carbonate gives salt, water and fixed air: G6, SLH)",
+        "https://en.wikipedia.org/wiki/Calcium_nitrate"
+      ],
+      "certainty": "high",
+      "cue": "bubbles",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "chalk",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "chalk-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "chalk",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The chalk does not dissolve. It clouds the water for a moment, then settles to the bottom as a white powder.",
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-Carbonate",
+        "https://en.wikipedia.org/wiki/Calcium_carbonate"
+      ],
+      "certainty": "high",
+      "cue": "settle",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "chalk",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "salt-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "common-salt",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The salt dissolves and the water stays clear, hardly warmer or colder. (Water takes up only about a third of its weight of salt; any more stays at the bottom.)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Enthalpy_change_of_solution",
+        "https://en.wikipedia.org/wiki/Sodium_chloride"
+      ],
+      "certainty": "high",
+      "cue": "dissolve",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "common-salt",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "saltpetre-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "saltpetre",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The saltpetre dissolves and the water turns noticeably colder.",
+      "sources": [
+        "https://faculty.uca.edu/kdooley/kno3_ksp_v010814__1_.pdf",
+        "https://web.stanford.edu/~kaleeg/chem32/the1/10s.html"
+      ],
+      "certainty": "medium",
+      "cue": "cold",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "saltpetre",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "sal-ammoniac-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "sal-ammoniac",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The sal ammoniac dissolves and the water turns cold: it takes heat from the glass.",
+      "sources": [
+        "https://www.pearson.com/channels/general-chemistry/textbook-solutions/brown-15th-edition-9780137542970/ch13-properties-of-solutions/when-ammonium-chloride-dissolves-in-water-the-solution-becomes-colder-a-is-the-s",
+        "https://vedantu.com/question-answer/the-dissolution-of-ammonia-chloride-in-water-is-class-11-chemistry-cbse-610566b0a8b0c21bbf6a14a3"
+      ],
+      "certainty": "high",
+      "cue": "cold",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "sal-ammoniac",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "caustic-potash-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "caustic-potash",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The lumps dissolve and the water gets hot.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Enthalpy_change_of_solution",
+        "https://en.wikipedia.org/wiki/Potassium_hydroxide"
+      ],
+      "certainty": "high",
+      "cue": "hot",
+      "safety": "In real life: caustic potash burns skin and can blind. Chemists wear goggles and gloves.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "strong-vitriol-water",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "strong-vitriol",
+        "water"
+      ],
+      "when": {},
+      "consumes": {
+        "strong-vitriol": 1
+      },
+      "produces": {
+        "vitriol": 1
+      },
+      "seen": "The strong oil of vitriol sinks into the water and mixes, and the glass gets very hot. What is left is {vitriol}, thinned with water.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sulfuric_acid",
+        "https://www.chm.bris.ac.uk/motm/h2so4/h2so4h.htm"
+      ],
+      "certainty": "high",
+      "cue": "hot",
+      "safety": "In real life: chemists always pour the strong acid slowly into water, never water into the acid, which can boil and spit acid out.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "strong-vitriol",
+            "grams": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "vitriol-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "vitriol",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The thinned oil of vitriol mixes with the water and stays clear: the acid is simply thinned further.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B3 (the acids mix with water)",
+        "https://en.wikipedia.org/wiki/Sulfuric_acid"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "spirit-of-salt-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "spirit-of-salt",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The spirit of salt mixes with the water and stays clear: the acid is simply thinned further.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B3 (the acids mix with water)",
+        "https://en.wikipedia.org/wiki/Hydrochloric_acid"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "aqua-fortis-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "aqua-fortis",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The aqua fortis mixes with the water and stays clear: the acid is simply thinned further.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B3 (the acids mix with water)",
+        "https://en.wikipedia.org/wiki/Nitric_acid"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "limewater-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "limewater",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two mix and stay clear: the limewater is simply thinned.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md B4 (Calcium hydroxide; limewater: a weak solution in water)",
+        "https://en.wikipedia.org/wiki/Limewater"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "limewater",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "zinc-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "zinc",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The zinc lies in the water unchanged.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md A.7 (zinc: nothing in cold water, G2)"
+      ],
+      "certainty": "medium",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "zinc",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "iron-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "iron",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The iron lies in the water unchanged. Iron left wet in the air rusts over days, but nothing shows now.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md A.7 (iron: nothing; rusting needs air too and takes days: G2, W-Fe)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "iron",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "copper-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "copper",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The copper lies in the water unchanged.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md A.7 and C (copper: nothing: G2, W-Cu)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "copper",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "gold-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "gold",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The gold lies in the water unchanged.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md A.7 and C (gold: nothing: G2, W-Au)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "gold",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "silver-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "silver",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The silver lies in the water unchanged.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md A.7 and C (silver: nothing: G2, W-Ag)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "silver",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "tin",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The tin lies in the water unchanged.",
+      "sources": [
+        "https://www.webelements.com/tin/chemistry.html",
+        "Eureka: docs/research/lab-reactions.md C (tin with water: W-Sn, G2)"
+      ],
+      "certainty": "medium",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "tin",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "lead-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "lead",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The lead lies in the water unchanged. Water slowly takes up a trace of lead that cannot be seen, which is why lead pipes are dangerous.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md C (lead with water: no visible change; a little dissolves unseen, enough to poison over time: W-Pb, WP-Plumbo)"
+      ],
+      "certainty": "medium",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "lead",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "mercury-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The mercury lies in the water unchanged.",
+      "sources": [
+        "https://chemguide.uk/14to16/rs/mandwater.html",
+        "Eureka: docs/research/lab-reactions.md A.7 and C (mercury: nothing: G2, W-Hg)"
+      ],
+      "certainty": "high",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "phosphorus-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "phosphorus",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The phosphorus sinks and lies still. Under water it cannot catch fire, which is how it is kept.",
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/compound/White-phosphorus",
+        "Eureka: docs/research/lab-reactions.md D (white phosphorus is kept under water: PC-P4)"
+      ],
+      "certainty": "high",
+      "safety": "In real life: white phosphorus catches fire by itself in air at about 30 °C and causes terrible burns.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "phosphorus",
+            "grams": 1
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "sulfur-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "sulfur",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. The sulfur does not dissolve; the yellow powder floats or sinks unchanged.",
+      "sources": [
+        "https://www.webelements.com/sulfur/chemistry.html",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/Sulfur"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "sulfur",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "water-fixed-air",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "water",
+        "carbon-dioxide"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing shows, but the water slowly takes up some of the {carbon-dioxide} and gets a sharp, fresh taste: Priestley's soda water (1772).",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md B #6 (soda water: Priestley 1772 pamphlet)",
+        "https://en.wikipedia.org/wiki/Carbonated_water"
+      ],
+      "certainty": "medium",
+      "states": {
+        "carbon-dioxide": "gas"
+      },
+      "simplification": "The lab does not move the dissolved gas into the water; it stays shown as a gas.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "carbon-dioxide",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "violets-vitriol",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "syrup-of-violets",
+        "vitriol"
+      ],
+      "when": {},
+      "consumes": {
+        "syrup-of-violets": 1
+      },
+      "produces": {
+        "violets-red": 1
+      },
+      "seen": "The violet-blue syrup turns red at once: oil of vitriol is an acid. (Boyle, 1664: acids always turn it red.)",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "high",
+      "cue": "indicator",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "syrup-of-violets",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "violets-spirit-of-salt",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "syrup-of-violets",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {
+        "syrup-of-violets": 1
+      },
+      "produces": {
+        "violets-red": 1
+      },
+      "seen": "The violet-blue syrup turns red at once: spirit of salt is an acid. (Boyle, 1664: acids always turn it red.)",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "high",
+      "cue": "indicator",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "syrup-of-violets",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "violets-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "syrup-of-violets",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "syrup-of-violets": 1
+      },
+      "produces": {
+        "violets-red": 1
+      },
+      "seen": "The violet-blue syrup turns red at once: aqua fortis is an acid. (Boyle, 1664: acids always turn it red.)",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "high",
+      "cue": "indicator",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "syrup-of-violets",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "violets-limewater",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "syrup-of-violets",
+        "limewater"
+      ],
+      "when": {},
+      "consumes": {
+        "syrup-of-violets": 1
+      },
+      "produces": {
+        "violets-green": 1
+      },
+      "seen": "The violet-blue syrup turns green: limewater is an alkali. (Boyle, 1664: alkalis turn it green.)",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf",
+        "https://en.wikipedia.org/wiki/Calcium_hydroxide"
+      ],
+      "certainty": "high",
+      "cue": "indicator",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "syrup-of-violets",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "limewater",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "violets-caustic-potash",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "syrup-of-violets",
+        "caustic-potash"
+      ],
+      "when": {},
+      "consumes": {
+        "syrup-of-violets": 1
+      },
+      "produces": {
+        "violets-green": 1
+      },
+      "seen": "The violet-blue syrup turns green: caustic potash is an alkali. (Boyle, 1664: alkalis turn it green.)",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf",
+        "https://en.wikipedia.org/wiki/Potassium_hydroxide"
+      ],
+      "certainty": "high",
+      "cue": "indicator",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "syrup-of-violets",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "violets-water",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "syrup-of-violets",
+        "water"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The syrup mixes with the water and stays violet-blue, only paler.",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/14504",
+        "https://eprints.lancs.ac.uk/222704/3/WraggeMorley_ColourArticle.R1.pdf"
+      ],
+      "certainty": "medium",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "syrup-of-violets",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "water",
+            "grams": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "green-vitriol-caustic-potash",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "green-vitriol",
+        "caustic-potash"
+      ],
+      "when": {},
+      "consumes": {
+        "green-vitriol": 1,
+        "caustic-potash": 2
+      },
+      "produces": {
+        "iron-hydroxide": 1,
+        "potassium-sulfate": 1
+      },
+      "seen": "A dirty green, jelly-like solid comes down at once: {iron-hydroxide}. Near the top, where the air reaches it, it slowly darkens towards brown.",
+      "sources": [
+        "https://www.chemguide.co.uk/inorganic/transition/iron.html",
+        "https://edu.rsc.org/download?ac=513938",
+        "https://en.wikipedia.org/wiki/Iron(II)_hydroxide"
+      ],
+      "certainty": "high",
+      "cue": "precipitate",
+      "safety": "In real life: caustic potash burns skin and can blind. Chemists wear goggles and gloves.",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "green-vitriol",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "green-vitriol-limewater",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "green-vitriol",
+        "limewater"
+      ],
+      "when": {},
+      "consumes": {
+        "green-vitriol": 1,
+        "limewater": 1
+      },
+      "produces": {
+        "iron-hydroxide": 1,
+        "calcium-sulfate": 1
+      },
+      "seen": "A dirty green, jelly-like solid comes down: {iron-hydroxide}. It slowly darkens where the air reaches it.",
+      "sources": [
+        "https://www.chemguide.co.uk/inorganic/transition/iron.html",
+        "https://en.wikipedia.org/wiki/Iron(II)_hydroxide"
+      ],
+      "certainty": "medium",
+      "cue": "precipitate",
+      "alongside": [
+        "water"
+      ],
+      "simplification": "Limewater is weak, so only a little of the solid forms; the lab follows the amounts given.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "green-vitriol",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "limewater",
+            "grams": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "sal-ammoniac-caustic-potash",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "sal-ammoniac",
+        "caustic-potash"
+      ],
+      "when": {},
+      "consumes": {
+        "sal-ammoniac": 1,
+        "caustic-potash": 1
+      },
+      "produces": {
+        "ammonia": 1,
+        "potassium-chloride": 1,
+        "water": 1
+      },
+      "seen": "A sharp, eye-watering smell rises at once: {ammonia} is driven off as a gas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ammonium_chloride",
+        "https://byjus.com/question-answer/name-the-gas-evolved-when-the-mixture-of-calcium-hydroxide-and-ammonium-chloride-is-heated"
+      ],
+      "certainty": "medium",
+      "cue": "smell",
+      "safety": "In real life: ammonia stings the eyes and lungs. Chemists only waft it gently towards the nose.",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "sal-ammoniac",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "limewater-spirit-of-salt",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "limewater",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {
+        "limewater": 1,
+        "spirit-of-salt": 2
+      },
+      "produces": {
+        "calcium-chloride": 1,
+        "water": 2
+      },
+      "seen": "Nothing visible happens: the spirit of salt and the limewater cancel each other out, and the liquid stays clear and colourless.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+        "Eureka: docs/research/lab-reactions.md A.2 (lime dissolves in acids without fizzing: H-Black)"
+      ],
+      "certainty": "medium",
+      "cue": "clear",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "limewater",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "limewater-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "limewater",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "limewater": 1,
+        "aqua-fortis": 2
+      },
+      "produces": {
+        "calcium-nitrate": 1,
+        "water": 2
+      },
+      "seen": "Nothing visible happens: the aqua fortis and the limewater cancel each other out, and the liquid stays clear and colourless.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+        "Eureka: docs/research/lab-reactions.md A.2 (lime dissolves in acids without fizzing: H-Black)"
+      ],
+      "certainty": "medium",
+      "cue": "clear",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "limewater",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "caustic-potash-spirit-of-salt",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "caustic-potash",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {
+        "caustic-potash": 1,
+        "spirit-of-salt": 1
+      },
+      "produces": {
+        "potassium-chloride": 1,
+        "water": 1
+      },
+      "seen": "The lumps dissolve and the liquid gets hot, but nothing else shows: the alkali and the spirit of salt cancel each other out.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Potassium_hydroxide",
+        "https://en.wikipedia.org/wiki/Neutralization_(chemistry)"
+      ],
+      "certainty": "medium",
+      "cue": "hot",
+      "safety": "In real life: caustic potash burns skin and can blind. Chemists wear goggles and gloves.",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "caustic-potash-aqua-fortis",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "caustic-potash",
+        "aqua-fortis"
+      ],
+      "when": {},
+      "consumes": {
+        "caustic-potash": 1,
+        "aqua-fortis": 1
+      },
+      "produces": {
+        "saltpetre": 1,
+        "water": 1
+      },
+      "seen": "The lumps dissolve and the liquid gets hot, but nothing else shows: the alkali and the aqua fortis cancel each other out. What is left in the water is saltpetre.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Potassium_hydroxide",
+        "https://en.wikipedia.org/wiki/Neutralization_(chemistry)"
+      ],
+      "certainty": "medium",
+      "cue": "hot",
+      "safety": "In real life: caustic potash burns skin and can blind. Chemists wear goggles and gloves.",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "caustic-potash-vitriol",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "caustic-potash",
+        "vitriol"
+      ],
+      "when": {},
+      "consumes": {
+        "caustic-potash": 1,
+        "vitriol": 0.5
+      },
+      "produces": {
+        "potassium-sulfate": 0.5,
+        "water": 1
+      },
+      "seen": "The lumps dissolve and the liquid gets hot, but nothing else shows: the alkali and the oil of vitriol cancel each other out.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Potassium_hydroxide",
+        "https://en.wikipedia.org/wiki/Neutralization_(chemistry)"
+      ],
+      "certainty": "medium",
+      "cue": "hot",
+      "safety": "In real life: caustic potash burns skin and can blind. Chemists wear goggles and gloves.",
+      "alongside": [
+        "water"
+      ],
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "vitriol",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "salt-strong-vitriol",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "common-salt",
+        "strong-vitriol"
+      ],
+      "when": {},
+      "consumes": {
+        "common-salt": 1,
+        "strong-vitriol": 1
+      },
+      "produces": {
+        "muriatic-gas": 1,
+        "sodium-bisulfate": 1
+      },
+      "seen": "The salt fizzes and steamy, choking fumes pour off: {muriatic-gas}. This is how spirit of salt was made (Glauber, 1600s).",
+      "sources": [
+        "https://www.chemguide.co.uk/inorganic/group7/halideions.html",
+        "https://byjus.com/question-answer/what-happens-when-concentrated-sulphuric-acid-is-added-to-sodium-chloride",
+        "Eureka: docs/research/lab-reactions.md A.12 item 2 (GA5; WP-HCl, Glauber)"
+      ],
+      "certainty": "high",
+      "cue": "steamy",
+      "safety": "In real life: the fumes burn the eyes and lungs, and strong oil of vitriol burns skin. Only in a fume cupboard.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "common-salt",
+            "grams": 5
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "strong-vitriol",
+            "grams": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "aqua-regia",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "aqua-fortis",
+        "spirit-of-salt"
+      ],
+      "when": {},
+      "consumes": {
+        "aqua-fortis": 1,
+        "spirit-of-salt": 3
+      },
+      "produces": {
+        "aqua-regia": 1
+      },
+      "seen": "The two acids mix and within seconds the liquid turns yellow to orange and gives off choking fumes: {aqua-regia}, the \"royal water\" that dissolves gold.",
+      "sources": [
+        "Eureka: docs/research/lab-substances.md A row 23 and B3 (Boyle 1664 mixed aqua fortis with spirit of salt; colourless, turning yellow, orange or red within seconds)",
+        "https://cameochemicals.noaa.gov/chemical/21245",
+        "https://edu.rsc.org/magnificent-molecules/aqua-regia/3007792.article"
+      ],
+      "certainty": "medium",
+      "cue": "yellows",
+      "safety": "In real life: aqua regia gives off chlorine and other poisonous fumes. Chemists mix it fresh, in small amounts, in a fume cupboard.",
+      "simplification": "The lab mixes one part aqua fortis to three of spirit of salt; any extra of either is left over beside it.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "gold-aqua-regia",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "gold",
+        "aqua-regia"
+      ],
+      "when": {},
+      "consumes": {
+        "gold": 3,
+        "aqua-regia": 4
+      },
+      "produces": {
+        "gold-chloride": 3,
+        "nitrogen-dioxide": 3,
+        "water": 6,
+        "aqua-fortis": 1
+      },
+      "seen": "The gold slowly dissolves, with brown fumes, and the liquid turns a deep yellow: {gold-chloride}. Neither acid alone could do this.",
+      "sources": [
+        "https://www.lbma.org.uk/articles/aqua-regia",
+        "https://edu.rsc.org/magnificent-molecules/aqua-regia/3007792.article",
+        "https://en.wikipedia.org/wiki/Aqua_regia",
+        "Eureka: docs/research/lab-reactions.md A.1 (aqua regia: LBMA, W-Au, R7)"
+      ],
+      "certainty": "high",
+      "cue": "fumes",
+      "safety": "In real life: the red-brown gas, nitrogen dioxide, can kill if breathed in, so chemists make it only inside a fume cupboard.",
+      "alongside": [
+        "spirit-of-salt",
+        "aqua-fortis"
+      ],
+      "fromAir": {
+        "oxygen": 1.5
+      },
+      "simplification": "The gas really comes off as colourless nitric oxide, which turns brown where it meets the air; the lab shows the brown gas. Warm acid works faster.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "aqua-fortis",
+            "grams": 10
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "spirit-of-salt",
+            "grams": 30
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "gold",
+            "grams": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "gold-amalgam",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "gold"
+      ],
+      "when": {},
+      "consumes": {
+        "gold": 1,
+        "mercury": 2
+      },
+      "produces": {
+        "amalgam": 598.151
+      },
+      "seen": "The gold sinks into the quicksilver and dissolves, leaving a soft, silvery paste: an amalgam. This is how gold was gilded and how miners gathered fine gold.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amalgam_(chemistry)",
+        "Eureka: docs/research/lab-reactions.md A.12 item 6 (WP-Amalgam)"
+      ],
+      "certainty": "medium",
+      "cue": "amalgam",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed.",
+      "simplification": "The lab joins two atoms of mercury to each one of the metal; really they mix in any proportion, from a liquid to a stiff paste.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "gold",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "silver-amalgam",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "silver"
+      ],
+      "when": {},
+      "consumes": {
+        "silver": 1,
+        "mercury": 2
+      },
+      "produces": {
+        "amalgam": 509.052
+      },
+      "seen": "The silver slowly dissolves into the quicksilver, leaving a soft, silvery paste: an amalgam.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amalgam_(chemistry)",
+        "Eureka: docs/research/lab-reactions.md A.12 item 6 (WP-Amalgam)"
+      ],
+      "certainty": "medium",
+      "cue": "amalgam",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed.",
+      "simplification": "The lab joins two atoms of mercury to each one of the metal; really they mix in any proportion, from a liquid to a stiff paste.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "silver",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "tin-amalgam",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "tin"
+      ],
+      "when": {},
+      "consumes": {
+        "tin": 1,
+        "mercury": 2
+      },
+      "produces": {
+        "amalgam": 519.894
+      },
+      "seen": "The tin dissolves into the quicksilver, leaving a soft, bright paste: an amalgam. Mirrors were backed with it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amalgam_(chemistry)",
+        "Eureka: docs/research/lab-reactions.md A.12 item 6 (WP-Amalgam)"
+      ],
+      "certainty": "medium",
+      "cue": "amalgam",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed.",
+      "simplification": "The lab joins two atoms of mercury to each one of the metal; really they mix in any proportion, from a liquid to a stiff paste.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "tin",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "zinc-amalgam",
+      "tier": "pair",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "zinc"
+      ],
+      "when": {},
+      "consumes": {
+        "zinc": 1,
+        "mercury": 2
+      },
+      "produces": {
+        "amalgam": 466.564
+      },
+      "seen": "The zinc dissolves into the quicksilver, leaving a silvery paste: an amalgam.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amalgam_(chemistry)",
+        "Eureka: docs/research/lab-reactions.md A.12 item 6 (WP-Amalgam)"
+      ],
+      "certainty": "medium",
+      "cue": "amalgam",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed.",
+      "simplification": "The lab joins two atoms of mercury to each one of the metal; really they mix in any proportion, from a liquid to a stiff paste.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "zinc",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "iron-mercury-inert",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "mercury",
+        "iron"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing happens. Iron does not dissolve in quicksilver: mercury is shipped in iron flasks for this reason.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amalgam_(chemistry)",
+        "Eureka: docs/research/lab-reactions.md A.12 item 6 and C (iron: no amalgam; mercury shipped in iron flasks)"
+      ],
+      "certainty": "medium",
+      "safety": "In real life: mercury gives off a poisonous vapour, and mercury compounds are poisonous. Never handle it bare-handed.",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "mercury",
+            "grams": 20
+          },
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "iron",
+            "grams": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "chlorine-flame",
+      "tier": "pair",
+      "trigger": "flame",
+      "inputs": [
+        "chlorine"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The candle keeps burning in {chlorine}, but with a dull, smoky red flame that gives off soot and steamy fumes.",
+      "sources": [
+        "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chlorine",
+        "https://www.curriculumvisions.com/academy/elements/topicElements14Cl/files/basic-html/page13.html",
+        "Eureka: docs/research/lab-reactions.md A.6 (chlorine supports burning: EB1911-Cl, CV-Cl)"
+      ],
+      "certainty": "high",
+      "states": {
+        "chlorine": "gas"
+      },
+      "cue": "smoky-flame",
+      "safety": "In real life: chlorine is a poisonous gas. Chemists use it only in a fume cupboard.",
+      "colour": "#9a4a2a",
+      "colourWord": "red",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "chlorine",
+            "grams": 1
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ammonia-flame",
+      "tier": "inert",
+      "trigger": "flame",
+      "inputs": [
+        "ammonia"
+      ],
+      "when": {
+        "withAir": false
+      },
+      "consumes": {},
+      "produces": {},
+      "seen": "The flame goes out in {ammonia}: it does not let things burn in it.",
+      "sources": [
+        "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ammonia",
+        "https://en.wikipedia.org/wiki/Ammonia"
+      ],
+      "certainty": "high",
+      "states": {
+        "ammonia": "gas"
+      },
+      "cue": "goes-out",
+      "try": {
+        "room": "lab1700",
+        "jarOver": "mercury",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "ammonia",
+            "grams": 1
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ammonia-splint",
+      "tier": "inert",
+      "trigger": "splint",
+      "inputs": [
+        "ammonia"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The glowing splint goes out in {ammonia}.",
+      "sources": [
+        "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ammonia",
+        "https://en.wikipedia.org/wiki/Ammonia"
+      ],
+      "certainty": "high",
+      "states": {
+        "ammonia": "gas"
+      },
+      "cue": "goes-out",
+      "try": {
+        "room": "lab1700",
+        "jarOver": "mercury",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "ammonia",
+            "grams": 1
+          },
+          {
+            "kind": "test-splint",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "muriatic-gas-flame",
+      "tier": "inert",
+      "trigger": "flame",
+      "inputs": [
+        "muriatic-gas"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The flame goes out in {muriatic-gas}: it neither burns nor lets things burn in it.",
+      "sources": [
+        "https://www.nap.edu/read/10242/chapter/7",
+        "https://images.topperlearning.com/topper/revisionnotes/4161_Topper_21_130_2_2_8601_Hydrogen_Chloride_up201609071503_1473240831_8412_1.pdf"
+      ],
+      "certainty": "medium",
+      "states": {
+        "muriatic-gas": "gas"
+      },
+      "cue": "goes-out",
+      "try": {
+        "room": "lab1700",
+        "jarOver": "mercury",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "muriatic-gas",
+            "grams": 1
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "muriatic-gas-splint",
+      "tier": "inert",
+      "trigger": "splint",
+      "inputs": [
+        "muriatic-gas"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The glowing splint goes out in {muriatic-gas}.",
+      "sources": [
+        "https://www.nap.edu/read/10242/chapter/7",
+        "https://images.topperlearning.com/topper/revisionnotes/4161_Topper_21_130_2_2_8601_Hydrogen_Chloride_up201609071503_1473240831_8412_1.pdf"
+      ],
+      "certainty": "medium",
+      "states": {
+        "muriatic-gas": "gas"
+      },
+      "cue": "goes-out",
+      "try": {
+        "room": "lab1700",
+        "jarOver": "mercury",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "muriatic-gas",
+            "grams": 1
+          },
+          {
+            "kind": "test-splint",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "salt-flame",
+      "tier": "pair",
+      "trigger": "flame",
+      "inputs": [
+        "common-salt"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Held in the flame, the salt turns it a bright, strong yellow.",
+      "sources": [
+        "https://edu.rsc.org/resources/flame-colours-a-demonstration/760.article",
+        "https://en.wikipedia.org/wiki/Flame_test",
+        "Eureka: docs/research/lab-reactions.md C (soda colours a flame yellow)"
+      ],
+      "certainty": "high",
+      "cue": "flame-colour",
+      "colour": "#ffc53a",
+      "colourWord": "yellow",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "common-salt",
+            "grams": 2
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "potash-flame",
+      "tier": "pair",
+      "trigger": "flame",
+      "inputs": [
+        "caustic-potash"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Held in the flame, the caustic potash colours it a pale lilac (Marggraf told potash from soda this way in 1762).",
+      "sources": [
+        "https://edu.rsc.org/resources/flame-colours-a-demonstration/760.article",
+        "https://en.wikipedia.org/wiki/Flame_test",
+        "Eureka: docs/research/lab-reactions.md C (potash colours a flame lilac; WP-Marggraf)"
+      ],
+      "certainty": "high",
+      "cue": "flame-colour",
+      "safety": "In real life: caustic potash burns skin and can blind. Chemists wear goggles and gloves.",
+      "colour": "#c8a2e0",
+      "colourWord": "lilac",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "caustic-potash",
+            "grams": 2
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sulfur-flame",
+      "tier": "pair",
+      "trigger": "flame",
+      "inputs": [
+        "sulfur"
+      ],
+      "when": {
+        "withAir": true
+      },
+      "consumes": {
+        "sulfur": 1
+      },
+      "produces": {
+        "sulfur-dioxide": 1
+      },
+      "seen": "The sulfur melts and catches fire with a tiny blue flame, giving off choking fumes of {sulfur-dioxide}.",
+      "sources": [
+        "https://chemguide.uk/14to16/air/burning.html",
+        "Eureka: docs/research/lab-reactions.md A.6 (sulfur: tiny blue flame in air; SO2: G4, GA4, W-S)",
+        "https://chemguide.co.uk/inorganic/period3/elementsreact.html"
+      ],
+      "certainty": "medium",
+      "cue": "burn",
+      "safety": "In real life: burning sulfur makes choking, poisonous sulfur dioxide.",
+      "fromAir": {
+        "oxygen": 1
+      },
+      "colour": "#4a6ad8",
+      "colourWord": "blue",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "sulfur",
+            "grams": 2
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gold-flame",
+      "tier": "inert",
+      "trigger": "flame",
+      "inputs": [
+        "gold"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The gold does not burn, and stays bright: gold does not form a calx in the air.",
+      "sources": [
+        "https://www.webelements.com/gold/chemistry.html",
+        "Eureka: docs/research/lab-reactions.md A.6 (gold, silver: do not burn or form a calx in air: W-Au, W-Ag)"
+      ],
+      "certainty": "medium",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "gold",
+            "grams": 2
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "silver-flame",
+      "tier": "inert",
+      "trigger": "flame",
+      "inputs": [
+        "silver"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The silver does not burn, and stays bright: silver does not form a calx in the air.",
+      "sources": [
+        "https://www.webelements.com/silver/chemistry.html",
+        "Eureka: docs/research/lab-reactions.md A.6 (gold, silver: do not burn or form a calx in air: W-Au, W-Ag)"
+      ],
+      "certainty": "medium",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "silver",
+            "grams": 2
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "iron-flame",
+      "tier": "inert",
+      "trigger": "flame",
+      "inputs": [
+        "iron"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The iron does not catch fire. A lump of iron does not burn in air; only fine iron wool or filings do.",
+      "sources": [
+        "https://chemguide.uk/14to16/air/burning.html",
+        "https://edu.rsc.org/experiments/the-combustion-of-iron-wool/717.article",
+        "Eureka: docs/research/lab-reactions.md A.6 (iron nail or lump: does not burn on the bench in air)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "iron",
+            "grams": 5
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chalk-flame",
+      "tier": "inert",
+      "trigger": "flame",
+      "inputs": [
+        "chalk"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The chalk does not burn or change. Breaking chalk down into quicklime needs a furnace, about 900 °C, held for a long time; a candle flame cannot do it.",
+      "sources": [
+        "https://edu.rsc.org/experiments/thermal-decomposition-of-calcium-carbonate/704.article",
+        "Eureka: docs/research/lab-reactions.md A.3 and A.11 #20 (chalk needs 825–900 °C; a candle or spirit lamp won't)"
+      ],
+      "certainty": "high",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "chalk",
+            "grams": 5
+          },
+          {
+            "kind": "test-flame",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-spark-alone",
+      "tier": "inert",
+      "trigger": "spark",
+      "inputs": [
+        "hydrogen"
+      ],
+      "when": {
+        "withAir": false
+      },
+      "consumes": {},
+      "produces": {},
+      "seen": "The spark crosses the {hydrogen} and nothing happens: with no air or oxygen mixed in, it cannot go off.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.6 and A.11 #31 (pure hydrogen does not explode; only mixtures with air or oxygen: R5)",
+        "https://edu.rsc.org/resources/classic-chemistry-experiments-the-oxidation-of-hydrogen/438.article"
+      ],
+      "certainty": "medium",
+      "states": {
+        "hydrogen": "gas"
+      },
+      "cue": "crackle",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.1
+          },
+          {
+            "kind": "spark",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-spark-open",
+      "tier": "pair",
+      "trigger": "spark",
+      "inputs": [
+        "hydrogen"
+      ],
+      "when": {
+        "withAir": true
+      },
+      "consumes": {
+        "hydrogen": 2
+      },
+      "produces": {
+        "water": 2
+      },
+      "seen": "The spark sets it off with a loud pop: {hydrogen} mixed with the air in the vessel explodes. A mist of water is left on the glass.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.10 (a flame, a spark or a red-hot object sets off hydrogen with oxygen or air: R5, WP-H)",
+        "https://edu.rsc.org/resources/classic-chemistry-experiments-the-oxidation-of-hydrogen/438.article",
+        "https://en.wikipedia.org/wiki/Hydrogen_safety"
+      ],
+      "certainty": "high",
+      "states": {
+        "hydrogen": "gas"
+      },
+      "cue": "pop",
+      "safety": "In real life: hydrogen mixed with air can go off anywhere from about 4% to 75% hydrogen, and a larger amount shatters glass. Never try this at home.",
+      "fromAir": {
+        "oxygen": 1
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "flask",
+            "substance": "hydrogen",
+            "grams": 0.1
+          },
+          {
+            "kind": "spark",
+            "vessel": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nitrogen-spark",
+      "tier": "inert",
+      "trigger": "spark",
+      "inputs": [
+        "nitrogen"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The spark snaps across the {nitrogen} with a crack and a flash of light; nothing else happens.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.10 and A.11 #51 (gases change under sparks only with long, repeated sparking)",
+        "https://en.wikipedia.org/wiki/Electric_spark"
+      ],
+      "certainty": "medium",
+      "states": {
+        "nitrogen": "gas"
+      },
+      "cue": "crackle",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "nitrogen",
+            "grams": 1
+          },
+          {
+            "kind": "spark",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carbon-dioxide-spark",
+      "tier": "inert",
+      "trigger": "spark",
+      "inputs": [
+        "carbon-dioxide"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The spark snaps across the {carbon-dioxide} with a crack and a flash of light; nothing else happens.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.10 and A.11 #51 (gases change under sparks only with long, repeated sparking)",
+        "https://en.wikipedia.org/wiki/Electric_spark"
+      ],
+      "certainty": "medium",
+      "states": {
+        "carbon-dioxide": "gas"
+      },
+      "cue": "crackle",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "carbon-dioxide",
+            "grams": 1
+          },
+          {
+            "kind": "spark",
+            "vessel": "jar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-nitrogen-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "hydrogen",
+        "nitrogen"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+        "Eureka: docs/research/lab-reactions.md A.10 item 7 (hydrogen with nitrogen: nothing without sparks)"
+      ],
+      "certainty": "medium",
+      "states": {
+        "hydrogen": "gas",
+        "nitrogen": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "nitrogen",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen-carbon-dioxide-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "hydrogen",
+        "carbon-dioxide"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "hydrogen": "gas",
+        "carbon-dioxide": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "hydrogen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "carbon-dioxide",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "oxygen-nitrogen-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "oxygen",
+        "nitrogen"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "oxygen": "gas",
+        "nitrogen": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "oxygen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "nitrogen",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "oxygen-carbon-dioxide-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "oxygen",
+        "carbon-dioxide"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "oxygen": "gas",
+        "carbon-dioxide": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "oxygen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "carbon-dioxide",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "nitrogen-carbon-dioxide-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "nitrogen",
+        "carbon-dioxide"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "nitrogen": "gas",
+        "carbon-dioxide": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "nitrogen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "carbon-dioxide",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "oxygen-common-air-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "oxygen",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "oxygen": "gas",
+        "common-air": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "oxygen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "common-air",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "nitrogen-common-air-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "nitrogen",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "nitrogen": "gas",
+        "common-air": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "nitrogen",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "common-air",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "carbon-dioxide-common-air-mix",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "carbon-dioxide",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "The two gases mix evenly, and nothing else happens: nothing shows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalton%27s_law",
+        "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      ],
+      "certainty": "medium",
+      "states": {
+        "carbon-dioxide": "gas",
+        "common-air": "gas"
+      },
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "carbon-dioxide",
+            "grams": 0.5
+          },
+          {
+            "kind": "add",
+            "vessel": "jar",
+            "substance": "common-air",
+            "grams": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "limewater-common-air",
+      "tier": "inert",
+      "trigger": "mix",
+      "inputs": [
+        "limewater",
+        "common-air"
+      ],
+      "when": {},
+      "consumes": {},
+      "produces": {},
+      "seen": "Nothing shows at once: the limewater stays clear. Left standing in the air for days, it grows a thin white skin (Black's \"cream of lime\"), from the little fixed air the air holds.",
+      "sources": [
+        "Eureka: docs/research/lab-reactions.md A.2 and A.3 (H-Black: cream of lime-water in air; PC-CaO)",
+        "https://www.chemguide.co.uk/14to16/analysis/gases.html"
+      ],
+      "certainty": "medium",
+      "states": {
+        "common-air": "gas"
+      },
+      "cue": "clear",
+      "try": {
+        "room": "lab1700",
+        "actions": [
+          {
+            "kind": "add",
+            "vessel": "chamber",
+            "substance": "common-air",
+            "grams": 1
+          },
+          {
+            "kind": "add",
+            "vessel": "chamber",
+            "substance": "limewater",
+            "grams": 20
+          }
+        ]
+      }
+    }
+  ],
+  "rulePatches": {
+    "water-current": {
+      "at": {
+        "hydrogen": "-",
+        "oxygen": "+"
+      }
+    },
+    "potash-water-current": {
+      "at": {
+        "hydrogen": "-",
+        "oxygen": "+"
+      }
+    },
+    "potash-current": {
+      "at": {
+        "potassium": "-",
+        "oxygen": "+"
+      }
+    },
+    "zinc-vitriol": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "iron-vitriol": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "zinc-spirit": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "iron-spirit": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "copper-vitriol-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "copper-spirit-of-salt-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "silver-vitriol-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "silver-spirit-of-salt-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "gold-vitriol-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "gold-spirit-of-salt-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "mercury-spirit-of-salt-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "mercury-vitriol-inert": {
+      "alongside": [
+        "water"
+      ]
+    },
+    "chalk-spirit": {
+      "safety": "In real life: acids burn skin and eyes, and fixed air can suffocate in a closed space."
+    }
+  },
+  "colourSources": [
+    "docs/research/lab-engine-port.md section 4 (colours: Eureka's COLOURS table in docs/js/ui/lab-view.js, plus the substances' own look words)"
+  ],
+  "colours": [
+    {
+      "substance": "oxygen",
+      "hex": "#9fcbfa",
+      "word": "pale blue"
+    },
+    {
+      "substance": "mercury",
+      "hex": "#c5ccd6",
+      "word": "silver-white"
+    },
+    {
+      "substance": "red-calx",
+      "hex": "#d1452f",
+      "word": "red"
+    },
+    {
+      "substance": "sulfur",
+      "hex": "#e8c93a",
+      "word": "yellow"
+    },
+    {
+      "substance": "charcoal",
+      "hex": "#3a3a3a",
+      "word": "black"
+    },
+    {
+      "substance": "copper",
+      "hex": "#c7773f",
+      "word": "reddish"
+    },
+    {
+      "substance": "gold",
+      "hex": "#e2b93b",
+      "word": "yellow"
+    },
+    {
+      "substance": "green-vitriol",
+      "hex": "#9ccfa4",
+      "word": "pale green"
+    },
+    {
+      "substance": "iron-chloride",
+      "hex": "#9ccfa4",
+      "word": "pale green"
+    },
+    {
+      "substance": "zinc",
+      "hex": "#b8c4cc",
+      "word": "bluish-white"
+    },
+    {
+      "substance": "iron",
+      "hex": "#6e7073",
+      "word": "grey"
+    },
+    {
+      "substance": "tin",
+      "hex": "#d6d8d4",
+      "word": "silver-white"
+    },
+    {
+      "substance": "lead",
+      "hex": "#8a8d91",
+      "word": "grey"
+    },
+    {
+      "substance": "silver",
+      "hex": "#d9dadb",
+      "word": "white shiny"
+    },
+    {
+      "substance": "chalk",
+      "hex": "#f2f0ea",
+      "word": "white"
+    },
+    {
+      "substance": "quicklime",
+      "hex": "#f2f0ea",
+      "word": "white"
+    },
+    {
+      "substance": "tin-calx",
+      "hex": "#f2f0ea",
+      "word": "white"
+    },
+    {
+      "substance": "red-lead",
+      "hex": "#b8402a",
+      "word": "scarlet"
+    },
+    {
+      "substance": "lead-oxide",
+      "hex": "#e3c35a",
+      "word": "yellow"
+    },
+    {
+      "substance": "common-salt",
+      "hex": "#f4f4f2",
+      "word": "white"
+    },
+    {
+      "substance": "saltpetre",
+      "hex": "#f4f4f2",
+      "word": "white"
+    },
+    {
+      "substance": "sal-ammoniac",
+      "hex": "#f4f4f2",
+      "word": "white"
+    },
+    {
+      "substance": "caustic-potash",
+      "hex": "#f4f4f2",
+      "word": "white"
+    },
+    {
+      "substance": "phosphorus",
+      "hex": "#efe9cf",
+      "word": "white, waxy"
+    },
+    {
+      "substance": "phosphorus-pentoxide",
+      "hex": "#f4f4f2",
+      "word": "white"
+    },
+    {
+      "substance": "black-manganese-ore",
+      "hex": "#2b2b2b",
+      "word": "black"
+    },
+    {
+      "substance": "chlorine",
+      "hex": "#c8d86a",
+      "word": "yellow-green"
+    },
+    {
+      "substance": "iodine",
+      "hex": "#3b2f4a",
+      "word": "bluish-black"
+    },
+    {
+      "substance": "urine",
+      "hex": "#e6c95a",
+      "word": "yellow"
+    },
+    {
+      "substance": "potassium",
+      "hex": "#d0d4d8",
+      "word": "silvery-white"
+    },
+    {
+      "substance": "aluminium",
+      "hex": "#d4d7da",
+      "word": "silver-white"
+    },
+    {
+      "substance": "water",
+      "hex": "#eef4f6",
+      "word": "clear",
+      "clear": true
+    },
+    {
+      "substance": "limewater",
+      "hex": "#eef4f6",
+      "word": "clear",
+      "clear": true
+    },
+    {
+      "substance": "vitriol",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "strong-vitriol",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "spirit-of-salt",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "aqua-fortis",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "hydrogen",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "nitrogen",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "carbon-dioxide",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "ammonia",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "muriatic-gas",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "nitrogen-dioxide",
+      "hex": "#a5481f",
+      "word": "red-brown"
+    },
+    {
+      "substance": "sulfur-dioxide",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "copper-nitrate",
+      "hex": "#4f9a8a",
+      "word": "green"
+    },
+    {
+      "substance": "gold-chloride",
+      "hex": "#e8c64a",
+      "word": "yellow"
+    },
+    {
+      "substance": "aqua-regia",
+      "hex": "#e09a3a",
+      "word": "orange"
+    },
+    {
+      "substance": "syrup-of-violets",
+      "hex": "#5b4a9e",
+      "word": "violet-blue"
+    },
+    {
+      "substance": "violets-red",
+      "hex": "#c0395a",
+      "word": "red"
+    },
+    {
+      "substance": "violets-green",
+      "hex": "#4f9a4a",
+      "word": "green"
+    },
+    {
+      "substance": "iron-hydroxide",
+      "hex": "#6f8a5a",
+      "word": "dirty green"
+    },
+    {
+      "substance": "amalgam",
+      "hex": "#b9bec4",
+      "word": "silvery"
+    },
+    {
+      "substance": "calcium-sulfate",
+      "hex": "#f2f0ea",
+      "word": "white"
+    },
+    {
+      "substance": "sodium-bisulfate",
+      "hex": "#f2f0ea",
+      "word": "white"
+    },
+    {
+      "substance": "silver-nitrate",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    },
+    {
+      "substance": "mercury-nitrate",
+      "hex": "#eef4f6",
+      "word": "colourless",
+      "clear": true
+    }
+  ],
+  "cueColours": {
+    "milky": {
+      "hex": "#e8e8e2",
+      "word": "milky"
+    },
+    "brown": {
+      "hex": "#6b3b1f",
+      "word": "brown"
+    },
+    "violet": {
+      "hex": "#7f3fbf",
+      "word": "violet"
+    },
+    "smoke": {
+      "hex": "#f0f0f0",
+      "word": "white"
+    },
+    "fumes": {
+      "hex": "#a5481f",
+      "word": "red-brown"
+    },
+    "fumes-powder": {
+      "hex": "#a5481f",
+      "word": "red-brown"
+    },
+    "steamy": {
+      "hex": "#f4f4f4",
+      "word": "steamy"
+    },
+    "yellows": {
+      "hex": "#e09a3a",
+      "word": "orange"
+    }
+  },
+  "rulePatchesWhy": "alongside: water is a harmless onlooker for the thinned acids (they are already acid in water; more water only thins them), so a player who adds water first still gets the acid's answer. at: which wire each electrolysis product comes off (from each rule's own text and Eureka lab-reactions A.9). safety: chalk-spirit shares the hydrogen rules' line (\"the gas catches fire easily\"), but the air chalk gives off is fixed air, which puts a flame out at once (docs/research/labs.md, fixed air step 4; substance carbon-dioxide: \"Suffocates and puts out flames\"); its own warnings are the acid and suffocation (labs.md, fixed air, Safety).",
+  "toolPatchesWhy": "The uncharged jar (labs.md Gaps 10): the shock comes only from the charge put into the jar (Eureka: docs/research/entries-early.md #46, lab-tools-spectra.md A3; Musschenbroek's and Kleist's jars gave their shock only after charging). Certainty medium.",
+  "apparatusSafety": {
+    "boyle-air-pump": {
+      "safety": "In real life: a glass receiver pumped empty can burst inwards and throw glass.",
+      "holds": {
+        "inside": {
+          "tube": "mercury"
+        }
+      }
+    },
+    "j-tube": {
+      "safety": "In real life: quicksilver vapour is poisonous, and a tall tube full of quicksilver is heavy and breaks easily."
+    },
+    "voltaic-pile": {
+      "safety": "In real life: a big battery gives real electric shocks, and the acids used in later batteries burn."
+    }
+  },
+  "apparatusSafetyWhy": "Safety lines for the apparatus, shown when it is worked, from docs/research/labs.md: the air pump's Safety (the receiver can burst inwards; its Torricelli tube is full of quicksilver, so the tube option holds mercury and shows mercury's hazard), the spring of the air's (quicksilver vapour; a heavy tube that breaks), Volta's pile's (real shocks; later batteries' acids). Kept apart from the tools so they stay as Eureka and labs.json have them."
+}

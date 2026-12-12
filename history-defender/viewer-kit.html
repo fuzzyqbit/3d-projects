@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>History Defender: the mission kit on the Nile (check page)</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  #help { position: fixed; right: 10px; top: 10px; max-width: 46vw; text-align: right; font: 11.5px/1.45 -apple-system, "Helvetica Neue", sans-serif; color: #f1e8d8; background: rgba(18, 13, 9, 0.7); padding: 5px 10px; border-radius: 3px; z-index: 3; }
+  #help b { color: #d4a45a; font-family: Menlo, monospace; font-weight: 600; }
+  body.clean #help { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="help">Check page: the mission kit on the Nile's east bank, no mission, no sound. <b>1</b> present · <b>2</b> found · <b>3</b> healed · <b>C</b> the people duck / get up · <b>O</b> the cage opens · drag to look, <b>WASD</b> to move the eye</div>
+<script type="module">
+// The mission kit (js/render/mission-kit.js) stood on the real Nile, by the gardens of the east
+// bank, and the people of the place ducking as they do in a fight (js/render/world-kit/people.js
+// setCower). A check page: no mission, no fight, no save, and no sound at all (no audio is loaded).
+//   ?clean (no help line)  ?quality=low|high  ?save=port (shot(name) posts a PNG to 127.0.0.1:port; nothing else is sent anywhere)
+// For checking, window.__kit: {dress, people, props, state(s), cower(on), open(on), advance(secs),
+//   eye(from, to), shot(name)}.
+import * as THREE from 'three';
+import { chooseQuality } from './js/render/quality.js';
+import { createRenderer } from './js/render/renderer.js';
+import { buildRoomShell } from './js/render/room-shell.js';
+import { dressShell, shellOptions } from './js/render/rooms/index.js';
+import { ROOMS } from './js/core/rooms.js';
+import { lockCrate, extractionFrame, futureDevice, signBoard, timeScar, rift, placeOn, createMissionDress, DEVICE_KINDS } from './js/render/mission-kit.js';
+import { alarmed } from './js/combat/bystanders.js';
+
+const q = new URLSearchParams(location.search);
+document.body.classList.toggle('clean', q.has('clean'));
+const quality = chooseQuality(location.search, false);
+const canvas = document.getElementById('game');
+const view = createRenderer(canvas, quality);
+const { scene, camera, lighting } = view;
+const room = ROOMS.nile, G = room.world.ground;
+const place = dressShell('nile', buildRoomShell(room, { motes: Math.round(lighting.Q.motes * 0.5), ...shellOptions('nile') }), quality);
+scene.add(place.group);
+camera.far = place.far ?? 400; camera.updateProjectionMatrix();
+lighting.setRoom(place.light);
+const people = place.world.people;
+
+// A record with nothing in it but a fight's rifts: the kit's dressing needs no more.
+const def = { id: 'kit-check', anomalies: [], encounters: [{ id: 'bank', rifts: [[40.5, 1.5]] }] };
+const dress = createMissionDress(place.group, room, def, { quality });
+const Z = Number(q.get('z') ?? 2.5), X0 = Number(q.get('x') ?? 17);
+const props = {};
+const put = (id, prop, x, z = Z, ry = 0, lift = 0) => { placeOn(G, prop, x, z, ry); prop.group.position.y += lift; props[id] = dress.add(id, prop); return prop; };
+put('crate', lockCrate({}), X0, Z, 0.15);
+put('crate2', lockCrate({ w: 0.6, h: 0.42, d: 0.45 }), X0 + 1.05, Z + 0.35, -0.3);
+put('cage', extractionFrame({ w: 2.6, h: 2.6, d: 2.2, opensAfter: 'bank' }), X0 + 0.4, Z + 0.1);
+DEVICE_KINDS.forEach((k, i) => put(k, futureDevice(k, 1), X0 + 3.4 + i * 1.6, Z, 0, k === 'clamp' ? 0.9 : k === 'collar' ? 0.7 : 0));
+// something of the place for the clamp and the collar to be on: a pole laid on two forks, and a post
+const wood = new THREE.MeshStandardMaterial({ color: 0x7a5a38, roughness: 0.9 });
+const stick = (r, len, x, y, z, rz = 0) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 8), wood); m.rotation.z = rz; m.position.set(x, G.heightAt(x, z) + y, z); m.castShadow = true; scene.add(m); return m; };
+{ const x = props.clamp.group.position.x; stick(0.06, 1.5, x, 0.9, Z, Math.PI / 2); stick(0.04, 0.9, x - 0.7, 0.45, Z); stick(0.04, 0.9, x + 0.7, 0.45, Z); }
+{ const x = props.collar.group.position.x; stick(0.2, 1.3, x, 0.65, Z); }
+put('plank', signBoard({ w: 1.3, h: 0.6, text: 'Water lifted here', style: 'plank', post: 1.0 }), X0 + 13.6, Z, 0);
+put('stone', signBoard({ w: 1.0, h: 0.6, text: 'Positum est', style: 'stone', post: 0.5 }), X0 + 15.4, Z, 0);
+put('notice', signBoard({ w: 0.6, h: 0.8, text: 'Experiments\nthis day', style: 'notice', post: 0.9 }), X0 + 16.8, Z, 0);
+put('slate', signBoard({ w: 0.7, h: 0.5, text: 'Kibbles 14', style: 'slate', post: 0.9 }), X0 + 18.0, Z, 0);
+put('scar', timeScar({ w: 1.8, d: 1.0, h: 1.3 }), X0 + 20.3, Z, 0);
+dress.encounter('bank', 'rifts');
+
+let T = 0, yaw = Math.PI, pitch = -0.12, eye = null;
+const at = new THREE.Vector3(X0 + 2, G.heightAt(X0 + 2, Z + 6) + 1.7, Z + 6.5);
+function draw(dt = 0) {
+  T += dt;
+  if (eye) { camera.position.set(...eye.from); camera.lookAt(...eye.to); } else {
+    camera.position.copy(at);
+    camera.lookAt(at.x - Math.sin(yaw) * Math.cos(pitch), at.y + Math.sin(pitch), at.z - Math.cos(yaw) * Math.cos(pitch));
+  }
+  place.update(T, camera, null);
+  dress.update(T, camera, null, null);
+  view.render(dt);
+}
+let cowering = false, cageOpen = false;
+function cower(on) {
+  cowering = !!on;
+  people.setCower(cowering ? alarmed(people.positions(), [camera.position.x, camera.position.z], 60) : null);
+}
+function state(s) { if (s === 'healed') dress.setHealed(true); else { dress.setHealed(false); for (const id of Object.keys(props)) props[id].setState(s); } }
+const keys = new Set();
+addEventListener('keydown', (e) => {
+  keys.add(e.code);
+  if (e.code === 'Digit1') state('present'); if (e.code === 'Digit2') state('found'); if (e.code === 'Digit3') state('healed');
+  if (e.code === 'KeyC') cower(!cowering);
+  if (e.code === 'KeyO') { cageOpen = !cageOpen; props.cage.setOpen(cageOpen); }
+});
+addEventListener('keyup', (e) => keys.delete(e.code));
+addEventListener('mousemove', (e) => { if (e.buttons & 1) { yaw -= e.movementX * 0.004; pitch = Math.max(-1.2, Math.min(1.2, pitch - e.movementY * 0.004)); } });
+addEventListener('resize', () => view.resize?.());
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min(0.1, (now - last) / 1000); last = now;
+  const f = (keys.has('KeyW') ? 1 : 0) - (keys.has('KeyS') ? 1 : 0), s = (keys.has('KeyD') ? 1 : 0) - (keys.has('KeyA') ? 1 : 0), v = 6 * dt;
+  at.x += (-Math.sin(yaw) * f + Math.cos(yaw) * s) * v; at.z += (-Math.cos(yaw) * f - Math.sin(yaw) * s) * v;
+  at.y = G.heightAt(at.x, at.z) + 1.7;
+  draw(dt);
+}
+window.__kit = {
+  dress, people, props, camera, ground: G,
+  state, cower,
+  open(on = true) { props.cage.setOpen(on); },
+  /** Run `secs` at once, then draw (a hidden tab gets no frames of its own). */
+  advance(secs = 1) { for (let k = 0; k < Math.round(secs * 30); k++) { T += 1 / 30; place.update(T, camera, null); dress.update(T, camera, null, null); } draw(0); return +T.toFixed(2); },
+  eye(from, to) { eye = from ? { from, to } : null; draw(0); },
+  info() { return { calls: view.renderer.info.render.calls, tris: view.renderer.info.render.triangles, people: people.count, shown: dress.shown() }; },
+  /** One frame as a PNG: posted to the receiver of ?save=port, or returned as a data URL. */
+  async shot(name = 'kit') {
+    draw(0);
+    const out = document.createElement('canvas'), k = Math.min(1, 1280 / canvas.width);
+    out.width = Math.round(canvas.width * k); out.height = Math.round(canvas.height * k);
+    const ctx = out.getContext('2d');
+    ctx.imageSmoothingQuality = 'high';
+    view.render(0);
+    ctx.drawImage(canvas, 0, 0, out.width, out.height);
+    const data = out.toDataURL('image/png'), port = q.get('save');
+    if (!port) return data;
+    const r = await fetch(`http://127.0.0.1:${port}/save?dir=shots&name=${encodeURIComponent(name)}`, { method: 'POST', body: data, headers: { 'Content-Type': 'text/plain' } });
+    return { name, ok: r.ok, bytes: data.length };
+  },
+};
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

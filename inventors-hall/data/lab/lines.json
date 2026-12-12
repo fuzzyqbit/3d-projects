@@ -1,0 +1,282 @@
+[
+ {
+  "id": "H",
+  "lines": [
+   {
+    "nm": 656.28,
+    "colour": "red"
+   },
+   {
+    "nm": 486.13,
+    "colour": "cyan"
+   },
+   {
+    "nm": 434.05,
+    "colour": "violet"
+   },
+   {
+    "nm": 410.17,
+    "colour": "violet"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "He",
+  "lines": [
+   {
+    "nm": 587.56,
+    "colour": "yellow"
+   },
+   {
+    "nm": 447.15,
+    "colour": "violet"
+   },
+   {
+    "nm": 706.52,
+    "colour": "red"
+   },
+   {
+    "nm": 667.82,
+    "colour": "red"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2",
+   "docs/research/lab-tools-spectra.md B4"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Li",
+  "lines": [
+   {
+    "nm": 670.78,
+    "colour": "red"
+   },
+   {
+    "nm": 610.36,
+    "colour": "orange"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B1",
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high",
+  "flame": "crimson red"
+ },
+ {
+  "id": "Na",
+  "lines": [
+   {
+    "nm": 589.0,
+    "colour": "yellow"
+   },
+   {
+    "nm": 589.59,
+    "colour": "yellow"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B1",
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high",
+  "flame": "bright yellow"
+ },
+ {
+  "id": "K",
+  "lines": [
+   {
+    "nm": 766.49,
+    "colour": "deep red, at the edge of sight"
+   },
+   {
+    "nm": 769.9,
+    "colour": "deep red, at the edge of sight"
+   },
+   {
+    "nm": 404.41,
+    "colour": "violet"
+   },
+   {
+    "nm": 404.72,
+    "colour": "violet"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B1",
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high",
+  "flame": "lilac"
+ },
+ {
+  "id": "Ga",
+  "lines": [
+   {
+    "nm": 417.2,
+    "colour": "violet"
+   },
+   {
+    "nm": 403.3,
+    "colour": "violet"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2",
+   "docs/research/lab-reactions.md B #28"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Ne",
+  "lines": [
+   {
+    "nm": 692.95,
+    "colour": "red"
+   },
+   {
+    "nm": 703.24,
+    "colour": "red"
+   },
+   {
+    "nm": 717.39,
+    "colour": "red"
+   },
+   {
+    "nm": 724.52,
+    "colour": "red"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Ar",
+  "lines": [
+   {
+    "nm": 763.51,
+    "colour": "deep red, at the edge of sight"
+   },
+   {
+    "nm": 750.39,
+    "colour": "deep red, at the edge of sight"
+   },
+   {
+    "nm": 696.54,
+    "colour": "red"
+   },
+   {
+    "nm": 706.72,
+    "colour": "red"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Kr",
+  "lines": [
+   {
+    "nm": 587.09,
+    "colour": "yellow"
+   },
+   {
+    "nm": 557.03,
+    "colour": "green"
+   },
+   {
+    "nm": 427.4,
+    "colour": "violet"
+   },
+   {
+    "nm": 431.96,
+    "colour": "violet"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Xe",
+  "lines": [
+   {
+    "nm": 473.42,
+    "colour": "blue"
+   },
+   {
+    "nm": 480.7,
+    "colour": "blue"
+   },
+   {
+    "nm": 491.65,
+    "colour": "cyan"
+   },
+   {
+    "nm": 492.32,
+    "colour": "cyan"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Hg",
+  "lines": [
+   {
+    "nm": 404.66,
+    "colour": "violet"
+   },
+   {
+    "nm": 435.83,
+    "colour": "violet"
+   },
+   {
+    "nm": 546.07,
+    "colour": "green"
+   },
+   {
+    "nm": 407.78,
+    "colour": "violet"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "Ra",
+  "lines": [
+   {
+    "nm": 381.44,
+    "colour": "violet"
+   },
+   {
+    "nm": 468.22,
+    "colour": "blue"
+   },
+   {
+    "nm": 434.06,
+    "colour": "violet"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ }
+]

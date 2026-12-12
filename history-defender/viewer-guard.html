@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History Defender: the time-guard</title>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #b9c4cc; color: #20242a; font: 13px Georgia, serif; }
+  canvas { display: block; }
+  .bar { position: fixed; left: 10px; top: 10px; background: rgba(244, 240, 230, 0.85); padding: 8px 10px; border: 1px solid rgba(60, 50, 40, 0.4); border-radius: 3px; }
+  .bar select, .bar label { margin-right: 8px; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <select id="who"></select>
+  <select id="action"></select>
+  <select id="view"><option>front</option><option>three</option><option>side</option><option>back</option><option>over</option><option>face</option><option>hands</option><option>squad</option><option>far</option></select>
+  <label><input type="checkbox" id="drawn"> blaster drawn</label>
+  <label>scanner <input type="range" id="scan" min="0" max="1" step="0.05" value="0"></label>
+  <label><input type="checkbox" id="squad"> the squad</label>
+  <label><input type="checkbox" id="bench"> a bench</label>
+  <label><input type="checkbox" id="turning"> turning</label>
+</div>
+<script type="module">
+// The art viewer for the time-guard (js/art/guard.js): the agent or a squadmate, or all four, in
+// daylight on bare ground, with a picker for who, the action and the view. It makes no sound.
+// URL options: ?who=maren&action=aim&t=0.4&view=three&drawn=1&scan=0.8&squad=1&bench=1&turning=1
+// For review shots, window.viewer.set({...}) and window.viewer.shot(name) render one frame and
+// post it as a PNG to a local receiver (?save=port, on 127.0.0.1; nothing is sent anywhere else).
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { guard, GUARD_ACTIONS, GUARD_WHO, GUARD_FILL } from './js/art/guard.js';
+
+const q = new URLSearchParams(location.search);
+const $ = (id) => document.getElementById(id);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xb9c4cc);
+scene.fog = new THREE.Fog(0xb9c4cc, 30, 90);
+const camera = new THREE.PerspectiveCamera(30, 1, 0.05, 200);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+// A plain sky and ground round the figure for the brass, the glass and the eyes to reflect.
+{
+  const env = new THREE.Scene();
+  env.add(new THREE.Mesh(new THREE.SphereGeometry(40, 16, 8), new THREE.MeshBasicMaterial({ color: 0x9fb4c8, side: THREE.BackSide })));
+  const patch = (x, y, z, w, h, d, c) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshBasicMaterial({ color: c })); m.position.set(x, y, z); env.add(m); };
+  patch(-14, 16, -12, 8, 8, 8, 0xfff2d8);
+  patch(0, -6, 0, 80, 1, 80, 0x6a5a44);
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(env, 0.04).texture;
+  scene.environmentIntensity = 0.6;
+}
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({ color: 0x8d7c62, roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true;
+scene.add(ground);
+scene.add(new THREE.HemisphereLight(0xc8d6e4, 0x6a5a44, 0.55));
+const sun = new THREE.DirectionalLight(0xfff0dc, 2.8);
+sun.position.set(-3.5, 7, -4.5);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4, near: 1, far: 24 });
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.03;
+scene.add(sun);
+const rim = new THREE.DirectionalLight(0xa8c0e0, 0.9);
+rim.position.set(2.5, 3.5, 5);
+scene.add(rim);
+GUARD_FILL.value.setRGB(0.1, 0.105, 0.11);
+
+// A plain bench to work at, 0.92 m high, before the figure.
+const bench = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.92, 0.7), new THREE.MeshStandardMaterial({ color: 0x6a4e34, roughness: 0.8 }));
+bench.position.set(0, 0.46, -0.72); bench.castShadow = bench.receiveShadow = true;
+scene.add(bench);
+
+const state = {
+  who: q.get('who') ?? 'agent', action: q.get('action') ?? 'idle', t: q.has('t') ? Number(q.get('t')) : null, view: q.get('view') ?? 'three',
+  drawn: q.get('drawn') === '1', scan: Number(q.get('scan') ?? 0), squad: q.get('squad') === '1', bench: q.get('bench') === '1',
+  turning: q.get('turning') === '1', stride: Number(q.get('stride') ?? 0), yaw: 0,
+};
+// In a squad shot each does something of their own unless an action is asked for.
+const SQUAD = { agent: ['idle', 0, false], idris: ['aim', 1, true], maren: ['walk', 0.3, true], tobe: ['reload', 0.6, true] };
+let figs = [];
+function cast() {
+  for (const f of figs) { scene.remove(f.fig.object3D); f.fig.dispose(); }
+  const whos = state.squad ? GUARD_WHO : [state.who];
+  figs = whos.map((who, i) => {
+    const fig = guard({ who });
+    fig.object3D.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+    fig.object3D.position.x = state.squad ? (i - 1.5) * 0.95 : 0;
+    scene.add(fig.object3D);
+    return { who, fig };
+  });
+}
+const VIEWS = {
+  front: { orbit: [0, 1.15, -4.6], target: [0, 0.95, 0] },
+  three: { orbit: [-2.6, 1.5, -3.6], target: [0, 0.95, 0] },
+  side: { orbit: [-4.4, 1.2, -0.3], target: [0, 0.95, -0.3] },
+  back: { orbit: [1.2, 1.7, 4.4], target: [0, 1.0, 0] },
+  over: { orbit: [0.75, 1.95, 2.6], target: [0.1, 1.4, -2] },
+  face: { orbit: [-0.3, 1.68, -0.85], target: [0, 1.66, 0] },
+  hands: { orbit: [2.3, 1.75, -2.5], target: [0.05, 0.98, -0.4] },
+  squad: { orbit: [-1.6, 1.4, -6.4], target: [0, 0.95, 0] },
+  far: { orbit: [-8, 4, -34], target: [0, 0.95, 0] },
+};
+function placeCamera() {
+  const v = VIEWS[state.view] ?? VIEWS.three;
+  camera.position.set(...v.orbit);
+  controls.target.set(...v.target);
+  controls.update();
+}
+for (const w of GUARD_WHO) $('who').add(new Option(w, w, false, w === state.who));
+for (const a of GUARD_ACTIONS) $('action').add(new Option(a, a, false, a === state.action));
+let start = performance.now(), asked = q.has('action');
+$('who').onchange = (e) => { state.who = e.target.value; cast(); };
+$('action').onchange = (e) => { state.action = e.target.value; asked = true; start = performance.now(); };
+$('view').value = state.view;
+$('view').onchange = (e) => { state.view = e.target.value; placeCamera(); };
+for (const id of ['drawn', 'squad', 'bench', 'turning']) { $(id).checked = state[id]; $(id).onchange = (e) => { state[id] = e.target.checked; if (id === 'squad') cast(); }; }
+$('scan').value = state.scan;
+$('scan').oninput = (e) => { state.scan = Number(e.target.value); };
+
+function resize() {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize);
+function frame(once = false) {
+  if (!once) requestAnimationFrame(() => frame());
+  const now = (performance.now() - start) / 1000;
+  bench.visible = state.bench;
+  for (const { who, fig } of figs) {
+    const own = state.squad && !asked ? SQUAD[who] : null;
+    fig.setDrawn(own ? own[2] : state.drawn);
+    fig.setScanner(state.scan);
+    fig.setPose(own ? own[0] : state.action, state.t ?? (own ? own[1] + (own[0] === 'walk' ? now : 0) : now), state.stride);
+    if (state.turning) state.yaw += 0.006 / figs.length;
+    fig.object3D.rotation.y = state.yaw;
+  }
+  controls.update();
+  renderer.render(scene, camera);
+}
+
+window.viewer = {
+  set(opts) {
+    const recast = (opts.who && opts.who !== state.who) || (opts.squad !== undefined && opts.squad !== state.squad);
+    if ('action' in opts) asked = !!opts.action;   // none: in a squad each does their own
+    Object.assign(state, opts);
+    if (recast) cast();
+    if (opts.view) placeCamera();
+    if (opts.orbit) camera.position.set(...opts.orbit);
+    if (opts.target) { controls.target.set(...opts.target); controls.update(); }
+    frame(true);
+    return true;
+  },
+  async shot(name, w = 1400, h = 1400) {
+    renderer.setPixelRatio(1);
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+    frame(true);
+    const data = renderer.domElement.toDataURL('image/png');
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    resize();
+    const port = q.get('save');
+    if (!port) return data.length;
+    const r = await fetch(`http://127.0.0.1:${port}/save?dir=art-review&name=${encodeURIComponent(name)}`, { method: 'POST', body: data, headers: { 'Content-Type': 'text/plain' } });
+    return r.status;
+  },
+  state, camera, controls, scene, get figs() { return figs; },
+};
+cast();
+resize();
+placeCamera();
+requestAnimationFrame(() => frame());
+</script>
+</body>
+</html>

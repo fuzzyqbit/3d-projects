@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventors' Hall: the inventor</title>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0a07; color: #e9dcc0; font: 13px Georgia, serif; }
+  canvas { display: block; }
+  .bar { position: fixed; left: 10px; top: 10px; background: rgba(20, 14, 8, 0.75); padding: 8px 10px; border: 1px solid rgba(212, 164, 90, 0.4); border-radius: 3px; }
+  .bar select, .bar label { margin-right: 8px; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <select id="action"></select>
+  <select id="view"><option>front</option><option>three</option><option>side</option><option>back</option><option>over</option><option>face</option><option>hands</option></select>
+  <label><input type="checkbox" id="turning"> turning</label>
+</div>
+<script type="module" src="js/art/viewer.js"></script>
+</body>
+</html>

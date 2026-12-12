@@ -1,0 +1,1853 @@
+[
+ {
+  "id": "ice-and-salt",
+  "name": "ice and salt",
+  "knownFrom": "1660",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "high",
+  "coldest": -21
+ },
+ {
+  "id": "furnace",
+  "name": "charcoal furnace",
+  "knownFrom": "1660",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A2 (Heat)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "medium",
+  "hottest": 1300
+ },
+ {
+  "id": "burning-lens",
+  "name": "burning lens",
+  "knownFrom": "1660",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A2 (Heat)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "water-trough",
+  "name": "trough of water for catching gases",
+  "knownFrom": "e3",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A5 (Measuring)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "mercury-trough",
+  "name": "trough of mercury for catching gases",
+  "knownFrom": "e3",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A5 (Measuring)",
+   "docs/research/brief-decisions.md section 1 (mercury trough)"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "balance",
+  "name": "balance",
+  "knownFrom": "1660",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A5 (Measuring)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "air-pump",
+  "name": "air pump",
+  "knownFrom": "1660",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A4 (Vacuum)",
+   "docs/research/lab-substances.md B1b (Hydrogen: Dewar pumped to 30 or 40 mm of mercury)"
+  ],
+  "certainty": "medium",
+  "minAtm": 0.05
+ },
+ {
+  "id": "dry-ice",
+  "name": "dry ice",
+  "knownFrom": "e22",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "high",
+  "coldest": -78.5
+ },
+ {
+  "id": "dry-ice-ether-pumped",
+  "name": "dry ice and ether under the air pump",
+  "knownFrom": "e22",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "high",
+  "coldest": -110,
+  "needs": [
+   "air-pump"
+  ]
+ },
+ {
+  "id": "liquid-air",
+  "name": "liquid-air machine",
+  "knownFrom": "e29",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "high",
+  "coldest": -194
+ },
+ {
+  "id": "liquid-air-pumped",
+  "name": "liquid air boiled under the air pump",
+  "knownFrom": "e29",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)"
+  ],
+  "certainty": "medium",
+  "coldest": -205,
+  "needs": [
+   "air-pump",
+   "liquid-air"
+  ]
+ },
+ {
+  "id": "compressor",
+  "name": "gas compressor",
+  "knownFrom": "e29",
+  "sources": [
+   "docs/research/entries-late.md #37 (180 atmospheres)"
+  ],
+  "certainty": "medium",
+  "maxAtm": 180
+ },
+ {
+  "id": "vacuum-flask",
+  "name": "vacuum flask",
+  "knownFrom": "e29",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "liquid-hydrogen",
+  "name": "bath of liquid hydrogen",
+  "knownFrom": "e37",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "high",
+  "coldest": -252.8
+ },
+ {
+  "id": "liquid-hydrogen-pumped",
+  "name": "liquid hydrogen under the air pump",
+  "knownFrom": "e37",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A1 (Cold)",
+   "docs/research/lab-tools-spectra.md A6 (limit ladder)"
+  ],
+  "certainty": "high",
+  "coldest": -260,
+  "needs": [
+   "air-pump",
+   "liquid-hydrogen"
+  ]
+ },
+ {
+  "id": "leyden-jar",
+  "name": "Leyden jar, for an electric spark",
+  "knownFrom": "e46",
+  "sources": [
+   "docs/research/brief-entries.md #46",
+   "docs/research/brief-entries.md #11 (Leyden jar spark)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "j-tube",
+  "name": "Boyle’s J-shaped tube and mercury",
+  "knownFrom": "e1",
+  "sources": [
+   "docs/research/entries-early.md #1 (117 9/16 inches of mercury against the barometer’s 29 2/16: about 4 atmospheres)"
+  ],
+  "certainty": "high",
+  "maxAtm": 4
+ },
+ {
+  "id": "iron-pressure-vessel",
+  "name": "Thilorier’s iron pressure vessels",
+  "knownFrom": "e22",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A5b (Pressure: carbon dioxide’s own 56.5 atm at 20 °C)",
+   "docs/research/lab-reactions.md B #22"
+  ],
+  "certainty": "medium",
+  "maxAtm": 56.5
+ },
+ {
+  "id": "cailletet-pump",
+  "name": "Cailletet’s pump and press",
+  "knownFrom": "e29",
+  "sources": [
+   "docs/research/lab-tools-spectra.md A5b (Pressure: about 200 atm by EB1911, about 300 by his own note)",
+   "docs/research/brief-entries.md #29"
+  ],
+  "certainty": "medium",
+  "maxAtm": 300
+ },
+ {
+  "id": "voltaic-pile",
+  "name": "Volta's pile",
+  "knownFrom": "e13",
+  "battery": true,
+  "controls": [
+   {
+    "id": "pairs",
+    "label": "Pairs of discs in the pile",
+    "options": [
+     {
+      "id": "20",
+      "label": "about 20 pairs"
+     },
+     {
+      "id": "40",
+      "label": "40 to 50 pairs"
+     }
+    ],
+    "start": "20"
+   }
+  ],
+  "uses": [
+   {
+    "id": "touch",
+    "label": "Touch the top and bottom with wet fingers"
+   },
+   {
+    "id": "again",
+    "label": "Touch them again, and again"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "touch",
+    "when": {
+     "pairs": "20"
+    },
+    "text": "Small shocks in your wet fingers, again and again.",
+    "cue": "small-shock"
+   },
+   {
+    "use": "touch",
+    "when": {
+     "pairs": "40"
+    },
+    "text": "With 40 or 50 pairs the shocks are felt up both arms.",
+    "cue": "arm-shock"
+   },
+   {
+    "use": "again",
+    "when": {},
+    "text": "It shocks every time. Unlike a Leyden jar, the pile needs no charging again: it keeps on working by itself.",
+    "cue": "keeps-going"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-late.md #13",
+   "docs/research/lab-tools-spectra.md A3"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "davy-battery",
+  "name": "Davy's batteries of 1807 (250 plates)",
+  "knownFrom": "e16",
+  "battery": true,
+  "sources": [
+   "docs/research/lab-tools-spectra.md A3 (October 1807)",
+   "docs/research/lab-reactions.md B #16"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "hauksbee-globe",
+  "name": "Hauksbee's spinning glass globe, with an air pump",
+  "knownFrom": "e40",
+  "controls": [
+   {
+    "id": "air",
+    "label": "Air in the globe",
+    "options": [
+     {
+      "id": "full",
+      "label": "full of air"
+     },
+     {
+      "id": "pumped",
+      "label": "pumped out"
+     }
+    ],
+    "start": "full"
+   }
+  ],
+  "uses": [
+   {
+    "id": "spin",
+    "label": "Spin the globe and rub it with a dry hand, in a dark room"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "spin",
+    "when": {
+     "air": "pumped"
+    },
+    "text": "The emptied globe glows inside. A small globe spun against wool gave \"a fine purple Light\"; a larger globe rubbed by hand glowed bright enough to read words in capital letters by.",
+    "cue": "purple-glow"
+   },
+   {
+    "use": "spin",
+    "when": {
+     "air": "full"
+    },
+    "text": "With air inside there is no glow, but the rubbed glass gives sparks and pulls threads towards it.",
+    "cue": "sparks"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #40",
+   "docs/research/lab-tools-spectra.md A3"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "gray-line",
+  "name": "Gray's rubbed glass tube and long hemp line, ending in an ivory ball",
+  "knownFrom": "e42",
+  "controls": [
+   {
+    "id": "length",
+    "label": "Length of the line",
+    "options": [
+     {
+      "id": "650",
+      "label": "650 feet"
+     },
+     {
+      "id": "765",
+      "label": "765 feet"
+     },
+     {
+      "id": "886",
+      "label": "886 feet"
+     }
+    ],
+    "start": "650"
+   },
+   {
+    "id": "support",
+    "label": "The line hangs on",
+    "options": [
+     {
+      "id": "silk",
+      "label": "silk threads"
+     },
+     {
+      "id": "wire",
+      "label": "thin brass wire"
+     }
+    ],
+    "start": "silk"
+   }
+  ],
+  "uses": [
+   {
+    "id": "rub",
+    "label": "Rub the glass tube and hold it to the near end of the line"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "rub",
+    "when": {
+     "support": "silk"
+    },
+    "text": "The pull of the rubbed tube travels all along the hemp line: the ivory ball at the far end pulls up bits of chaff.",
+    "cue": "far-pull"
+   },
+   {
+    "use": "rub",
+    "when": {
+     "support": "silk",
+     "length": "886"
+    },
+    "text": "Even 886 feet away the ivory ball still pulls, but only weakly.",
+    "cue": "weak"
+   },
+   {
+    "use": "rub",
+    "when": {
+     "support": "wire"
+    },
+    "text": "Hung on wire, the line carries nothing to the far ball: the pull leaks away down the wire.",
+    "cue": "leaks"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #42",
+   "docs/research/brief-entries.md #42"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "dufay-rods",
+  "name": "Du Fay's rubbed glass and rubbed resin, and a bit of fluff",
+  "knownFrom": "e43",
+  "controls": [
+   {
+    "id": "fluff",
+    "label": "The fluff is charged from",
+    "hidden": true,
+    "options": [
+     {
+      "id": "none",
+      "label": "nothing"
+     },
+     {
+      "id": "glass",
+      "label": "the glass"
+     },
+     {
+      "id": "resin",
+      "label": "the resin"
+     }
+    ],
+    "start": "none"
+   }
+  ],
+  "uses": [
+   {
+    "id": "glass-touch",
+    "label": "Touch the fluff with rubbed glass"
+   },
+   {
+    "id": "resin-touch",
+    "label": "Touch the fluff with rubbed resin"
+   },
+   {
+    "id": "bring-glass",
+    "label": "Bring rubbed glass near the fluff"
+   },
+   {
+    "id": "bring-resin",
+    "label": "Bring rubbed resin near the fluff"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "glass-touch",
+    "when": {},
+    "text": "The fluff takes electricity from the rubbed glass.",
+    "cue": "charged-glass",
+    "sets": {
+     "fluff": "glass"
+    }
+   },
+   {
+    "use": "resin-touch",
+    "when": {},
+    "text": "The fluff takes electricity from the rubbed resin.",
+    "cue": "charged-resin",
+    "sets": {
+     "fluff": "resin"
+    }
+   },
+   {
+    "use": "bring-glass",
+    "when": {
+     "fluff": "none"
+    },
+    "text": "The rubbed glass pulls the light fluff towards it.",
+    "cue": "pull"
+   },
+   {
+    "use": "bring-resin",
+    "when": {
+     "fluff": "none"
+    },
+    "text": "The rubbed resin pulls the light fluff towards it.",
+    "cue": "pull"
+   },
+   {
+    "use": "bring-glass",
+    "when": {
+     "fluff": "glass"
+    },
+    "text": "The rubbed glass pushes the fluff away.",
+    "cue": "repel"
+   },
+   {
+    "use": "bring-resin",
+    "when": {
+     "fluff": "resin"
+    },
+    "text": "The rubbed resin pushes the fluff away.",
+    "cue": "repel"
+   },
+   {
+    "use": "bring-glass",
+    "when": {
+     "fluff": "resin"
+    },
+    "text": "The rubbed glass pulls the fluff towards it.",
+    "cue": "attract"
+   },
+   {
+    "use": "bring-resin",
+    "when": {
+     "fluff": "glass"
+    },
+    "text": "The rubbed resin pulls the fluff towards it.",
+    "cue": "attract"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #43",
+   "docs/research/brief-entries.md #43"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "leyden-experiment",
+  "name": "A jar of water with a wire through the cork, and a friction machine",
+  "knownFrom": "e46",
+  "controls": [
+   {
+    "id": "charged",
+    "label": "The jar is charged",
+    "hidden": true,
+    "options": [
+     {
+      "id": "no",
+      "label": "no"
+     },
+     {
+      "id": "yes",
+      "label": "yes"
+     }
+    ],
+    "start": "no"
+   }
+  ],
+  "uses": [
+   {
+    "id": "charge",
+    "label": "Hold the jar in one hand and charge its wire from the machine"
+   },
+   {
+    "id": "touch",
+    "label": "Touch the wire with your other hand"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "charge",
+    "when": {},
+    "text": "The machine charges the water through the wire. Nothing shows.",
+    "cue": "jar-charged",
+    "sets": {
+     "charged": "yes"
+    }
+   },
+   {
+    "use": "touch",
+    "when": {
+     "charged": "yes"
+    },
+    "text": "A violent shock goes through both arms and the chest, with a big spark.",
+    "cue": "shock",
+    "sets": {
+     "charged": "no"
+    },
+    "safety": "In real life: a charged jar can give a dangerous shock, and big jars can kill. Never try it at home."
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #46",
+   "docs/research/lab-tools-spectra.md A3"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "marly-rod",
+  "name": "An iron rod about 13 m tall on an insulating base, a wire, and a Leyden jar",
+  "knownFrom": "e47",
+  "controls": [
+   {
+    "id": "sky",
+    "label": "The sky",
+    "options": [
+     {
+      "id": "clear",
+      "label": "clear"
+     },
+     {
+      "id": "storm",
+      "label": "a storm cloud overhead"
+     }
+    ],
+    "start": "clear"
+   }
+  ],
+  "uses": [
+   {
+    "id": "spark",
+    "label": "Bring a wire near the rod"
+   },
+   {
+    "id": "jar",
+    "label": "Charge a Leyden jar from the rod"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "spark",
+    "when": {
+     "sky": "storm"
+    },
+    "text": "Sparks jump from the iron rod to the wire.",
+    "cue": "sky-sparks",
+    "safety": "In real life: this is deadly. Georg Richmann was killed doing it in St Petersburg in 1753. Never try it at home."
+   },
+   {
+    "use": "jar",
+    "when": {
+     "sky": "storm"
+    },
+    "text": "The Leyden jar charges from the sky, just as it does from a machine.",
+    "cue": "sky-jar",
+    "safety": "In real life: this is deadly. Georg Richmann was killed doing it in St Petersburg in 1753. Never try it at home."
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #47",
+   "docs/research/brief-entries.md #47"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "fahrenheit-thermometer",
+  "name": "Fahrenheit's sealed mercury thermometer",
+  "knownFrom": "e41",
+  "controls": [
+   {
+    "id": "in",
+    "label": "The bulb is in",
+    "options": [
+     {
+      "id": "mixture",
+      "label": "a freezing mixture of ice, water and sal ammoniac"
+     },
+     {
+      "id": "ice",
+      "label": "ice and water"
+     },
+     {
+      "id": "body",
+      "label": "the mouth or armpit of a healthy person"
+     },
+     {
+      "id": "boiling",
+      "label": "boiling rain water"
+     }
+    ],
+    "start": "mixture"
+   }
+  ],
+  "uses": [
+   {
+    "id": "mark",
+    "label": "Mark where the mercury stops"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "mark",
+    "when": {
+     "in": "mixture"
+    },
+    "text": "The mercury sinks and stops. You mark it 0. Every time you try, it stops at the same place.",
+    "cue": "mark-0"
+   },
+   {
+    "use": "mark",
+    "when": {
+     "in": "ice"
+    },
+    "text": "The mercury stops higher up. You mark it 32. Every time you try, it stops at the same place.",
+    "cue": "mark-32"
+   },
+   {
+    "use": "mark",
+    "when": {
+     "in": "body"
+    },
+    "text": "The mercury rises and stops. You mark it 96. Every time you try, it stops at the same place.",
+    "cue": "mark-96"
+   },
+   {
+    "use": "mark",
+    "when": {
+     "in": "boiling"
+    },
+    "text": "The mercury climbs to about 212 on the same scale, and stops there.",
+    "cue": "mark-212"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #41",
+   "docs/research/brief-entries.md #41"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "celsius-thermometer",
+  "name": "A mercury thermometer and a barometer",
+  "knownFrom": "e45",
+  "controls": [
+   {
+    "id": "in",
+    "label": "The bulb is in",
+    "options": [
+     {
+      "id": "snow",
+      "label": "melting snow"
+     },
+     {
+      "id": "boiling",
+      "label": "boiling water"
+     }
+    ],
+    "start": "snow"
+   },
+   {
+    "id": "barometer",
+    "label": "The barometer today is",
+    "options": [
+     {
+      "id": "high",
+      "label": "high"
+     },
+     {
+      "id": "low",
+      "label": "low"
+     }
+    ],
+    "start": "high"
+   },
+   {
+    "id": "snowMark",
+    "label": "Snow mark made",
+    "hidden": true,
+    "options": [
+     {
+      "id": "no",
+      "label": "no"
+     },
+     {
+      "id": "yes",
+      "label": "yes"
+     }
+    ],
+    "start": "no"
+   },
+   {
+    "id": "boilMark",
+    "label": "Boiling mark made",
+    "hidden": true,
+    "options": [
+     {
+      "id": "no",
+      "label": "no"
+     },
+     {
+      "id": "yes",
+      "label": "yes"
+     }
+    ],
+    "start": "no"
+   }
+  ],
+  "uses": [
+   {
+    "id": "mark",
+    "label": "Mark where the mercury stands"
+   },
+   {
+    "id": "divide",
+    "label": "Divide the space between the marks"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "mark",
+    "when": {
+     "in": "snow"
+    },
+    "text": "In melting snow the mercury stops at the same place whatever the barometer says. You mark it.",
+    "cue": "snow-mark",
+    "sets": {
+     "snowMark": "yes"
+    }
+   },
+   {
+    "use": "mark",
+    "when": {
+     "in": "boiling",
+     "barometer": "high"
+    },
+    "text": "In boiling water the mercury stands a little higher than on a day when the barometer is low. You mark it, and note the barometer.",
+    "cue": "boil-high",
+    "sets": {
+     "boilMark": "yes"
+    }
+   },
+   {
+    "use": "mark",
+    "when": {
+     "in": "boiling",
+     "barometer": "low"
+    },
+    "text": "In boiling water the mercury stands a little lower than on a day when the barometer is high. The boiling mark follows the air’s pressure.",
+    "cue": "boil-low",
+    "sets": {
+     "boilMark": "yes"
+    }
+   },
+   {
+    "use": "divide",
+    "when": {},
+    "text": "You need both marks, in melting snow and in boiling water, before you can divide the space between them.",
+    "cue": "need-marks"
+   },
+   {
+    "use": "divide",
+    "when": {
+     "snowMark": "yes",
+     "boilMark": "yes"
+    },
+    "text": "You divide the space between the two marks into 100 steps. On Celsius’s own scale water boiled at 0 and snow melted at 100.",
+    "cue": "hundred"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #45",
+   "docs/research/brief-entries.md #45"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "black-globes",
+  "name": "Two glass globes of 5 ounces of water, one frozen, in a still hall at 47 °F",
+  "knownFrom": "e48",
+  "controls": [
+   {
+    "id": "time",
+    "label": "Time",
+    "hidden": true,
+    "options": [
+     {
+      "id": "start",
+      "label": "the start"
+     },
+     {
+      "id": "half",
+      "label": "half an hour"
+     },
+     {
+      "id": "done",
+      "label": "ten and a half hours"
+     }
+    ],
+    "start": "start"
+   }
+  ],
+  "uses": [
+   {
+    "id": "wait",
+    "label": "Wait, and read both thermometers"
+   },
+   {
+    "id": "reckon",
+    "label": "Work out where the heat went"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "wait",
+    "when": {
+     "time": "start"
+    },
+    "text": "After half an hour the globe of ice-cold water has warmed from 33 to 40 °F. The globe of ice is still at the freezing point, 32 °F.",
+    "cue": "water-warm",
+    "sets": {
+     "time": "half"
+    }
+   },
+   {
+    "use": "wait",
+    "when": {
+     "time": "half"
+    },
+    "text": "Hours go by. The ice melts slowly, and its thermometer stays at the freezing point until all of it has melted. Only after 10½ hours from the start does its water reach 40 °F: 21 times as long.",
+    "cue": "ice-melted",
+    "sets": {
+     "time": "done"
+    }
+   },
+   {
+    "use": "reckon",
+    "when": {},
+    "text": "Wait for both globes first: there is nothing to work out yet.",
+    "cue": "nothing-yet"
+   },
+   {
+    "use": "reckon",
+    "when": {
+     "time": "done"
+    },
+    "text": "The hall gave heat at about the same rate to both globes. In 21 half-hours the ice took in about 21 × 7 = 147 degrees’ worth of heat, yet warmed only 7 or 8 degrees. About 140 degrees went into melting it, hidden from the thermometer.",
+    "cue": "hidden-heat"
+   },
+   {
+    "use": "wait",
+    "when": {
+     "time": "done"
+    },
+    "text": "Black’s timing is over: both globes have been watched until the ice had melted.",
+    "cue": "over"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #48",
+   "docs/research/brief-entries.md #48"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "paddle-wheel",
+  "name": "Joule's paddle wheel in a can of water, with falling weights",
+  "knownFrom": "e50",
+  "controls": [
+   {
+    "id": "fallen",
+    "label": "Weights fallen",
+    "hidden": true,
+    "options": [
+     {
+      "id": "no",
+      "label": "no"
+     },
+     {
+      "id": "yes",
+      "label": "yes"
+     }
+    ],
+    "start": "no"
+   }
+  ],
+  "uses": [
+   {
+    "id": "fall",
+    "label": "Let the two 4 lb weights fall 12 yards, 16 times"
+   },
+   {
+    "id": "reckon",
+    "label": "Work out how much work makes how much heat"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "fall",
+    "when": {},
+    "text": "The cords turn the brass paddles, which churn the water. The very sensitive thermometer shows the water has warmed by a small but measurable amount.",
+    "cue": "warmed",
+    "sets": {
+     "fallen": "yes"
+    }
+   },
+   {
+    "use": "reckon",
+    "when": {},
+    "text": "Let the weights fall first: there is nothing to work out yet.",
+    "cue": "nothing-yet"
+   },
+   {
+    "use": "reckon",
+    "when": {
+     "fallen": "yes"
+    },
+    "text": "Joule’s 1845 answer: warming a pound of water by 1 °F takes as much work as 890 pounds falling one foot. Work and heat are the same thing in different forms.",
+    "cue": "equivalent"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-late.md Era 3 candidate B"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "spectroscope",
+  "name": "Bunsen and Kirchhoff's spectroscope, with a burner and a spark",
+  "knownFrom": "e24",
+  "spectroscope": true,
+  "sources": [
+   "docs/research/brief-entries.md #24",
+   "docs/research/lab-tools-spectra.md B1"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "newton-prism",
+  "name": "Newton's prism, a 1/4-inch hole in a shutter, and a second prism",
+  "knownFrom": "e38",
+  "controls": [
+   {
+    "id": "second",
+    "label": "The second prism",
+    "options": [
+     {
+      "id": "none",
+      "label": "not used"
+     },
+     {
+      "id": "reversed",
+      "label": "in the band, turned the other way"
+     }
+    ],
+    "start": "none"
+   }
+  ],
+  "uses": [
+   {
+    "id": "shine",
+    "label": "Let a sunbeam through the hole and the prism, onto a wall 22 feet away"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "shine",
+    "when": {
+     "second": "none"
+    },
+    "text": "A band of colours, red at one end and violet at the other, 13¼ inches long and only 2⅝ wide.",
+    "cue": "band"
+   },
+   {
+    "use": "shine",
+    "when": {
+     "second": "reversed"
+    },
+    "text": "The second prism, turned the other way, gathers the colours back into white light.",
+    "cue": "white"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-early.md #38",
+   "docs/research/brief-entries.md #38"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "wollaston-slit",
+  "name": "Sunlight, a prism, a narrow slit and a small telescope",
+  "knownFrom": "e49",
+  "controls": [
+   {
+    "id": "opening",
+    "label": "The light comes through",
+    "options": [
+     {
+      "id": "hole",
+      "label": "a round hole"
+     },
+     {
+      "id": "slit",
+      "label": "a thin slit"
+     }
+    ],
+    "start": "hole"
+   },
+   {
+    "id": "telescope",
+    "label": "A small telescope",
+    "options": [
+     {
+      "id": "no",
+      "label": "not used"
+     },
+     {
+      "id": "yes",
+      "label": "used to look"
+     }
+    ],
+    "start": "no"
+   }
+  ],
+  "uses": [
+   {
+    "id": "look",
+    "label": "Look at the colours"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "look",
+    "when": {
+     "opening": "hole"
+    },
+    "text": "A band of colours, from red to violet.",
+    "cue": "colours"
+   },
+   {
+    "use": "look",
+    "when": {
+     "opening": "slit",
+     "telescope": "no"
+    },
+    "text": "Dark lines cross the colours of sunlight.",
+    "cue": "dark-lines"
+   },
+   {
+    "use": "look",
+    "when": {
+     "opening": "slit",
+     "telescope": "yes"
+    },
+    "text": "Fraunhofer, in 1814: through a telescope there are hundreds of fine dark lines, always in the same places.",
+    "cue": "many-lines"
+   }
+  ],
+  "sources": [
+   "docs/research/entries-late.md #49",
+   "docs/research/brief-entries.md #49",
+   "docs/research/lab-tools-spectra.md B3"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "solar-spectroscope",
+  "name": "A spectroscope on a telescope, pointed at the Sun",
+  "knownFrom": "e26",
+  "controls": [
+   {
+    "id": "aim",
+    "label": "The slit is on",
+    "options": [
+     {
+      "id": "disc",
+      "label": "the bright disc of the Sun"
+     },
+     {
+      "id": "edge",
+      "label": "a glowing prominence just past its edge"
+     }
+    ],
+    "start": "disc"
+   }
+  ],
+  "uses": [
+   {
+    "id": "look",
+    "label": "Look through the spectroscope"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "look",
+    "when": {
+     "aim": "disc"
+    },
+    "text": "The Sun’s light is crossed by dark lines, among them a close pair of dark yellow lines at 589.00 and 589.59 nm.",
+    "cue": "sun-dark"
+   },
+   {
+    "use": "look",
+    "when": {
+     "aim": "edge"
+    },
+    "text": "Bright lines, among them a bright yellow line at 587.56 nm: near the dark yellow pair, but not on it. No element known on Earth gives it.",
+    "cue": "d3",
+    "lines": [
+     587.56
+    ]
+   }
+  ],
+  "sources": [
+   "docs/research/brief-entries.md #26",
+   "docs/research/lab-tools-spectra.md B4"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "rayleigh-globe",
+  "name": "Rayleigh's glass globe and balance, and Ramsay's red-hot magnesium",
+  "knownFrom": "e30",
+  "controls": [
+   {
+    "id": "nitrogen",
+    "label": "The globe is filled with nitrogen",
+    "options": [
+     {
+      "id": "air",
+      "label": "taken from the air"
+     },
+     {
+      "id": "chemicals",
+      "label": "made from compounds"
+     }
+    ],
+    "start": "air"
+   },
+   {
+    "id": "left",
+    "label": "Gas left over",
+    "hidden": true,
+    "options": [
+     {
+      "id": "no",
+      "label": "no"
+     },
+     {
+      "id": "yes",
+      "label": "yes"
+     }
+    ],
+    "start": "no"
+   }
+  ],
+  "uses": [
+   {
+    "id": "weigh",
+    "label": "Weigh the globe of gas"
+   },
+   {
+    "id": "magnesium",
+    "label": "Pass the gas again and again over red-hot magnesium"
+   },
+   {
+    "id": "look",
+    "label": "Look at what is left through a spectroscope"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "weigh",
+    "when": {
+     "nitrogen": "air"
+    },
+    "text": "The globe of nitrogen from the air holds 2.3102 g.",
+    "cue": "heavy"
+   },
+   {
+    "use": "weigh",
+    "when": {
+     "nitrogen": "chemicals"
+    },
+    "text": "The same globe of nitrogen made from compounds holds 2.2990 g: about 11 milligrams, or half a percent, less.",
+    "cue": "light"
+   },
+   {
+    "use": "magnesium",
+    "when": {
+     "nitrogen": "air"
+    },
+    "text": "The magnesium takes up the nitrogen as a solid. About 1% of the gas is left over, and it reacts with nothing.",
+    "cue": "leftover",
+    "sets": {
+     "left": "yes"
+    }
+   },
+   {
+    "use": "look",
+    "when": {
+     "left": "yes"
+    },
+    "text": "The leftover gas gives new groups of bright lines that no known gas gives.",
+    "cue": "argon-lines"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-reactions.md B #30",
+   "docs/research/brief-entries.md #30"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "travers-liquid-air",
+  "name": "Liquid air, a vacuum flask, and a spectroscope",
+  "knownFrom": "e35",
+  "controls": [],
+  "uses": [
+   {
+    "id": "boil",
+    "label": "Let a litre of liquid air boil away, keeping the last 10 cc"
+   },
+   {
+    "id": "argon",
+    "label": "Freeze argon in liquid air and let it evaporate slowly"
+   },
+   {
+    "id": "residue",
+    "label": "Work over what is left of the yellow-and-green gas"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "boil",
+    "when": {},
+    "text": "The last drops give about 26 cc of gas. In a spark it shows a bright yellow line and a bright green one that no known gas gives.",
+    "cue": "krypton",
+    "lines": [
+     587.09,
+     557.03
+    ]
+   },
+   {
+    "use": "argon",
+    "when": {},
+    "text": "The first gas to come off glows a brilliant flame-red in a spark.",
+    "cue": "neon"
+   },
+   {
+    "use": "residue",
+    "when": {},
+    "text": "A heavier gas still is left, and it glows blue in a spark.",
+    "cue": "xenon"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-reactions.md B #35",
+   "docs/research/brief-entries.md #35"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "rontgen-tube",
+  "name": "Röntgen's tube in black card, an induction coil, and a glowing screen",
+  "knownFrom": "e32",
+  "controls": [
+   {
+    "id": "between",
+    "label": "Between the tube and the screen",
+    "options": [
+     {
+      "id": "nothing",
+      "label": "nothing"
+     },
+     {
+      "id": "book",
+      "label": "a book of 1,000 pages"
+     },
+     {
+      "id": "lead",
+      "label": "1.5 mm of lead"
+     }
+    ],
+    "start": "nothing"
+   }
+  ],
+  "uses": [
+   {
+    "id": "run",
+    "label": "Run the tube in a dark room"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "run",
+    "when": {
+     "between": "nothing"
+    },
+    "text": "The tube is covered in black card, yet a screen 2 m away glows.",
+    "cue": "screen-glow"
+   },
+   {
+    "use": "run",
+    "when": {
+     "between": "book"
+    },
+    "text": "The screen still glows behind a book of 1,000 pages.",
+    "cue": "through-book"
+   },
+   {
+    "use": "run",
+    "when": {
+     "between": "lead"
+    },
+    "text": "Behind 1.5 mm of lead the screen is almost dark: the lead nearly stops the rays.",
+    "cue": "lead-stops"
+   }
+  ],
+  "sources": [
+   "docs/research/brief-entries.md #32",
+   "docs/research/entries-late.md #32"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "becquerel-plate",
+  "name": "A uranium salt on a photographic plate wrapped in black paper, in a dark drawer",
+  "knownFrom": "e33",
+  "controls": [
+   {
+    "id": "between",
+    "label": "Between the salt and the plate",
+    "options": [
+     {
+      "id": "nothing",
+      "label": "nothing"
+     },
+     {
+      "id": "cross",
+      "label": "a thin copper cross"
+     }
+    ],
+    "start": "nothing"
+   }
+  ],
+  "uses": [
+   {
+    "id": "develop",
+    "label": "Leave it in the drawer for a few days, then develop the plate"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "develop",
+    "when": {
+     "between": "nothing"
+    },
+    "text": "The plate shows strong dark shapes where the salt lay, though no light reached it.",
+    "cue": "silhouette"
+   },
+   {
+    "use": "develop",
+    "when": {
+     "between": "cross"
+    },
+    "text": "The shape of the copper cross shows: under it the mark is fainter, so the rays pass only partly through 0.10 mm of copper.",
+    "cue": "cross"
+   }
+  ],
+  "sources": [
+   "docs/research/brief-entries.md #33",
+   "docs/research/entries-late.md #33"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "curie-electrometer",
+  "name": "The Curies' electrometer, and parts split out of pitchblende",
+  "knownFrom": "e36",
+  "controls": [
+   {
+    "id": "sample",
+    "label": "The sample is",
+    "options": [
+     {
+      "id": "uranium",
+      "label": "uranium"
+     },
+     {
+      "id": "ore",
+      "label": "pitchblende"
+     },
+     {
+      "id": "bismuth",
+      "label": "the part that goes with bismuth"
+     },
+     {
+      "id": "barium",
+      "label": "the part that goes with barium"
+     }
+    ],
+    "start": "uranium"
+   }
+  ],
+  "uses": [
+   {
+    "id": "measure",
+    "label": "Measure how strongly it makes the air conduct"
+   },
+   {
+    "id": "spectrum",
+    "label": "Have its spark light looked at"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "measure",
+    "when": {
+     "sample": "uranium"
+    },
+    "text": "Uranium gives a steady small reading: the yardstick for the rest.",
+    "cue": "u"
+   },
+   {
+    "use": "measure",
+    "when": {
+     "sample": "ore"
+    },
+    "text": "The ore is about 2½ times as active as uranium itself: something in it is stronger.",
+    "cue": "ore"
+   },
+   {
+    "use": "measure",
+    "when": {
+     "sample": "bismuth"
+    },
+    "text": "The part that goes with bismuth is about 400 times as active as uranium.",
+    "cue": "polonium"
+   },
+   {
+    "use": "measure",
+    "when": {
+     "sample": "barium"
+    },
+    "text": "The part that goes with barium is about 60 times as active as uranium, and purer parts are more active still.",
+    "cue": "radium"
+   },
+   {
+    "use": "spectrum",
+    "when": {
+     "sample": "barium"
+    },
+    "text": "Eugène Demarçay finds a new violet line in its spark light, at 381.44 nm (today’s value).",
+    "cue": "ra-line",
+    "lines": [
+     381.44
+    ]
+   }
+  ],
+  "sources": [
+   "docs/research/lab-reactions.md B #36",
+   "docs/research/brief-entries.md #36",
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "klaproth-pitchblende",
+  "name": "Pitchblende, aqua fortis, alkali, charcoal and a furnace",
+  "knownFrom": "e12",
+  "controls": [
+   {
+    "id": "stage",
+    "label": "Stage",
+    "hidden": true,
+    "options": [
+     {
+      "id": "ore",
+      "label": "the ore"
+     },
+     {
+      "id": "dissolved",
+      "label": "dissolved"
+     },
+     {
+      "id": "yellow",
+      "label": "the yellow solid"
+     }
+    ],
+    "start": "ore"
+   }
+  ],
+  "uses": [
+   {
+    "id": "dissolve",
+    "label": "Dissolve the pitchblende in aqua fortis"
+   },
+   {
+    "id": "alkali",
+    "label": "Add alkali to the solution"
+   },
+   {
+    "id": "charcoal",
+    "label": "Heat the yellow solid strongly with charcoal"
+   }
+  ],
+  "outcomes": [
+   {
+    "use": "dissolve",
+    "when": {
+     "stage": "ore"
+    },
+    "text": "The black mineral dissolves in the aqua fortis.",
+    "cue": "dissolved",
+    "sets": {
+     "stage": "dissolved"
+    }
+   },
+   {
+    "use": "alkali",
+    "when": {
+     "stage": "dissolved"
+    },
+    "text": "A yellow solid comes down out of the solution.",
+    "cue": "yellow",
+    "sets": {
+     "stage": "yellow"
+    }
+   },
+   {
+    "use": "charcoal",
+    "when": {
+     "stage": "yellow"
+    },
+    "text": "A black powder is left, with a look like a metal. Klaproth took it for the new metal itself, but it was still an oxide.",
+    "cue": "black-powder"
+   }
+  ],
+  "sources": [
+   "docs/research/lab-reactions.md B #12",
+   "docs/research/brief-entries.md #12"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "mendeleev-cards",
+  "name": "Mendeleev's element cards, one for each element, with its weight",
+  "knownFrom": "e27",
+  "puzzle": {
+   "columns": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII"
+   ],
+   "shared": [
+    7
+   ],
+   "cards": [
+    {
+     "symbol": "Li",
+     "name": "Lithium",
+     "weight": 6.9,
+     "family": 0,
+     "like": "starts column I"
+    },
+    {
+     "symbol": "Be",
+     "name": "Beryllium",
+     "weight": 9.0,
+     "family": 1,
+     "like": "starts column II"
+    },
+    {
+     "symbol": "B",
+     "name": "Boron",
+     "weight": 10.8,
+     "family": 2,
+     "like": "starts column III"
+    },
+    {
+     "symbol": "C",
+     "name": "Carbon",
+     "weight": 12.0,
+     "family": 3,
+     "like": "starts column IV"
+    },
+    {
+     "symbol": "N",
+     "name": "Nitrogen",
+     "weight": 14.0,
+     "family": 4,
+     "like": "starts column V"
+    },
+    {
+     "symbol": "O",
+     "name": "Oxygen",
+     "weight": 16.0,
+     "family": 5,
+     "like": "starts column VI"
+    },
+    {
+     "symbol": "F",
+     "name": "Fluorine",
+     "weight": 19.0,
+     "family": 6,
+     "like": "starts column VII"
+    },
+    {
+     "symbol": "Na",
+     "name": "Sodium",
+     "weight": 23.0,
+     "family": 0,
+     "like": "combines like lithium"
+    },
+    {
+     "symbol": "Mg",
+     "name": "Magnesium",
+     "weight": 24.3,
+     "family": 1,
+     "like": "combines like beryllium"
+    },
+    {
+     "symbol": "Al",
+     "name": "Aluminium",
+     "weight": 27.0,
+     "family": 2,
+     "like": "combines like boron"
+    },
+    {
+     "symbol": "Si",
+     "name": "Silicon",
+     "weight": 28.1,
+     "family": 3,
+     "like": "combines like carbon"
+    },
+    {
+     "symbol": "P",
+     "name": "Phosphorus",
+     "weight": 31.0,
+     "family": 4,
+     "like": "combines like nitrogen"
+    },
+    {
+     "symbol": "S",
+     "name": "Sulfur",
+     "weight": 32.1,
+     "family": 5,
+     "like": "combines like oxygen"
+    },
+    {
+     "symbol": "Cl",
+     "name": "Chlorine",
+     "weight": 35.5,
+     "family": 6,
+     "like": "combines like fluorine"
+    },
+    {
+     "symbol": "K",
+     "name": "Potassium",
+     "weight": 39.1,
+     "family": 0,
+     "like": "combines like lithium and sodium"
+    },
+    {
+     "symbol": "Ca",
+     "name": "Calcium",
+     "weight": 40.1,
+     "family": 1,
+     "like": "combines like beryllium and magnesium"
+    },
+    {
+     "symbol": "Ti",
+     "name": "Titanium",
+     "weight": 47.9,
+     "family": 3,
+     "like": "was put by Mendeleev with carbon and silicon"
+    },
+    {
+     "symbol": "V",
+     "name": "Vanadium",
+     "weight": 50.9,
+     "family": 4,
+     "like": "was put by Mendeleev with nitrogen and phosphorus"
+    },
+    {
+     "symbol": "Cr",
+     "name": "Chromium",
+     "weight": 52.0,
+     "family": 5,
+     "like": "was put by Mendeleev with oxygen and sulfur"
+    },
+    {
+     "symbol": "Mn",
+     "name": "Manganese",
+     "weight": 54.9,
+     "family": 6,
+     "like": "was put by Mendeleev with fluorine and chlorine"
+    },
+    {
+     "symbol": "Fe",
+     "name": "Iron",
+     "weight": 55.8,
+     "family": 7,
+     "like": "starts column VIII"
+    },
+    {
+     "symbol": "Co",
+     "name": "Cobalt",
+     "weight": 58.9,
+     "family": 7,
+     "like": "was put by Mendeleev with iron"
+    },
+    {
+     "symbol": "Ni",
+     "name": "Nickel",
+     "weight": 58.7,
+     "family": 7,
+     "like": "was put by Mendeleev with iron and cobalt"
+    },
+    {
+     "symbol": "Cu",
+     "name": "Copper",
+     "weight": 63.5,
+     "family": 0,
+     "like": "was put by Mendeleev with lithium and sodium"
+    },
+    {
+     "symbol": "Zn",
+     "name": "Zinc",
+     "weight": 65.4,
+     "family": 1,
+     "like": "combines like beryllium and magnesium"
+    },
+    {
+     "symbol": "As",
+     "name": "Arsenic",
+     "weight": 74.9,
+     "family": 4,
+     "like": "combines like nitrogen and phosphorus"
+    },
+    {
+     "symbol": "Se",
+     "name": "Selenium",
+     "weight": 79.0,
+     "family": 5,
+     "like": "combines like oxygen and sulfur"
+    },
+    {
+     "symbol": "Br",
+     "name": "Bromine",
+     "weight": 79.9,
+     "family": 6,
+     "like": "combines like fluorine and chlorine"
+    }
+   ],
+   "done": "The table is laid out, with gaps in it: places for elements nobody has found yet. Two of them, in the families of aluminium and silicon, wait for elements weighing between 65 and 75."
+  },
+  "sources": [
+   "docs/research/entries-late.md #27",
+   "docs/research/brief-entries.md #27",
+   "docs/research/lab-tools-spectra.md C1 and C2"
+  ],
+  "certainty": "medium"
+ }
+]

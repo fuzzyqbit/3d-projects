@@ -1,0 +1,1814 @@
+[
+ {
+  "id": "water",
+  "name": "water",
+  "oldNames": [],
+  "formula": "H₂O",
+  "kind": "compound",
+  "molarMass": 18.015,
+  "melt": 0,
+  "boil": 99.97,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "steam",
+   "liquid": "a clear liquid",
+   "solid": "ice"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Water)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "Ice, water and steam are all well described."
+  },
+  "shows": []
+ },
+ {
+  "id": "zinc",
+  "name": "zinc",
+  "oldNames": [
+   "spelter"
+  ],
+  "formula": "Zn",
+  "kind": "element",
+  "molarMass": 65.38,
+  "melt": 419.53,
+  "boil": 907,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a silvery melted metal",
+   "solid": "a bluish-white metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Zinc)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 200,
+   "why": "Heated in air, zinc burns at red heat (lab-substances B2); the lab stops well short."
+  }
+ },
+ {
+  "id": "iron",
+  "name": "iron",
+  "oldNames": [],
+  "formula": "Fe",
+  "kind": "element",
+  "molarMass": 55.845,
+  "melt": 1538,
+  "boil": 2861,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a glowing melted metal",
+   "solid": "a grey metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Iron)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 200,
+   "why": "Hot iron rusts and scales in air; the lab has no rule for it."
+  }
+ },
+ {
+  "id": "copper",
+  "name": "copper",
+  "oldNames": [],
+  "formula": "Cu",
+  "kind": "element",
+  "molarMass": 63.546,
+  "melt": 1084.62,
+  "boil": 2562,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a glowing melted metal",
+   "solid": "a reddish metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Copper)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 200,
+   "why": "Heated copper turns black in air (lab-reactions A.11); the lab has no rule for it."
+  }
+ },
+ {
+  "id": "gold",
+  "name": "gold",
+  "oldNames": [],
+  "formula": "Au",
+  "kind": "element",
+  "molarMass": 196.967,
+  "melt": 1064.18,
+  "boil": 2856,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a glowing melted metal",
+   "solid": "a soft yellow metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Gold)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "Gold does not change in air when heated (lab-substances B2)."
+  }
+ },
+ {
+  "id": "silver",
+  "name": "silver",
+  "oldNames": [],
+  "formula": "Ag",
+  "kind": "element",
+  "molarMass": 107.868,
+  "melt": 961.78,
+  "boil": 2162,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a glowing melted metal",
+   "solid": "a white shiny metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Silver)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "Silver does not burn in air; it melts at 961.78 °C (lab-substances B2)."
+  }
+ },
+ {
+  "id": "tin",
+  "name": "tin",
+  "oldNames": [],
+  "formula": "Sn",
+  "kind": "element",
+  "molarMass": 118.71,
+  "melt": 231.93,
+  "boil": 2602,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a silvery melted metal",
+   "solid": "a soft silver-white metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Tin)",
+   "https://www.ciaaw.org/atomic-weights.htm",
+   "docs/research/lab-reactions.md B #10"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 13,
+   "max": 1300,
+   "why": "Below 13.2 °C tin slowly turns to grey tin (lab-substances B2). Above 232 °C it melts, and in air it turns to a calx (a rule)."
+  }
+ },
+ {
+  "id": "lead",
+  "name": "lead",
+  "oldNames": [],
+  "formula": "Pb",
+  "kind": "element",
+  "molarMass": 207.2,
+  "melt": 327.46,
+  "boil": 1749,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a silvery melted metal",
+   "solid": "a soft grey metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "Poisonous.",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Lead)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "Molten lead turns to a calx in air from about 370 °C (lab-reactions A.11)."
+  }
+ },
+ {
+  "id": "mercury",
+  "name": "mercury",
+  "oldNames": [
+   "quicksilver"
+  ],
+  "formula": "Hg",
+  "kind": "element",
+  "molarMass": 200.592,
+  "melt": -38.83,
+  "boil": 356.7,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "an invisible poisonous vapour",
+   "liquid": "a heavy, runny, silver-white liquid metal",
+   "solid": "a tin-white solid metal"
+  },
+  "group": "metal",
+  "knownFrom": "1660",
+  "hazard": "Its vapour is poisonous.",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Mercury)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "Heated in air near 350 °C, mercury slowly forms red calx (lab-reactions A.5)."
+  }
+ },
+ {
+  "id": "vitriol",
+  "name": "sulfuric acid",
+  "oldNames": [
+   "oil of vitriol"
+  ],
+  "formula": "H₂SO₄",
+  "kind": "compound",
+  "molarMass": 98.072,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a colourless, oily liquid, here thinned with water",
+   "solid": null
+  },
+  "group": "acid",
+  "knownFrom": "1660",
+  "hazard": "Burns skin badly.",
+  "sources": [
+   "docs/research/lab-substances.md B3 (Sulfuric acid)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "The lab has no facts for the thinned acid freezing or boiling."
+  }
+ },
+ {
+  "id": "spirit-of-salt",
+  "name": "hydrochloric acid",
+  "oldNames": [
+   "spirit of salt"
+  ],
+  "formula": "HCl",
+  "kind": "compound",
+  "molarMass": 36.458,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a colourless, sharp-smelling liquid",
+   "solid": null
+  },
+  "group": "acid",
+  "knownFrom": "1660",
+  "hazard": "Burns skin; the fumes sting.",
+  "sources": [
+   "docs/research/lab-substances.md B3 (Hydrochloric acid)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "The lab has no facts for the thinned acid freezing or boiling."
+  }
+ },
+ {
+  "id": "aqua-fortis",
+  "name": "nitric acid",
+  "oldNames": [
+   "aqua fortis"
+  ],
+  "formula": "HNO₃",
+  "kind": "compound",
+  "molarMass": 63.012,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a colourless to yellow fuming liquid",
+   "solid": null
+  },
+  "group": "acid",
+  "knownFrom": "1660",
+  "hazard": "Burns skin badly; its brown fumes are poisonous.",
+  "sources": [
+   "docs/research/lab-substances.md B3 (Nitric acid)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "The lab has no facts for the thinned acid freezing or boiling; light and heat break it down."
+  }
+ },
+ {
+  "id": "red-calx",
+  "name": "mercury oxide",
+  "oldNames": [
+   "red calx of mercury"
+  ],
+  "formula": "HgO",
+  "kind": "compound",
+  "molarMass": 216.591,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a bright red, heavy powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Very poisonous.",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Mercury(II) oxide)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 600,
+   "why": "Breaks down at about 500 °C (lab-substances B4), which is a rule."
+  }
+ },
+ {
+  "id": "chalk",
+  "name": "calcium carbonate",
+  "oldNames": [
+   "chalk"
+  ],
+  "formula": "CaCO₃",
+  "kind": "compound",
+  "molarMass": 100.086,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a white powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Calcium carbonate)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "Breaks down at about 825 °C into quicklime and fixed air (lab-substances B4); the lab has a rule for it."
+  }
+ },
+ {
+  "id": "charcoal",
+  "name": "carbon",
+  "oldNames": [
+   "charcoal"
+  ],
+  "formula": "C",
+  "kind": "element",
+  "molarMass": 12.011,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a black, light solid"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Carbon)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 200,
+   "why": "Charcoal burns in air when hot; the lab has no rule for it."
+  }
+ },
+ {
+  "id": "sulfur",
+  "name": "sulfur",
+  "oldNames": [
+   "brimstone"
+  ],
+  "formula": "S",
+  "kind": "element",
+  "molarMass": 32.06,
+  "melt": 115.21,
+  "boil": 444.6,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a choking vapour",
+   "liquid": "a yellow to dark liquid",
+   "solid": "yellow crystals"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Sulfur)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 200,
+   "why": "Sulfur catches fire in air at about 232–261 °C (lab-substances B5)."
+  }
+ },
+ {
+  "id": "saltpetre",
+  "name": "potassium nitrate",
+  "oldNames": [
+   "saltpetre"
+  ],
+  "formula": "KNO₃",
+  "kind": "compound",
+  "molarMass": 101.102,
+  "melt": 334,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a clear melted salt",
+   "solid": "white crystals"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Makes things burn fiercely.",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Potassium nitrate)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "Melts at 334 °C (lab-substances B4); the lab has no rule for what follows."
+  },
+  "shows": [
+   "K"
+  ]
+ },
+ {
+  "id": "white-vitriol",
+  "name": "zinc sulfate",
+  "oldNames": [
+   "white vitriol"
+  ],
+  "formula": "ZnSO₄",
+  "kind": "compound",
+  "molarMass": 161.436,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a salt dissolved in the liquid"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Zinc sulfate)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "Here it is dissolved in the liquid."
+  }
+ },
+ {
+  "id": "green-vitriol",
+  "name": "iron sulfate",
+  "oldNames": [
+   "green vitriol"
+  ],
+  "formula": "FeSO₄",
+  "kind": "compound",
+  "molarMass": 151.901,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a pale green salt dissolved in the liquid"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Iron(II) sulfate)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 0,
+   "max": 60,
+   "why": "Its crystals melt and lose water at 64 °C (lab-substances B4)."
+  }
+ },
+ {
+  "id": "zinc-chloride",
+  "name": "zinc chloride",
+  "oldNames": [],
+  "formula": "ZnCl₂",
+  "kind": "compound",
+  "molarMass": 136.28,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a salt dissolved in the liquid"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B4 (chlorides)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "medium",
+  "offShelf": true,
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "Here it is dissolved in the liquid."
+  }
+ },
+ {
+  "id": "iron-chloride",
+  "name": "iron chloride",
+  "oldNames": [],
+  "formula": "FeCl₂",
+  "kind": "compound",
+  "molarMass": 126.745,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a pale green salt dissolved in the liquid"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B4 (chlorides)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "medium",
+  "offShelf": true,
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "Here it is dissolved in the liquid."
+  }
+ },
+ {
+  "id": "calcium-chloride",
+  "name": "calcium chloride",
+  "oldNames": [],
+  "formula": "CaCl₂",
+  "kind": "compound",
+  "molarMass": 110.978,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a salt dissolved in the liquid"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B4 (chlorides)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "medium",
+  "offShelf": true,
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "Here it is dissolved in the liquid."
+  }
+ },
+ {
+  "id": "hydrogen",
+  "name": "hydrogen",
+  "oldNames": [
+   "inflammable air"
+  ],
+  "formula": "H₂",
+  "kind": "element",
+  "molarMass": 2.016,
+  "melt": -259.2,
+  "boil": -252.8,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a colourless gas",
+   "liquid": "a clear, colourless liquid",
+   "solid": "a white mass like frozen foam"
+  },
+  "group": "gas",
+  "knownFrom": "e5",
+  "hazard": "Mixed with air it explodes when lit.",
+  "sources": [
+   "docs/research/lab-substances.md B1 (Hydrogen; NIST WebBook)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 400,
+   "why": "Mixed with air it lights itself at about 500 °C (lab-reactions A.10)."
+  },
+  "critical": -240.0,
+  "shows": [
+   "H"
+  ]
+ },
+ {
+  "id": "oxygen",
+  "name": "oxygen",
+  "oldNames": [
+   "dephlogisticated air"
+  ],
+  "formula": "O₂",
+  "kind": "element",
+  "molarMass": 31.998,
+  "melt": -218.79,
+  "boil": -182.96,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a colourless gas",
+   "liquid": "a pale blue liquid",
+   "solid": "a pale blue solid"
+  },
+  "group": "gas",
+  "knownFrom": "e8",
+  "hazard": "Makes things burn fiercely.",
+  "sources": [
+   "docs/research/lab-substances.md B1 (Oxygen; NIST WebBook)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "A stable gas when heated alone."
+  },
+  "critical": -118.57
+ },
+ {
+  "id": "nitrogen",
+  "name": "nitrogen",
+  "oldNames": [
+   "noxious air"
+  ],
+  "formula": "N₂",
+  "kind": "element",
+  "molarMass": 28.014,
+  "melt": -210.0,
+  "boil": -195.8,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a colourless gas",
+   "liquid": "a clear, colourless liquid",
+   "solid": "a white solid"
+  },
+  "group": "gas",
+  "knownFrom": "e7",
+  "hazard": "Cannot be breathed alone.",
+  "sources": [
+   "docs/research/lab-substances.md B1 (Nitrogen; NIST WebBook)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "A stable gas when heated alone."
+  },
+  "critical": -146.96
+ },
+ {
+  "id": "carbon-dioxide",
+  "name": "carbon dioxide",
+  "oldNames": [
+   "fixed air"
+  ],
+  "formula": "CO₂",
+  "kind": "compound",
+  "molarMass": 44.009,
+  "melt": null,
+  "boil": null,
+  "sublime": -78.46,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a colourless gas",
+   "liquid": null,
+   "solid": "white snow"
+  },
+  "group": "gas",
+  "knownFrom": "e4",
+  "hazard": "Suffocates and puts out flames.",
+  "sources": [
+   "docs/research/lab-substances.md B1 (Carbon dioxide; NIST WebBook)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "A stable gas at these temperatures."
+  },
+  "critical": 30.98
+ },
+ {
+  "id": "helium",
+  "name": "helium",
+  "oldNames": [],
+  "formula": "He",
+  "kind": "element",
+  "molarMass": 4.0026,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": true,
+  "look": {
+   "gas": "a colourless gas",
+   "liquid": null,
+   "solid": null
+  },
+  "group": "gas",
+  "knownFrom": "e31",
+  "hazard": "",
+  "sources": [
+   "docs/research/lab-substances.md B1 (Helium; NIST WebBook)",
+   "https://www.ciaaw.org/atomic-weights.htm"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "Never changes at any temperature the lab reaches (lab-substances B1)."
+  },
+  "critical": -267.95,
+  "shows": [
+   "He"
+  ]
+ },
+ {
+  "id": "limewater",
+  "name": "limewater",
+  "oldNames": [],
+  "formula": "Ca(OH)₂ in water",
+  "kind": "compound",
+  "molarMass": 74.093,
+  "melt": 0,
+  "boil": 100,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a clear, colourless liquid",
+   "solid": "ice"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": "Irritates the skin and can damage the eyes.",
+  "sources": [
+   "docs/research/lab-substances.md row 5 (Limewater: Boyle used it as a named reagent in 1664)",
+   "docs/research/lab-substances.md B4 (Calcium hydroxide; limewater)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 1,
+   "max": 90,
+   "why": "A weak solution in water; the lab treats it like water between freezing and boiling."
+  }
+ },
+ {
+  "id": "quicklime",
+  "name": "quicklime",
+  "oldNames": [
+   "lime"
+  ],
+  "formula": "CaO",
+  "kind": "compound",
+  "molarMass": 56.077,
+  "melt": 2613,
+  "boil": 2850,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": "a white-hot liquid",
+   "solid": "white lumps"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Burns skin; reacts with water, giving a great deal of heat.",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Calcium oxide; CRC 94)"
+  ],
+  "certainty": "high",
+  "offShelf": true,
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "A stable solid at these temperatures."
+  }
+ },
+ {
+  "id": "black-manganese-ore",
+  "name": "manganese dioxide",
+  "oldNames": [
+   "black manganese ore",
+   "magnesia nigra"
+  ],
+  "formula": "MnO₂",
+  "kind": "compound",
+  "molarMass": 86.936,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a black powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Harmful if swallowed or breathed in.",
+  "sources": [
+   "docs/research/lab-substances.md row 68 (Black manganese ore)",
+   "docs/research/lab-substances.md B4 (Manganese dioxide; ICSC 0175)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 500,
+   "why": "Breaks down above about 530 °C, giving off oxygen; the lab has no rule for that yet."
+  }
+ },
+ {
+  "id": "chlorine",
+  "name": "chlorine",
+  "oldNames": [
+   "dephlogisticated marine acid"
+  ],
+  "formula": "Cl₂",
+  "kind": "element",
+  "molarMass": 70.9,
+  "melt": -101.0,
+  "boil": -34.04,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a yellow-green gas with a choking smell",
+   "liquid": "a heavy bright yellow liquid",
+   "solid": "a solid"
+  },
+  "group": "gas",
+  "knownFrom": "e9",
+  "hazard": "Poisonous; attacks the lungs and eyes.",
+  "sources": [
+   "docs/research/lab-substances.md B1 (Chlorine; CRC 95, NPC)",
+   "docs/research/lab-substances.md B1b (Chlorine)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 500,
+   "why": "The lab has no facts for it hotter than this."
+  },
+  "critical": 143.8
+ },
+ {
+  "id": "manganese-chloride",
+  "name": "manganese chloride",
+  "oldNames": [],
+  "formula": "MnCl₂",
+  "kind": "compound",
+  "molarMass": 125.838,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "a salt dissolved in the liquid"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Harmful if swallowed.",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Manganese(II) chloride)"
+  ],
+  "certainty": "medium",
+  "offShelf": true,
+  "vouch": {
+   "min": 0,
+   "max": 90,
+   "why": "Here it is dissolved in the liquid."
+  }
+ },
+ {
+  "id": "phosphorus",
+  "name": "phosphorus",
+  "oldNames": [],
+  "formula": "P₄",
+  "kind": "element",
+  "molarMass": 123.896,
+  "melt": 44.1,
+  "boil": 280,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a vapour",
+   "liquid": "a colourless liquid",
+   "solid": "a white, waxy solid"
+  },
+  "group": "other",
+  "knownFrom": "e2",
+  "hazard": "Catches fire by itself in warm air; very poisonous; terrible burns.",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Phosphorus (white); ICSC, Merck)",
+   "docs/research/lab-reactions.md B #2 (led into water, where it set; collecting it under water stops it burning)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 250,
+   "why": "Boils at 280 °C; the lab has no facts for it hotter."
+  },
+  "catchUnderWater": true
+ },
+ {
+  "id": "common-air",
+  "name": "common air",
+  "oldNames": [],
+  "formula": "about four parts nitrogen to one of oxygen",
+  "kind": "mixture",
+  "molarMass": 28.8108,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": true,
+  "look": {
+   "gas": "ordinary air",
+   "liquid": null,
+   "solid": null
+  },
+  "group": "gas",
+  "knownFrom": "1660",
+  "hazard": "",
+  "sources": [
+   "docs/research/brief-decisions.md section 3, call 17 (the modern fifth in the lab)",
+   "docs/research/lab-reactions.md B #7",
+   "docs/research/lab-substances.md B1a (oxygen and nitrogen critical points: air stays a gas under any squeezing above oxygen’s −118.57 °C)",
+   "docs/research/lab-tools-spectra.md A5b (rule for the lab)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -150,
+   "max": 1300,
+   "why": "Colder than this, air starts to turn liquid and its parts separate; the lab treats it as one gas only while it stays a gas."
+  },
+  "offShelf": true,
+  "critical": -118.57
+ },
+ {
+  "id": "phosphorus-pentoxide",
+  "name": "phosphorus pentoxide",
+  "oldNames": [],
+  "formula": "P₄O₁₀",
+  "kind": "compound",
+  "molarMass": 283.886,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": null,
+   "liquid": null,
+   "solid": "white fumes that settle as a powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Corrosive.",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Phosphorus pentoxide)"
+  ],
+  "certainty": "medium",
+  "offShelf": true,
+  "vouch": {
+   "min": -273,
+   "max": 100,
+   "why": "The lab has no facts for it hotter than this."
+  }
+ },
+ {
+  "id": "liquid-carbon-dioxide",
+  "name": "liquid carbon dioxide",
+  "oldNames": [
+   "liquid carbonic acid"
+  ],
+  "formula": "CO₂",
+  "kind": "compound",
+  "molarMass": 44.009,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "liquid": "a clear, colourless liquid"
+  },
+  "group": "other",
+  "knownFrom": "e22",
+  "hazard": "Kept liquid only under great pressure; its vessel can burst.",
+  "sources": [
+   "docs/research/lab-reactions.md B #22",
+   "docs/research/lab-tools-spectra.md A5b (Pressure)"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": -56.6,
+   "max": 20,
+   "why": "It stays liquid only while it is squeezed; let out, it turns to snow and gas (a rule)."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "red-lead",
+  "name": "red lead",
+  "oldNames": [
+   "minium"
+  ],
+  "formula": "Pb₃O₄",
+  "kind": "compound",
+  "molarMass": 685.596,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a scarlet to brownish-red powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Poisonous (lead).",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Lead(II,IV) oxide: ICSC 1002, WP)",
+   "docs/research/lab-reactions.md A.5"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "From about 500 °C it gives off an air and turns to yellow lead oxide (a rule)."
+  }
+ },
+ {
+  "id": "lead-oxide",
+  "name": "lead oxide",
+  "oldNames": [
+   "litharge",
+   "massicot"
+  ],
+  "formula": "PbO",
+  "kind": "compound",
+  "molarMass": 223.199,
+  "melt": 887,
+  "boil": 1470,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a yellow powder",
+   "liquid": "a melted yellow-brown oxide"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Poisonous (lead).",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Lead(II) oxide; Lead(II,IV) oxide)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 400,
+   "why": "Roasted in air at about 450–480 °C it slowly turns back into red lead; the lab has no rule for that."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "tin-calx",
+  "name": "tin oxide",
+  "oldNames": [
+   "calx of tin"
+  ],
+  "formula": "SnO₂",
+  "kind": "compound",
+  "molarMass": 150.708,
+  "melt": 1630,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a white powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-substances.md B4 (Tin(IV) oxide)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "A stable powder at these temperatures."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "urine",
+  "name": "urine",
+  "oldNames": [],
+  "formula": "mostly water",
+  "kind": "mixture",
+  "molarMass": 1000,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "liquid": "a yellow liquid that smells stale"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-substances.md A (row 28, Urine)",
+   "docs/research/lab-reactions.md B #2"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": 1,
+   "max": 100,
+   "why": "Boiled down, it leaves a thick paste (a rule). The lab treats it as one substance, and its amounts are its own."
+  }
+ },
+ {
+  "id": "urine-paste",
+  "name": "boiled-down urine",
+  "oldNames": [],
+  "formula": "a mixture",
+  "kind": "mixture",
+  "molarMass": 63.22,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a thick, dark paste"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #2"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "Made red-hot it gives off phosphorus (a rule). The lab treats it as one substance, and its amounts are its own."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "urine-slag",
+  "name": "burnt residue",
+  "oldNames": [],
+  "formula": "a mixture",
+  "kind": "mixture",
+  "molarMass": 62.60052,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a dark, burnt residue"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #2"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "What is left once the phosphorus has gone; the lab has no more facts for it."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "ammonia",
+  "name": "ammonia",
+  "oldNames": [
+   "alkaline air",
+   "volatile alkali"
+  ],
+  "formula": "NH₃",
+  "kind": "compound",
+  "molarMass": 17.031,
+  "melt": -77.66,
+  "boil": -33.32,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a colourless gas with a sharp smell",
+   "liquid": "a colourless liquid",
+   "solid": "a solid"
+  },
+  "group": "gas",
+  "knownFrom": "e8",
+  "hazard": "Poisonous and corrosive; so soluble in water that it is caught over mercury.",
+  "sources": [
+   "docs/research/lab-substances.md B1a (Ammonia)",
+   "docs/research/lab-substances.md B1b (Ammonia gas)",
+   "docs/research/lab-substances.md B1b (extremely soluble; cannot be collected over a water trough)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "The lab has no facts for it hotter than this."
+  },
+  "critical": 132.41,
+  "dissolvesInWater": true
+ },
+ {
+  "id": "muriatic-gas",
+  "name": "hydrogen chloride",
+  "oldNames": [
+   "muriatic gas",
+   "marine acid air"
+  ],
+  "formula": "HCl",
+  "kind": "compound",
+  "molarMass": 36.461,
+  "melt": -114.22,
+  "boil": -85.05,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "gas": "a colourless gas with a sharp smell that fumes in damp air",
+   "liquid": "a colourless liquid",
+   "solid": "a solid"
+  },
+  "group": "gas",
+  "knownFrom": "e8",
+  "hazard": "Poisonous and corrosive; with water it makes spirit of salt, so it is caught over mercury.",
+  "sources": [
+   "docs/research/lab-substances.md B1a (Hydrogen chloride)",
+   "docs/research/lab-substances.md B1b (Hydrogen chloride gas)",
+   "docs/research/lab-substances.md B1b (extremely soluble; cannot be collected over a water trough)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "The lab has no facts for it hotter than this."
+  },
+  "critical": 51.53,
+  "dissolvesInWater": true
+ },
+ {
+  "id": "sal-ammoniac",
+  "name": "ammonium chloride",
+  "oldNames": [
+   "sal ammoniac"
+  ],
+  "formula": "NH₄Cl",
+  "kind": "compound",
+  "molarMass": 53.492,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "colourless crystals or a white powder"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": "Harmful if swallowed; irritates the eyes.",
+  "sources": [
+   "docs/research/lab-substances.md A (Sal ammoniac)",
+   "docs/research/lab-substances.md B4 (Ammonium chloride)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "At 338 °C it turns to vapour without melting; the lab has no rule for that yet."
+  }
+ },
+ {
+  "id": "iodine",
+  "name": "iodine",
+  "oldNames": [],
+  "formula": "I₂",
+  "kind": "element",
+  "molarMass": 253.808,
+  "melt": 113.7,
+  "boil": 184.4,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "bluish-black, shiny scales",
+   "liquid": "a dark liquid",
+   "gas": "a violet vapour"
+  },
+  "group": "other",
+  "knownFrom": "e18",
+  "hazard": "Harmful; its vapour irritates the eyes and lungs.",
+  "sources": [
+   "docs/research/lab-substances.md B (Iodine)",
+   "docs/research/lab-reactions.md B #18"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 300,
+   "why": "The lab has no facts for it hotter than this."
+  }
+ },
+ {
+  "id": "seaweed-ash-liquor",
+  "name": "seaweed-ash liquor",
+  "oldNames": [],
+  "formula": "NaI in water (the lab treats it as sodium iodide)",
+  "kind": "mixture",
+  "molarMass": 149.894,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "liquid": "a salty liquid left from seaweed ash"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-substances.md A (row 29, Seaweed ash)",
+   "docs/research/lab-reactions.md B #18"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": 1,
+   "max": 100,
+   "why": "What is left of seaweed ash once the soda salts are taken out. The lab treats it as a solution of one iodide salt."
+  }
+ },
+ {
+  "id": "strong-vitriol",
+  "name": "concentrated sulfuric acid",
+  "oldNames": [
+   "strong oil of vitriol"
+  ],
+  "formula": "H₂SO₄",
+  "kind": "compound",
+  "molarMass": 98.072,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "liquid": "a colourless, oily liquid"
+  },
+  "group": "acid",
+  "knownFrom": "1660",
+  "hazard": "Burns skin badly; mixed with water it gets very hot and can spit.",
+  "sources": [
+   "docs/research/lab-substances.md B (Sulfuric acid)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": 10,
+   "max": 300,
+   "why": "The pure acid melts at 10.3 °C and boils at 337 °C, breaking down; the lab stops short."
+  }
+ },
+ {
+  "id": "spent-liquor",
+  "name": "spent liquor",
+  "oldNames": [],
+  "formula": "a mixture",
+  "kind": "mixture",
+  "molarMass": 121.062,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "liquid": "a sour, spent liquid"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #18"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": 1,
+   "max": 100,
+   "why": "It stands for what else the reaction makes: Glauber’s salt, water and sulfurous fumes. The lab treats it as one substance."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "potassium",
+  "name": "potassium",
+  "oldNames": [],
+  "formula": "K",
+  "kind": "element",
+  "molarMass": 39.098,
+  "melt": 63.5,
+  "boil": 759,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a soft, silvery-white metal",
+   "liquid": "a melted silvery metal"
+  },
+  "group": "metal",
+  "knownFrom": "e16",
+  "hazard": "Bursts into flame with water. Kept under oil.",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Potassium)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 60,
+   "why": "Melted potassium catches fire in air; the lab has no rule for it."
+  }
+ },
+ {
+  "id": "aluminium-chloride",
+  "name": "aluminium chloride",
+  "oldNames": [],
+  "formula": "AlCl₃",
+  "kind": "compound",
+  "molarMass": 133.341,
+  "melt": null,
+  "boil": null,
+  "sublime": 180,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a white powder, often grey or yellow",
+   "gas": "a vapour"
+  },
+  "group": "salt",
+  "knownFrom": "e20",
+  "hazard": "Corrosive; reacts violently with water.",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Aluminium chloride)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 150,
+   "why": "At about 180 °C it turns straight to vapour, and it reacts violently with water; the lab has no more facts."
+  }
+ },
+ {
+  "id": "aluminium",
+  "name": "aluminium",
+  "oldNames": [],
+  "formula": "Al",
+  "kind": "element",
+  "molarMass": 26.982,
+  "melt": 660.32,
+  "boil": 2519,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a silver-white, light metal",
+   "liquid": "a melted silvery metal"
+  },
+  "group": "metal",
+  "knownFrom": "e20",
+  "hazard": "The powder catches fire.",
+  "sources": [
+   "docs/research/lab-substances.md B2 (Aluminium)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 600,
+   "why": "The powder catches fire when hot; the lab has no rule for that."
+  }
+ },
+ {
+  "id": "potassium-chloride",
+  "name": "potassium chloride",
+  "oldNames": [],
+  "formula": "KCl",
+  "kind": "compound",
+  "molarMass": 74.551,
+  "melt": 771,
+  "boil": 1410,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "white or colourless crystals",
+   "liquid": "a melted salt"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-substances.md B4 (Potassium chloride)"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 1300,
+   "why": "A stable salt at these temperatures; it melts at 771 °C."
+  },
+  "offShelf": true,
+  "shows": [
+   "K"
+  ]
+ },
+ {
+  "id": "caustic-potash",
+  "name": "caustic potash",
+  "oldNames": [
+   "pure potash"
+  ],
+  "formula": "KOH",
+  "kind": "compound",
+  "molarMass": 56.105,
+  "melt": 406,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "white lumps that grow damp in the air",
+   "liquid": "a clear melt"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": "Burns skin and eyes.",
+  "sources": [
+   "docs/research/lab-substances.md B3 (Potassium hydroxide)",
+   "docs/research/lab-reactions.md B #16"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 380,
+   "why": "Strong caustic potash eats into skin, and the lab has no facts for it melted."
+  },
+  "shows": [
+   "K"
+  ]
+ },
+ {
+  "id": "common-salt",
+  "name": "common salt",
+  "oldNames": [
+   "sea salt"
+  ],
+  "formula": "NaCl",
+  "kind": "compound",
+  "molarMass": 58.44,
+  "melt": 801,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "white crystals",
+   "liquid": "a clear melt"
+  },
+  "group": "salt",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-substances.md A1 (item 2)",
+   "docs/research/lab-tools-spectra.md B1"
+  ],
+  "certainty": "high",
+  "vouch": {
+   "min": -273,
+   "max": 801,
+   "why": "Above 801 °C it melts, and the lab has no facts for the melt."
+  },
+  "shows": [
+   "Na"
+  ]
+ },
+ {
+  "id": "zinc-blende-extract",
+  "name": "an extract of zinc blende",
+  "oldNames": [],
+  "formula": "—",
+  "kind": "mixture",
+  "molarMass": 100,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "liquid": "a clear solution made from the ore (the lab shows only its new lines)"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #28",
+   "docs/research/brief-entries.md #28"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": 0,
+   "max": 100,
+   "why": "The lab has facts for the extract only as a solution at ordinary temperatures."
+  },
+  "shows": [
+   "Ga"
+  ],
+  "offShelf": true
+ },
+ {
+  "id": "cleveite",
+  "name": "cleveite",
+  "oldNames": [],
+  "formula": "—",
+  "kind": "mineral",
+  "molarMass": 1000,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a black, heavy mineral"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": "A uranium mineral: it gives off radiation.",
+  "sources": [
+   "docs/research/lab-reactions.md B #31",
+   "docs/research/brief-entries.md #31"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": -273,
+   "max": 100,
+   "why": "The lab has facts for cleveite only up to boiling."
+  },
+  "offShelf": true
+ },
+ {
+  "id": "cleveite-residue",
+  "name": "what is left of the cleveite",
+  "oldNames": [],
+  "formula": "—",
+  "kind": "mixture",
+  "molarMass": 999.2,
+  "melt": null,
+  "boil": null,
+  "sublime": null,
+  "neverCondenses": false,
+  "look": {
+   "solid": "a dark sludge in the acid"
+  },
+  "group": "other",
+  "knownFrom": "1660",
+  "hazard": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #31"
+  ],
+  "certainty": "medium",
+  "vouch": {
+   "min": -273,
+   "max": 100,
+   "why": "The lab has facts for it only up to boiling."
+  },
+  "offShelf": true,
+  "shows": []
+ }
+]

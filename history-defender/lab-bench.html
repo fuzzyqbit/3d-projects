@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History Defender: lab bench check</title>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<link rel="stylesheet" href="style.css">
+<style>
+  .pick { position: fixed; right: 12px; top: 12px; z-index: 8; background: rgba(18,13,9,0.78); border: 1px solid rgba(212,164,90,0.4); border-radius: 3px; padding: 6px 8px; font: 12px -apple-system, sans-serif; color: #f1e8d8; }
+  .pick select { font: 12px -apple-system, sans-serif; background: #1d150e; color: #f1e8d8; border: 1px solid rgba(212,164,90,0.38); border-radius: 3px; padding: 3px; }
+  .keys { position: fixed; right: 12px; bottom: 12px; z-index: 8; font: 11px -apple-system, sans-serif; color: rgba(241,232,216,0.6); text-align: right; line-height: 1.5; }
+  .keys b { color: #d4a45a; font-weight: 600; }
+  body { cursor: default; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div class="pick"><select id="choose"></select></div>
+<div class="keys"><b>Click</b> a jar, then a vessel · <b>E</b> do the step · <b>Z</b> undo · <b>drag</b> look round · <b>scroll</b> nearer</div>
+<script type="module" src="js/scene/lab-bench-check.js"></script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+{
+  "about": "Guided inventions for the steam-age workshop. Prose, reasoning and the fact-check are in workshops-steam-and-parts.md. Tags in values: (calc) worked out from sourced inputs; (est) a game estimate, not a historical record. Certainty: high, medium, low.",
+  "inventions": [
+    {
+      "id": "newcomen-atmospheric-engine",
+      "room": "steam-age",
+      "guided": true,
+      "name": "Newcomen's atmospheric engine (1712)",
+      "parts": [
+        {"id": "firebox", "name": "Brick setting and firebox", "material": "brick; iron fire-bars", "size": "grate about 1 m across (est)", "mass": "masonry", "joins": ["boiler:rest-on"]},
+        {"id": "boiler", "name": "Haystack boiler", "material": "copper shell with a lead dome top (medium)", "size": "about 1.5-1.8 m across (est)", "mass": "1-2 t empty (est)", "joins": ["firebox:rest-on", "regulator:pipe", "hot-well:pipe (feed)"]},
+        {"id": "regulator", "name": "Regulator (steam valve)", "material": "brass", "size": "plate over the steam pipe mouth", "mass": "small", "joins": ["boiler:pipe", "cylinder:pipe", "plug-tree:tappet"]},
+        {"id": "cylinder", "name": "Cylinder", "material": "brass (1712); cast iron later", "size": "21 in (533 mm) bore, 7 ft 10 in (2.39 m) long; open top", "mass": "0.5-1 t (est)", "joins": ["boiler:rest-on", "regulator:pipe", "injection-pipe:pipe", "snifting-valve:pipe", "eduction-pipe:pipe", "piston:slider"]},
+        {"id": "piston", "name": "Piston with leather ring and water seal", "material": "iron or brass plate, leather ring, a layer of water on top", "size": "21 in", "mass": "100-200 kg (est)", "joins": ["cylinder:slider", "piston-chain:chain-anchor"]},
+        {"id": "beam", "name": "Great beam (bob)", "material": "oak", "size": "about 6-8 m long, 0.5-0.6 m square (est)", "mass": "about 2 t (calc)", "joins": ["bob-wall:hinge (gudgeons)", "arch-head-in:bolt", "arch-head-out:bolt", "plug-tree:chain-anchor", "cistern-pump:rod"]},
+        {"id": "bob-wall", "name": "Bob wall (thick end wall of the engine house)", "material": "stone or brick", "size": "about 1-2 m thick (est)", "mass": "masonry", "joins": ["beam:hinge"]},
+        {"id": "arch-head-in", "name": "In-house arch head", "material": "oak, iron straps", "size": "radius = half the beam length", "mass": "100-200 kg (est)", "joins": ["beam:bolt", "piston-chain:chain-groove"]},
+        {"id": "arch-head-out", "name": "Outdoor arch head", "material": "oak, iron straps", "size": "radius = half the beam length", "mass": "100-200 kg (est)", "joins": ["beam:bolt", "pump-chain:chain-groove"]},
+        {"id": "piston-chain", "name": "Piston chain", "material": "wrought iron", "size": "a few feet", "mass": "tens of kg", "joins": ["piston:chain-anchor", "arch-head-in:chain-groove"]},
+        {"id": "pump-chain", "name": "Pump-rod chain", "material": "wrought iron", "size": "a few feet", "mass": "tens of kg", "joins": ["arch-head-out:chain-groove", "pump-rods:chain-anchor"]},
+        {"id": "pump-rods", "name": "Pump rods", "material": "fir timber, iron-strapped joints", "size": "153 ft (46.6 m) down the shaft; about 0.2 m square (est)", "mass": "about 1 t of timber (calc) plus straps and buckets", "joins": ["pump-chain:chain-anchor", "mine-pump:rod"]},
+        {"id": "mine-pump", "name": "Lift pump with rising main", "material": "iron or wooden barrel; leather-flapped clack valves", "size": "about 7 in (178 mm) bore (calc)", "mass": "", "joins": ["pump-rods:rod", "sump:water", "drain-level:pipe"]},
+        {"id": "cistern", "name": "Injection cistern", "material": "lead-lined timber", "size": "a few hundred litres (est), high in the roof", "mass": "", "joins": ["injection-pipe:pipe", "cistern-pump:pipe"]},
+        {"id": "cistern-pump", "name": "Small pump filling the cistern", "material": "wood and leather", "size": "small", "mass": "", "joins": ["beam:rod", "cistern:pipe"]},
+        {"id": "injection-pipe", "name": "Injection pipe and cock", "material": "lead or copper pipe; brass cock", "size": "", "mass": "", "joins": ["cistern:pipe", "cylinder:pipe", "plug-tree:tappet"]},
+        {"id": "snifting-valve", "name": "Snifting valve", "material": "brass flap", "size": "small", "mass": "", "joins": ["cylinder:pipe"]},
+        {"id": "eduction-pipe", "name": "Eduction pipe", "material": "lead or iron", "size": "", "mass": "", "joins": ["cylinder:pipe", "hot-well:pipe"]},
+        {"id": "hot-well", "name": "Hot well", "material": "timber or masonry tank", "size": "", "mass": "", "joins": ["eduction-pipe:pipe", "boiler:pipe (feed)"]},
+        {"id": "plug-tree", "name": "Plug tree (from about 1715; optional)", "material": "timber with tappets", "size": "hangs from the beam beside the cylinder", "mass": "", "joins": ["beam:chain-anchor", "regulator:tappet", "injection-pipe:tappet"]},
+        {"id": "spring-beams", "name": "Spring beams / catch pins", "material": "oak", "size": "", "mass": "", "joins": ["beam:stop"]}
+      ],
+      "steps": [
+        "Lay the brick setting and the furnace fire-bars.",
+        "Lower the haystack boiler onto the setting; connect the feed pipe from the hot well.",
+        "Stand the cylinder on the boiler top, connecting the steam pipe through the regulator.",
+        "Fit the piston with its leather ring; pour a layer of water on top of it.",
+        "Hoist the great beam onto its gudgeons on the bob wall.",
+        "Bolt an arch head to each end of the beam.",
+        "Hang the piston chain from the in-house arch head.",
+        "Lower the pump rods down the shaft, hang them from the outdoor chain and connect the pump.",
+        "Place the injection cistern in the roof; run the injection pipe and cock to the cylinder bottom; connect the cistern pump to the beam.",
+        "Fit the snifting valve and the eduction pipe down to the hot well.",
+        "Fill the boiler and light the fire.",
+        "Blow through: open the regulator so steam drives the air out of the cylinder.",
+        "Work the valves: regulator open (piston rises) - regulator shut - injection open (piston falls, pump lifts) - injection shut - repeat.",
+        "Optional: hang the plug tree and set its tappets so the beam works its own valves."
+      ],
+      "physics": {
+        "atmosphere_kPa": 101.325,
+        "atmosphere_psi": 14.7,
+        "bore_m": 0.533,
+        "bore_in": 21,
+        "cylinder_length_m": 2.39,
+        "stroke_m": {"value": 1.83, "note": "about 6 ft (est; Moor Hall, about 1712, had a 72 in stroke)"},
+        "piston_area_m2": {"value": 0.2234, "note": "calc"},
+        "force_full_vacuum_kN": {"value": 22.6, "note": "calc: 101.3 kPa x 0.2234 m2 (5,090 lbf)"},
+        "mean_effective_pressure_kPa": {"value": 52, "range": [48, 66], "note": "7.5 psi (Smeaton, Long Benton); 9.5 psi (South Liberty)"},
+        "working_force_kN": {"value": 11.5, "note": "calc at 7.5 psi"},
+        "boiler_pressure_gauge_psi": {"value": 1.5, "range": [1, 5], "note": "1-2 psi (Wikipedia); about 5 psi (Wallace); doubtful"},
+        "strokes_per_minute": 12,
+        "water_per_stroke_L": {"value": 45.5, "note": "10 imperial gallons"},
+        "lift_m": {"value": 46.6, "note": "153 ft"},
+        "work_per_stroke_kJ": {"value": 20.8, "note": "calc"},
+        "power_kW": {"value": 4.2, "note": "calc; 5.6 hp"},
+        "pump_bore_mm": {"value": 178, "note": "calc from 45.5 L over 1.83 m"},
+        "steam_one_cylinder_full_kg": {"value": 0.24, "note": "calc at 0.598 kg/m3; real use was several times this"},
+        "injection_water_per_kg_steam_kg": {"value": 13, "note": "calc: condensing and cooling to 55 C from 10 C water"},
+        "saturation_pressure_kPa_by_C": {"30": 4.2, "40": 7.4, "50": 12.3, "60": 19.9, "70": 31.2, "80": 47.4, "90": 70.2, "100": 101.3},
+        "cylinder_pressure_rule": "pressure left below the piston = saturation pressure at the condensate temperature + any air; force = (atmosphere - that) x area - friction",
+        "duty_million_ftlb_per_84lb_bushel": {"average_1769": 5.59, "range_1769": [3.22, 7.44], "smeaton_improved": [9.1, 9.45]},
+        "thermal_efficiency": {"average": 0.007, "smeaton_improved": 0.0115, "note": "calc, coal 29 MJ/kg"},
+        "coal_per_hp_hour_kg": {"value": 13.5, "note": "calc, about 30 lb"},
+        "coal_per_hour_kg": {"value": 75, "note": "calc at average duty"},
+        "single_pump_lift_limit_m": {"value": 46, "note": "about 50 yards, by pipe strength"},
+        "return_stroke": "the weight of the pump rods lifts the piston while steam refills the cylinder"
+      },
+      "working": "Fire roaring under the boiler; the regulator clanks open and steam hisses in as the outdoor end of the beam sinks and the piston rises; the snifting valve sneezes out air. The regulator shuts, the injection cock opens with a rush, and the piston drops hard: the beam nods into the house, the chains tighten, the pump rods rise and water gushes into the drain level 150 ft below. Warm water runs to the hot well. Twelve slow, heavy strokes a minute, timbers creaking.",
+      "failures": [
+        {"cause": "Piston seal leaking (dry or worn leather; no water on top)", "looks": "Hiss and wheeze at the piston; weak, slow strokes or none", "why": "Air leaks into the vacuum, so the pressure difference collapses; the water layer was there because the bore was not truly round"},
+        {"cause": "No injection water (cistern empty or cock shut)", "looks": "The cylinder fills with steam and the piston stays at the top", "why": "No condensation, no vacuum, no force"},
+        {"cause": "Air building up (no blow-through; snifting valve stuck)", "looks": "Each stroke weaker until the engine stops (wind-logged)", "why": "Air from the boiler water collects and does not condense"},
+        {"cause": "Valves out of sequence (injecting with the regulator open)", "looks": "Fierce bubbling, wasted steam, no power stroke", "why": "Steam pours in as fast as it condenses, so no vacuum forms"},
+        {"cause": "Fire low or regulator opened late", "looks": "The beam hangs, then the piston creeps up; the stroke rate falls", "why": "Not enough steam to refill the cylinder"},
+        {"cause": "Boiler running dry", "looks": "The lead top softens, the copper bottom burns; steam fails", "why": "No water to carry the heat away (est detail)"},
+        {"cause": "Pump rod or chain breaks, or the pump sucks air", "looks": "The piston slams down; the spring beams catch the beam", "why": "The load vanishes, so the full force accelerates the piston"},
+        {"cause": "Load too heavy (pumping too deep for the bore)", "looks": "The piston comes part-way down and stalls", "why": "About 7.5 psi x 346 sq in = 2,600 lbf is all a 21 in engine has; one pump column was limited to about 50 yards"},
+        {"cause": "Steam pressure raised too high", "looks": "The boiler leaks at the seams or bursts", "why": "Haystack boilers were built for a pound or two above the atmosphere"}
+      ],
+      "card": {
+        "who": "Thomas Newcomen (1664-1729), ironmonger of Dartmouth, with John Calley",
+        "when": "1712",
+        "where": "Coneygree coal works, near Dudley Castle, Staffordshire",
+        "why": "The first practical engine to turn fire into work; it kept mines dry for over a century",
+        "text": "Newcomen's engine did not push with steam: it used steam to make a vacuum and let the weight of the air do the work. A jet of cold water condensed the steam inside the cylinder, and the atmosphere drove the piston down, rocking a great timber beam that worked the mine pump. It was built under Thomas Savery's patent for raising water by fire. It burned a lot of coal, but at a coal mine coal was cheap."
+      },
+      "certainty": "High: date, place, 21 in bore, 7 ft 10 in cylinder, 12 strokes/min, 10 gallons, 153 ft, the principle, leather and water seal, snifting valve, Smeaton's duty figures. Medium: copper-and-lead boiler, spring beams, boiler pressure. Estimates: stroke, beam and boiler size, pump bore.",
+      "sources": [
+        "https://thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/Wales/Steam/ThomasNewcomen/Wallace/Wallace.htm",
+        "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
+        "https://blog.sciencemuseum.org.uk/a-new-age/",
+        "https://collection.sciencemuseumgroup.org.uk/objects/co50900/newcomen-atmospheric-engine",
+        "https://en.wikipedia.org/wiki/Black_Country_Living_Museum",
+        "https://goobi.tib.eu/viewer/fulltext/1029262349/34"
+      ]
+    },
+    {
+      "id": "watt-separate-condenser-engine",
+      "room": "steam-age",
+      "guided": true,
+      "name": "Watt's separate condenser and improved pumping engine (1765, 1769, 1776)",
+      "parts": [
+        {"id": "boiler", "name": "Boiler and furnace", "material": "riveted wrought-iron plates (est)", "size": "", "mass": "several tonnes (est)", "joins": ["valve-chest:pipe", "hot-well:pipe (feed)", "steam-jacket:pipe"]},
+        {"id": "cylinder", "name": "Bored cast-iron cylinder with closed top", "material": "cast iron (Wilkinson boring)", "size": "32 in (813 mm) bore, 8 ft (2.44 m) stroke (Smethwick, 1779; medium)", "mass": "several tonnes (est)", "joins": ["steam-jacket:enclose", "cylinder-cover:bolt", "valve-chest:pipe", "piston:slider"]},
+        {"id": "steam-jacket", "name": "Steam jacket", "material": "cast iron casing", "size": "a few cm gap round the cylinder", "mass": "", "joins": ["cylinder:enclose", "boiler:pipe"]},
+        {"id": "cylinder-cover", "name": "Cylinder cover with stuffing box", "material": "cast iron; hemp packing", "size": "32 in", "mass": "", "joins": ["cylinder:bolt", "piston-rod:slider"]},
+        {"id": "piston", "name": "Piston with hemp-and-tallow packing", "material": "cast iron, hemp, tallow or oil", "size": "32 in", "mass": "", "joins": ["cylinder:slider", "piston-rod:bolt"]},
+        {"id": "piston-rod", "name": "Piston rod", "material": "wrought iron", "size": "", "mass": "", "joins": ["piston:bolt", "cylinder-cover:slider", "arch-head-in:chain-anchor"]},
+        {"id": "valve-chest", "name": "Valves: upper steam, equilibrium, exhaust", "material": "brass", "size": "", "mass": "", "joins": ["boiler:pipe", "cylinder:pipe", "condenser:pipe", "plug-tree:tappet"]},
+        {"id": "condenser", "name": "Separate condenser with injection jet", "material": "cast iron or copper", "size": "much smaller than the cylinder", "mass": "", "joins": ["valve-chest:pipe", "cold-cistern:immersed", "air-pump:pipe"]},
+        {"id": "cold-cistern", "name": "Cold-water cistern", "material": "timber or iron", "size": "", "mass": "", "joins": ["condenser:immersed", "cold-water-pump:pipe"]},
+        {"id": "cold-water-pump", "name": "Cold-water pump", "material": "iron and leather", "size": "", "mass": "", "joins": ["beam:rod", "cold-cistern:pipe"]},
+        {"id": "air-pump", "name": "Air pump", "material": "cast-iron barrel, bucket and valves", "size": "", "mass": "", "joins": ["beam:rod", "condenser:pipe", "hot-well:pipe"]},
+        {"id": "hot-well", "name": "Hot well and feed pump", "material": "", "size": "", "mass": "", "joins": ["air-pump:pipe", "boiler:pipe (feed)"]},
+        {"id": "beam", "name": "Great beam with arch heads and chains", "material": "timber", "size": "as Newcomen's", "mass": "", "joins": ["bob-wall:hinge", "piston-rod:chain", "air-pump:rod", "cold-water-pump:rod", "pump-rods:chain"]},
+        {"id": "pump-rods", "name": "Pump rods and mine pump", "material": "fir, iron straps", "size": "as Newcomen's", "mass": "", "joins": ["beam:chain"]}
+      ],
+      "steps": [
+        "Set the boiler and furnace.",
+        "Bolt down the bored cast-iron cylinder and fit the steam jacket round it.",
+        "Fit the piston with hemp-and-tallow packing; put on the cover with its stuffing box.",
+        "Fit the valve chest: upper steam valve, equilibrium valve, exhaust valve.",
+        "Set the condenser in its cold-water cistern; connect the exhaust pipe and the injection jet.",
+        "Fit the air pump beside the condenser and the hot well beside it; run the feed to the boiler.",
+        "Raise the beam; hang the piston rod, the air-pump rod, the cold-water-pump rod and the mine-pump rods.",
+        "Fill the boiler, raise steam, warm the jacket and blow through to clear the air.",
+        "Work the cycle: steam and exhaust valves open (piston down, pump lifts) - both shut, equilibrium open (rods' weight lifts the piston) - repeat."
+      ],
+      "physics": {
+        "bore_m": {"value": 0.813, "note": "32 in, Smethwick (Old Bess 33 in)"},
+        "stroke_m": {"value": 2.44, "note": "8 ft, one source"},
+        "piston_area_m2": {"value": 0.519, "note": "calc"},
+        "force_one_atm_kN": {"value": 52.6, "note": "calc"},
+        "condenser_pressure_kPa": {"range": [4, 10], "note": "0.04-0.1 bar"},
+        "condensate_temperature_C": {"range": [30, 45], "note": "calc from the steam table"},
+        "mean_effective_pressure_kPa": {"range": [69, 76], "note": "10-11 psi (est)"},
+        "strokes_per_minute": {"range": [10, 14], "note": "est"},
+        "watt_six_times": {"value": 6.0, "note": "steam condensing heats about 6 times its weight of 10 C water to 100 C: 2257 / (4.19 x 90) (calc); Watt's own figure about six"},
+        "duty_million_ftlb_per_84lb_bushel": {"value": 18, "note": "Smeaton's test of a Watt engine at Birmingham; about double Smeaton's improved atmospheric engine"},
+        "thermal_efficiency": {"value": 0.022, "note": "calc"},
+        "coal_per_hp_hour_kg": {"value": 4.2, "note": "calc, about 9 lb"},
+        "coal_saving_vs_newcomen": {"range": [0.67, 0.75], "note": "two-thirds (Science Museum) to three-quarters (Wikipedia)"},
+        "fee": "one-third of the value of the coal saved",
+        "why_it_saves": "The cylinder stays at steam temperature (jacket, closed top, steam above the piston) and only the steam that filled it is condensed, in a separate vessel kept cold; Newcomen's cylinder was chilled and reheated every stroke."
+      },
+      "working": "Quieter than Newcomen's engine: no cold jet striking the cylinder, only a hiss at the valves, the gurgle and thump of the air pump, and a warm, lagged cylinder. The beam nods steadily while the furnace burns visibly less coal; a coal counter can show the two engines side by side.",
+      "failures": [
+        {"cause": "Condenser not kept cold (cold-water pump stopped)", "looks": "Strokes weaken and slow", "why": "Warm condensate has a high vapour pressure (60 C gives 20 kPa), so the vacuum is poor"},
+        {"cause": "Air pump stopped or its valve stuck", "looks": "The engine wind-logs and stops", "why": "Air collects in the condenser and does not condense"},
+        {"cause": "Air leak at the stuffing box or exhaust pipe", "looks": "Hissing; a poor vacuum", "why": "Air gets in faster than the pump removes it"},
+        {"cause": "Packing dry", "looks": "Steam blows past the piston", "why": "Hemp packing needs tallow; a water seal would chill the cylinder"},
+        {"cause": "Steam jacket cold or cover left off", "looks": "Runs, but coal use climbs back towards Newcomen's", "why": "The cylinder cools every stroke, the waste Watt removed"},
+        {"cause": "Equilibrium valve not opened", "looks": "The piston stays down", "why": "The vacuum below still holds it"},
+        {"cause": "Equilibrium and exhaust valves open together", "looks": "Steam rushes straight to the condenser; no stroke", "why": "Valve order matters"},
+        {"cause": "Cylinder not bored true", "looks": "Leaks round the piston", "why": "Before Wilkinson's boring (1774) large cylinders were not round enough (Kinneil trial, medium)"}
+      ],
+      "card": {
+        "who": "James Watt (1736-1819), backed by John Roebuck and then Matthew Boulton",
+        "when": "Idea early 1765; patent 5 January 1769; first engines 1776",
+        "where": "Glasgow; Kinneil; Soho, Birmingham; first engines at Tipton and Broseley",
+        "why": "Cut a steam engine's coal by about two-thirds, so engines paid their way far from coalfields",
+        "text": "Repairing a little model engine at Glasgow University, Watt saw that most of the steam went to reheating a cylinder the cold water had just chilled. His answer was to condense the steam in a separate vessel and keep the cylinder as hot as the steam. Boulton and Watt charged their customers a third of the coal they saved. Smeaton tested their engines and found they did about twice the work of his own best atmospheric engines."
+      },
+      "certainty": "High: dates, patent title, partnership, 1776 engines, the one-third fee, Smeaton's comparison, the principle. Medium: model 2 in x 6 in, the Glasgow Green walk, Smethwick 32 in x 8 ft, Bloomfield 50 in. Estimates: mean pressure, stroke rate.",
+      "sources": [
+        "https://www.gla.ac.uk/events/jameswatt/jwanduofg",
+        "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser",
+        "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765",
+        "https://en.wikipedia.org/wiki/Watt_steam_engine",
+        "https://electricscotland.com/HISTORY/men/james_watt3.htm",
+        "https://goobi.tib.eu/viewer/fulltext/1029262349/34",
+        "https://gracesguide.co.uk/Lives_of_Boulton_and_Watt_by_Samuel_Smiles:_Chapter_12",
+        "https://en.wikipedia.org/wiki/Smethwick_Engine",
+        "https://en.wikipedia.org/wiki/Old_Bess_(beam_engine)"
+      ]
+    },
+    {
+      "id": "papin-digester",
+      "room": "steam-age",
+      "guided": false,
+      "candidate": true,
+      "name": "Papin's steam digester (1679)",
+      "parts": [
+        {"id": "pot", "name": "Strong pot", "material": "cast metal (iron or bronze)", "size": "a cooking pot (est)", "mass": "", "joins": ["lid:screw", "furnace:rest-on"]},
+        {"id": "lid", "name": "Lid screwed down tight", "material": "metal; screw clamp", "size": "", "mass": "", "joins": ["pot:screw", "safety-valve:seat"]},
+        {"id": "safety-valve", "name": "Safety valve: small piston under a weighted lever", "material": "metal", "size": "12 in lever; 1 lb weight", "mass": "", "joins": ["lid:seat", "lever:hinge"]},
+        {"id": "lever", "name": "Valve lever and weight", "material": "iron rod, 1 lb weight", "size": "12 in", "mass": "about 0.45 kg weight", "joins": ["safety-valve:hinge"]},
+        {"id": "furnace", "name": "Small furnace", "material": "brick or iron", "size": "", "mass": "", "joins": ["pot:rest-on"]}
+      ],
+      "steps": [
+        "Put bones, water and food in the pot.",
+        "Screw the lid down tight.",
+        "Set the valve lever and slide the weight out to choose the pressure.",
+        "Heat over the furnace; watch the valve lift and let steam out when the pressure is reached."
+      ],
+      "physics": {
+        "pressure_by_weight": "a 1 lb weight at the end of the 12 in lever meant about 8 times the pressure of the air (Papin)",
+        "boiling_point_C_modern": {"1_atm": 100, "2_atm": 120.6, "3_atm": 134.0, "note": "modern steam tables, not Papin's"},
+        "papin_heat_gauge": "seconds for a drop of water to dry in a hollow on the lid: 5 s at 10 pressures; 3 s at 5 pressures; 40 s at 3 pressures"
+      },
+      "working": "Steam whistles out of the valve each time the pressure reaches the weight's setting; the bones come out soft.",
+      "failures": [
+        {"cause": "Weight slid too far out or the valve jammed", "looks": "No steam escapes, then the lid or pot bursts", "why": "The pressure rises without limit; the valve was added for this reason"},
+        {"cause": "Lid not screwed tight", "looks": "Steam leaks round the rim; the food only simmers", "why": "No pressure builds, so it gets no hotter than an open pan"}
+      ],
+      "card": {
+        "who": "Denis Papin",
+        "when": "Shown to the Royal Society in May 1679; book 1681",
+        "where": "London",
+        "why": "The first pressure cooker, and the safety valve that every later boiler needed",
+        "text": "Papin's digester was a pot with a lid screwed down tight, so the water inside got hotter than boiling and softened bones. A small valve held down by a weighted lever let steam out before the pot could burst. Papin had no thermometer; he judged the heat by how fast a drop of water dried on the lid. In 1690 he published a design for a steam engine with a piston."
+      },
+      "certainty": "High (Eureka entries-early.md #39, fact-checked twice)",
+      "sources": [
+        "/Users/rowan/code/Eureka/docs/research/entries-early.md (#39)",
+        "https://distantreader.org/stacks/earlyprint/txt/A55577.txt",
+        "https://mathshistory.st-andrews.ac.uk/DSB/Papin.pdf"
+      ]
+    },
+    {
+      "id": "savery-fire-engine",
+      "room": "steam-age",
+      "guided": false,
+      "candidate": true,
+      "name": "Savery's fire engine (1698)",
+      "parts": [
+        {"id": "boiler", "name": "Boiler", "material": "copper (est)", "size": "", "mass": "", "joins": ["receiver:pipe"]},
+        {"id": "receiver", "name": "Receiver (steam vessel), usually two working in turn", "material": "copper (est)", "size": "", "mass": "", "joins": ["boiler:pipe", "suction-pipe:pipe", "delivery-pipe:pipe", "cooling-cock:spray"]},
+        {"id": "suction-pipe", "name": "Suction pipe with non-return valve", "material": "", "size": "under about 20-25 ft long", "mass": "", "joins": ["receiver:pipe", "sump:water"]},
+        {"id": "delivery-pipe", "name": "Delivery pipe with non-return valve", "material": "", "size": "", "mass": "", "joins": ["receiver:pipe"]},
+        {"id": "cooling-cock", "name": "Cold-water spray over the receiver", "material": "", "size": "", "mass": "", "joins": ["receiver:spray"]}
+      ],
+      "steps": [
+        "Fill the receiver with steam.",
+        "Shut the steam and cool the receiver with cold water: the vacuum sucks water up the suction pipe.",
+        "Let steam in again: its pressure drives the water out up the delivery pipe.",
+        "Repeat, alternating two receivers."
+      ],
+      "physics": {
+        "suction_limit_m": {"theory": 10.3, "practice": [6, 7.6], "note": "theory calc 101.3 kPa / (1000 x 9.81) = 10.3 m (33.9 ft); practical 20-25 ft"},
+        "pressure_lift_m": {"value": 12, "note": "about 40 ft more raised by steam pressure (Wikipedia)"},
+        "steam_pressure": "above atmospheric, several atmospheres for a tall lift: the cause of the explosions"
+      },
+      "working": "Hiss of steam into a vessel, a hollow gulp as water is sucked up, then a rush out of the delivery pipe; no moving parts but valves.",
+      "failures": [
+        {"cause": "Suction pipe too long (over about 30 ft)", "looks": "Water rises part-way and stops", "why": "The atmosphere can hold up only 10.3 m of water"},
+        {"cause": "Steam pressure raised for a higher lift", "looks": "Leaking joints; the boiler or receiver bursts", "why": "Soldered vessels of the time were weak (an explosion is reported at Wednesbury, perhaps 1705)"}
+      ],
+      "card": {
+        "who": "Thomas Savery",
+        "when": "Patent 2 July 1698 (medium; one source says 25 July); The Miner's Friend, 1702",
+        "where": "England",
+        "why": "The first patented engine to raise water by fire; Newcomen's engine was later built under his patent",
+        "text": "Savery's engine had no piston: steam filled a vessel and was cooled, and the vacuum sucked water up a pipe; then fresh steam pushed it higher. The air can only push water about 30 ft up a pipe, so it could not drain deep mines, and its high-pressure boilers burst. It found work pumping water for houses and gardens, such as Hampton Court."
+      },
+      "certainty": "Medium",
+      "sources": [
+        "https://aps.org/apsnews/2018/07/savery-steam-engine",
+        "https://engx.theiet.org/b/blogs/posts/where-it-all-began-raising-water-by-fire",
+        "https://en.wikipedia.org/wiki/Thomas_Savery",
+        "https://www.egr.msu.edu/~lira/supp/steam/savery.htm"
+      ]
+    },
+    {
+      "id": "sun-and-planet-gear",
+      "room": "steam-age",
+      "guided": false,
+      "candidate": true,
+      "name": "Watt's sun-and-planet gear (1781)",
+      "parts": [
+        {"id": "beam", "name": "Engine beam", "material": "timber or cast iron", "size": "", "mass": "", "joins": ["connecting-rod:hinge"]},
+        {"id": "connecting-rod", "name": "Connecting rod", "material": "timber or iron", "size": "", "mass": "", "joins": ["beam:hinge", "planet-gear:bolt (fixed, does not turn)"]},
+        {"id": "planet-gear", "name": "Planet gear (fixed to the rod)", "material": "cast iron", "size": "same teeth as the sun (usual)", "mass": "", "joins": ["connecting-rod:bolt", "sun-gear:mesh", "link:axle-bore"]},
+        {"id": "sun-gear", "name": "Sun gear on the flywheel shaft", "material": "cast iron", "size": "", "mass": "", "joins": ["planet-gear:mesh", "shaft:keyed"]},
+        {"id": "link", "name": "Link keeping the planet in orbit round the sun", "material": "iron", "size": "", "mass": "", "joins": ["planet-gear:axle-bore", "shaft:axle-bore (free)"]},
+        {"id": "flywheel", "name": "Flywheel", "material": "cast iron", "size": "", "mass": "", "joins": ["shaft:keyed"]}
+      ],
+      "steps": [
+        "Key the sun gear and the flywheel to the shaft.",
+        "Fix the planet gear to the lower end of the connecting rod so it cannot turn.",
+        "Fit the link from the shaft to the planet's centre so the planet stays in mesh.",
+        "Hang the connecting rod from the beam and run the engine."
+      ],
+      "physics": {
+        "ratio": "with equal sun and planet the shaft turns twice for each double stroke of the beam (shaft turns = 1 + planet teeth / sun teeth per orbit)"
+      },
+      "working": "The beam rocks; the planet gear rolls round the sun without turning on itself; the flywheel spins at twice the beam's rate.",
+      "failures": [
+        {"cause": "No link to hold the planet in its orbit", "looks": "The gears jump out of mesh", "why": "Nothing keeps their centres the right distance apart"},
+        {"cause": "Planet left free to turn on the rod", "looks": "The planet spins and the shaft hardly moves", "why": "The rod's motion is lost in the planet's own spin"}
+      ],
+      "card": {
+        "who": "James Watt and William Murdoch (credited as inventor; medium)",
+        "when": "Patent 25 October 1781",
+        "where": "Soho, Birmingham",
+        "why": "Turned the beam engine's rocking into rotation to drive mills, around James Pickard's 1780 crank patent",
+        "text": "Mills needed a turning shaft, but the simple crank had been patented by James Pickard in 1780. Boulton and Watt got round it with a pair of gears: one fixed to the connecting rod rolls around another on the flywheel shaft. With equal gears the shaft turns twice for every stroke of the engine. The Science Museum's Lap Engine of 1788 still has one."
+      },
+      "certainty": "Medium-high: the October 1781 patent (two sources against one for 1782); Pickard's patent date (one source); Murdoch as inventor (one source).",
+      "sources": [
+        "https://collection.sciencemuseumgroup.org.uk/objects/co51167",
+        "https://en.wikipedia.org/wiki/Lap_Engine",
+        "https://artsandculture.google.com/asset/rotative-steam-engine-by-boulton-and-watt/CAHMepcTxUT8uA"
+      ]
+    }
+  ]
+}

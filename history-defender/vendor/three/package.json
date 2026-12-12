@@ -1,0 +1,8 @@
+{
+  "name": "three",
+  "version": "0.170.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": { ".": "./three.module.js", "./addons/*": "./addons/*" },
+  "note": "Lets Node's tests import 'three' and 'three/addons/…' as the browser's import map does, through node_modules/three, a link to this folder."
+}

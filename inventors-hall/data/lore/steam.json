@@ -1,0 +1,303 @@
+{
+  "id": "steam",
+  "era": {
+    "name": "a Cornish mine, the 1770s",
+    "in": "at the Cornish mine",
+    "summary": "Cornwall was Britain's great source of copper and tin. As the mines went deeper they filled with water, and steam engines worked day and night to pump them dry, burning coal brought in by sea. Underground, men broke the rock with picks, borers and gunpowder; above ground, women and girls broke and sorted the ore, and horses wound it up the shafts. Late in the decade James Watt's thriftier engine began to arrive.",
+    "source": "Engine facts from engineers' measurements and records; mining life from well-established Cornish history.",
+    "refs": [
+      "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (Summary; Watt: History card, 'places far from coal, like the Cornish copper mines')",
+      "general history (well established): 18th-century Cornish copper and tin mining; coal shipped from South Wales; Boulton and Watt engines in Cornwall from 1777"
+    ]
+  },
+  "sights": [
+    {
+      "id": "the-engine-house",
+      "title": "The engine house",
+      "text": "The engine house is tall and narrow, only as wide as the engine inside it. One wall, the bob wall, is far thicker than the others, because it carries the pivot of the great timber beam, whose outdoor end reaches out over the mine shaft. On the ground floor a fire under the boiler makes the steam.",
+      "source": "Engine houses still stand all over Cornwall; early engravings and museum engines show the layout.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (The room's look: The engine house)"
+      ],
+      "place": "the engine house itself, its bob wall on the east",
+      "hint": "the tall stone house by the shaft"
+    },
+    {
+      "id": "the-beam",
+      "title": "The beam over the shaft",
+      "text": "The great beam reaches out through the bob wall over the shaft, the pump rod hanging from its end. In an engine of Newcomen's kind, steam fills the cylinder, a jet of cold water turns it back to water, and the weight of the air pushes the piston down. That rocks the beam, lifts the pump rods and raises water from deep in the mine. The first such engine, in 1712, made about 12 strokes a minute.",
+      "source": "Measured on the first engines and described by 18th-century engineers; replicas work the same way.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (Summary; Newcomen: History card; What working looks like; Fact-check 1-4)",
+        "~/code/InventorsHall/docs/data/inventions.json (newcomen-atmospheric-engine)"
+      ],
+      "place": "the outdoor end of the beam over the engine shaft, the pump rod and the shear legs (the beam works, a stroke about every five seconds), read from by the shear legs",
+      "hint": "high over the engine shaft"
+    },
+    {
+      "id": "the-stack-and-coal",
+      "title": "The stack and the coal",
+      "text": "Cornwall has no coal, so the boilers burned coal brought by sea, mostly from South Wales. Newcomen's engines were wasteful, and the cost hurt. Watt's engine, with its separate condenser, burned about two-thirds less coal for the same work. Boulton and Watt charged a third of the coal saved as their fee, and their engines began to arrive in Cornwall in 1777.",
+      "source": "Engineers' tests of the engines and the firm's contracts; Cornwall's coal trade is well-established history.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (Watt: The story in numbers, fees; History card; Fact-check 24, 26)",
+        "~/code/InventorsHall/docs/data/inventions.json (watt-separate-condenser-engine)",
+        "general history (well established): Cornish mines' coal shipped from South Wales; first Boulton and Watt engines in Cornwall from 1777"
+      ],
+      "place": "the coal heap by the west door, the stack against the north wall rising beyond the house, read from the yard south-west of the house",
+      "hint": "the chimney and the coal heap"
+    },
+    {
+      "id": "the-engine-pond",
+      "title": "The engine pond",
+      "text": "An engine needs plenty of water: to fill the boiler and, above all, for the jet of cold water that condenses the steam on every stroke. Watt's engine needed cold water too, for the cistern round its separate condenser. So engine houses were built beside a pond or a stream.",
+      "source": "The engines' working is well recorded; ponds still lie beside many old engine houses.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (Newcomen: Real failure modes, no injection water; Watt: Parts, cold-water cistern and pump)",
+        "general history (well established): engine ponds beside engine houses"
+      ],
+      "place": "the engine pond west of the engine house",
+      "hint": "still water west of the house"
+    },
+    {
+      "id": "the-launder",
+      "title": "The red water",
+      "text": "The water the engine lifts from the mine runs away along a launder, a wooden trough on trestles, into the stream. It comes up stained orange-red with iron from the rocks, and the streams below Cornish mines often ran red with it all the way to the sea.",
+      "source": "Well-established history; some Cornish streams still run red from old mines.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): mine water stained with iron; launders carrying water at Cornish mines"
+      ],
+      "place": "the launder from the shaft's collar and the red stream running north",
+      "hint": "a wooden trough of red water"
+    },
+    {
+      "id": "the-horse-whim",
+      "title": "The horse whim",
+      "text": "Ore and waste rock come up the whim shaft in big buckets called kibbles. A horse walking round and round the whim turns a great drum that winds the rope, which runs over the wheels of the headframe and down the shaft. In the 1770s steam engines pumped; winding was still the work of horses and water wheels.",
+      "source": "Well-established history of Cornish mining; whims are shown in many old drawings.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): horse whims, kibbles and headframes at Cornish mines; steam winding came only after the 1780s",
+        "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (Candidates: the sun-and-planet gear, 1781, turned the beam's rocking into rotation)"
+      ],
+      "place": "the horse whim on its ring and the headframe over the whim shaft",
+      "hint": "where the horse walks in a ring"
+    },
+    {
+      "id": "the-burrows",
+      "title": "The burrows",
+      "text": "The grey heaps round the shafts are burrows, the Cornish name for heaps of waste rock brought up from underground. Everything not worth dressing is tipped here, and old burrows on the moor show where mines were worked long ago.",
+      "source": "Burrows still mark old mines across Cornwall.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): 'burrows' as the Cornish word for mine waste heaps"
+      ],
+      "place": "the spoil heaps round the shafts",
+      "hint": "grey heaps round the shafts"
+    },
+    {
+      "id": "the-dressing-floors",
+      "title": "The dressing floors",
+      "text": "Here the ore is broken and sorted by hand, mostly by women and girls called bal maidens: 'bal' is Cornish for a mine. Big lumps are spalled with long hammers, then cobbed with small ones to knock the ore from the waste, then bucked, crushed finer with flat hammers on iron plates. The dressed ore is kept by its grade in the bins.",
+      "source": "Well-established history of Cornish ore dressing.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): bal maidens; spalling, cobbing and bucking on Cornish dressing floors"
+      ],
+      "place": "the dressing floors, the cobbing shed and the ore bins south-east of the whim",
+      "hint": "where the women break the ore"
+    },
+    {
+      "id": "the-stamps",
+      "title": "The stamps",
+      "text": "The stamps crush tin ore as fine as sand. A water wheel turns an axle whose cams lift heavy timber stamps shod with iron and let them drop onto the ore, while water washes the crushed stuff out to be separated. Tin was smelted in Cornwall itself; much of the copper ore went by sea to smelters in South Wales.",
+      "source": "Well-established history of Cornish tin dressing and the copper trade.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): water-powered tin stamps in Cornwall; tin smelted in Cornwall; Cornish copper ore smelted in South Wales"
+      ],
+      "place": "the stamps and their overshot wheel at the end of the leat",
+      "hint": "a water wheel and falling timbers"
+    },
+    {
+      "id": "the-count-house",
+      "title": "The count house",
+      "text": "The count house is the mine's office, where the accounts were kept, the men were paid and the work underground was let at 'settings'. Tributers bid for a pitch and earned a share of the value of the ore they raised; tutworkers were paid by the fathom for sinking shafts and driving tunnels. The mine's owners, the adventurers, shared its profits and its costs.",
+      "source": "Well-established history of how Cornish mines were run.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): count houses, settings, tribute and tutwork, adventurers in Cornish mines"
+      ],
+      "place": "the two-storey count house among the sycamores",
+      "hint": "the house among the trees"
+    },
+    {
+      "id": "the-shops",
+      "title": "The smiths' and carpenters' shops",
+      "text": "A mine kept its own smiths and carpenters. The smiths sharpened and mended the miners' picks and borers and made ironwork for the engine and the whim. The carpenters shaped timber for the shafts, the launders and the pump rods, and the sawpit turned logs into planks.",
+      "source": "Well-established history of Cornish mines.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): mine smiths sharpening miners' tools; mine carpenters"
+      ],
+      "place": "the range of shops on the yard, the forge chimney and the sawpit",
+      "hint": "a smoking forge on the yard"
+    },
+    {
+      "id": "the-cottages",
+      "title": "The miners' cottages",
+      "text": "Miners' families lived in small cottages of rough stone, limewashed and roofed with thatch or slate, often on a patch of land cleared from the moor. They grew potatoes and greens in the garden, fetched their water from the well and burned furze, the gorse cut from the moor, on the fire.",
+      "source": "Many such cottages survive; well-established history of mining families.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Cornish miners' cottages and smallholdings; furze as fuel"
+      ],
+      "place": "the cottages along the lane, their gardens, the furze ricks and the well",
+      "hint": "along the lane to the west"
+    },
+    {
+      "id": "the-hedges-and-old-shafts",
+      "title": "Hedges and old shafts",
+      "text": "Cornish hedges are banks of earth faced with stone, grown over with grass and gorse; many are centuries old. Out on the moor are old shafts, fallen in and ringed with stones. Cornwall has been mined for a very long time, and an open old shaft hidden in the gorse was a real danger.",
+      "source": "Cornish hedges and old shafts are still everywhere in mining country.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Cornish hedges; abandoned shafts on the moors"
+      ],
+      "place": "the stone-faced hedges round the fields and the ringed old shafts in the gorse",
+      "hint": "out on the moor"
+    }
+  ],
+  "people": [
+    {
+      "id": "tributer",
+      "role": "a miner",
+      "lines": [
+        "I'm going down for my core, my shift. My partners and I took our pitch at the last setting: we get a share of what our ore is worth, so a rich lode means good money and a poor one means hardly any.",
+        "Out of our share come the candles, the powder and the sharpening of our tools. And it's a long climb down the ladders, and a longer one back up."
+      ],
+      "source": "Well-established history of tribute work in Cornish mines.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): tributers' shares, settings, miners paying for candles, powder and tools; ladders in the shafts"
+      ],
+      "fits": "the miners walking from the cottages to the whim shaft (who 'miner', act 'walk'; two carry a pick (hoe), one a shovel (staff))"
+    },
+    {
+      "id": "lander",
+      "role": "a lander",
+      "lines": [
+        "I'm the lander. When a kibble comes up the shaft full, I swing it over, tip the ore out by the hutch and send the bucket back down."
+      ],
+      "source": "Well-established history of Cornish mine work.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the lander at the shaft top landing and emptying the kibbles"
+      ],
+      "fits": "the man standing at the whim shaft (who 'miner', act 'stand', at the whim shaft's collar)"
+    },
+    {
+      "id": "whim-boy",
+      "role": "a whim driver",
+      "lines": [
+        "I keep the horse walking round the whim. As he goes, one rope winds up and lifts a full kibble while the other lets an empty one down.",
+        "When the full one reaches the top, we turn him round and start the other way."
+      ],
+      "source": "Well-established history of horse whims.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): horse whims winding two ropes, one up and one down; boys driving the horse"
+      ],
+      "fits": "the man standing by the whim's post (who 'miner', act 'stand', item 'staff'); the figure is a grown man, so the role is the whim driver, not the whim boy"
+    },
+    {
+      "id": "engineman",
+      "role": "an engineman",
+      "lines": [
+        "I tend the engine, in turns with the others, day and night. Steam in, a sneeze from the snifting valve, a rush of cold water, and down comes the piston: about every five seconds.",
+        "They say a new kind of engine from Birmingham does the same work on about a third of the coal. With coal coming by sea, the owners are listening."
+      ],
+      "source": "Engineers' accounts of the engines' working; the coal saving was measured.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-steam-and-parts.md (Newcomen: What working looks like; The room's look; Watt: two-thirds less coal, Fact-check 24)",
+        "general history (well established): enginemen kept engines running day and night"
+      ],
+      "fits": "the man standing by the engine house door (who 'miner', act 'stand', at [4.6, 3.4])"
+    },
+    {
+      "id": "capstan-man",
+      "role": "a capstan hand",
+      "lines": [
+        "When the pump rods down the shaft need mending, we lift them with the shear legs, a rope and this capstan, leaning on the bars and walking round and round."
+      ],
+      "source": "Shear legs and capstans stood at engine shafts for handling the pump rods; well-established history.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): shear legs and capstans at engine shafts for raising and lowering the pitwork",
+        "~/code/InventorsHall/docs/js/worlds/steam.js (CAPSTAN: the capstan the shear legs' rope is wound on, when the pitwork is drawn)"
+      ],
+      "fits": "the men walking the capstan round (who 'miner', act 'haul')"
+    },
+    {
+      "id": "captain",
+      "role": "a mine captain",
+      "lines": [
+        "I walk the mine's round every day: the shafts, the engine, the floors. At the settings in the count house the pitches underground are offered and the men bid for them.",
+        "Sinking shafts and driving levels I let to the tutworkers instead, paid by the fathom, ore or no ore."
+      ],
+      "source": "Well-established history of how Cornish mines were run.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): mine captains; settings with bidding for tribute pitches; tutwork paid by the fathom"
+      ],
+      "fits": "the captain walking from the count house to the floors (who 'coat', act 'walk', item 'staff')"
+    },
+    {
+      "id": "spalling-maiden",
+      "role": "a bal maiden",
+      "lines": [
+        "Bal is our word for a mine, so we're the bal maidens. I break the big lumps from underground with this long hammer, ready for the cobbers.",
+        "It's outdoor work in all weathers, wind and rain off the sea included."
+      ],
+      "source": "Well-established history of Cornish ore dressing.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): bal maidens spalling with long-handled hammers on the dressing floors"
+      ],
+      "fits": "the bal maidens spalling on the floors (who 'bal', act 'hoe', item 'hoe' standing in for the long hammer)"
+    },
+    {
+      "id": "cobbing-maiden",
+      "role": "a cobber",
+      "lines": [
+        "I kneel at the cobbing stone and knock the ore away from the waste rock with a little hammer. The good ore goes in its heap and the rest goes to the burrows.",
+        "Then it's crushed finer with flat hammers on the iron plates at that bench. That's called bucking."
+      ],
+      "source": "Well-established history of Cornish ore dressing.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): cobbing and bucking by bal maidens"
+      ],
+      "fits": "the bal maidens kneeling in the cobbing shed (who 'bal', act 'grind', item 'sickle' standing in for the cobbing hammer)"
+    },
+    {
+      "id": "miners-wife",
+      "role": "a miner's wife",
+      "lines": [
+        "My husband is underground and our boys work on the mine too. I fetch our water from the well, keep the garden and burn furze from the moor on the fire."
+      ],
+      "source": "Well-established history of Cornish mining families.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): children working at Cornish mines; wells, gardens and furze fuel at miners' cottages"
+      ],
+      "fits": "the two women at the cottages, one carrying a pail from the well and one at the washing line (who 'gown')"
+    }
+  ]
+}

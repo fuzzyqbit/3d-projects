@@ -1,0 +1,182 @@
+/* History Defender. The cards, the play view and the phone's controls are Inventors' Hall's; the
+   fight's HUD block at the foot began as Boarding Party's and is ui/hud.js's own (plan Task 7). Every other
+   piece of interface carries its own <style>, as ui/lore.js does. */
+:root { --brass: #d4a45a; --ink: #f1e8d8; --dim: rgba(18, 13, 9, 0.74); --paper: #e9dcc0; --rule: rgba(212, 164, 90, 0.45);
+  --amber: #e0a030; --cyan: #60d8ff; --red: #ff5a3a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0907; color: var(--ink);
+  font: 15px/1.45 Georgia, "Iowan Old Style", "Times New Roman", serif; -webkit-user-select: none; user-select: none;
+  touch-action: none; -webkit-touch-callout: none; }
+#game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+.overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: radial-gradient(ellipse at center, rgba(10, 7, 4, 0.35), rgba(6, 4, 2, 0.8)); z-index: 10; overflow-y: auto; }
+.overlay[hidden] { display: none; }
+.card { background: var(--dim); border: 1px solid var(--rule); border-radius: 4px; padding: 26px 34px; max-width: 560px; text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), inset 0 0 0 4px rgba(0, 0, 0, 0.25), inset 0 0 0 5px rgba(212, 164, 90, 0.18); }
+.card h1 { margin: 0 0 6px; font-weight: normal; letter-spacing: 0.14em; font-variant: small-caps; color: var(--brass); font-size: 34px; }
+.card h2 { margin: 0 0 8px; font-weight: normal; color: var(--brass); letter-spacing: 0.06em; }
+.card .story { opacity: 0.88; margin: 0 auto 14px; max-width: 460px; font-style: italic; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 16px 0 4px; }
+.card button { font: 16px/1 Georgia, serif; color: var(--ink); background: rgba(255, 240, 210, 0.06); border: 1px solid var(--rule);
+  border-radius: 3px; padding: 10px 18px; cursor: pointer; pointer-events: auto; letter-spacing: 0.04em; }
+.card button:hover { background: rgba(255, 240, 210, 0.14); }
+.card button.primary { background: var(--brass); color: #1e1408; border-color: var(--brass); }
+.controls { display: grid; grid-template-columns: auto auto; gap: 2px 14px; justify-content: center; text-align: left; font-size: 13px; opacity: 0.82; margin-top: 16px; font-family: -apple-system, "Helvetica Neue", sans-serif; }
+.controls b { color: var(--brass); font-weight: 600; text-align: right; }
+.small { font-size: 12px; opacity: 0.7; }
+.stats { position: fixed; left: 8px; bottom: 6px; font: 11px Menlo, monospace; color: #fe9; background: rgba(0, 0, 0, 0.55); padding: 2px 6px; z-index: 20; pointer-events: none; }
+
+/* The play view: a dot to aim with, the place's name as you arrive, a hint near benches and portals. */
+.hud { position: absolute; inset: 0; }
+.dot { position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: rgba(255, 246, 228, 0.85); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5); }
+.hud.bench .dot { width: 4px; height: 4px; margin: -2px 0 0 -2px; }
+.place { position: absolute; top: 12%; left: 50%; transform: translateX(-50%); text-align: center; opacity: 0; transition: opacity 1.2s; white-space: nowrap; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9); }
+.place.on { opacity: 1; transition: opacity 0.6s; }
+.place .name { font-size: 34px; font-variant: small-caps; letter-spacing: 0.12em; color: var(--paper); }
+.place .when { font-size: 15px; font-style: italic; opacity: 0.85; margin-top: 2px; }
+.place .rule { width: 160px; height: 1px; margin: 8px auto 0; background: linear-gradient(90deg, transparent, var(--brass), transparent); }
+.hint { position: absolute; left: 50%; bottom: 13%; transform: translateX(-50%); background: var(--dim); border: 1px solid var(--rule); border-radius: 3px; padding: 6px 14px; font-size: 14px; opacity: 0; transition: opacity 0.3s; white-space: nowrap; }
+.hint.on { opacity: 1; }
+.hint b { color: var(--brass); font-family: Menlo, monospace; font-size: 13px; }
+.fade { position: fixed; inset: 0; pointer-events: none; opacity: 0; z-index: 7; }
+.toast { position: absolute; top: 6%; left: 50%; transform: translate(-50%, -8px); text-align: center; opacity: 0; transition: opacity .5s, transform .5s; max-width: min(560px, 90vw);
+  background: var(--dim); border: 1px solid var(--rule); border-radius: 3px; padding: 9px 18px 8px; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5); }
+.toast.on { opacity: 1; transform: translate(-50%, 0); }
+.toast .t1 { color: var(--paper); font-size: 16px; letter-spacing: .02em; }
+.toast .t2 { font-size: 13px; font-style: italic; opacity: .8; margin-top: 2px; }
+.toast .t2:empty { display: none; }
+.toast b { color: var(--brass); font-style: normal; font-family: Menlo, monospace; font-size: 12px; }
+.hud.working .dot { display: none; }
+.hud.working .toast { top: 18px; left: auto; right: 18px; transform: none; text-align: right; }
+.hud.working .hint { left: auto; right: 18px; bottom: 18px; transform: none; }
+.card .start { margin: 4px auto 6px; font-size: 14.5px; max-width: 460px; }
+.card .start b { color: var(--brass); font-weight: normal; }
+
+#touch { position: fixed; inset: 0; z-index: 5; touch-action: none; }
+#touch[hidden] { display: none; }
+.tbtn { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--ink); font-family: -apple-system, sans-serif;
+  background: rgba(24, 18, 12, 0.45); border: 2px solid rgba(240, 220, 180, 0.35); pointer-events: none; }
+.tbtn.on { background: rgba(212, 164, 90, 0.5); border-color: var(--brass); }
+.stick-base, .stick-knob { position: absolute; left: 0; top: 0; border-radius: 50%; pointer-events: none; display: none; }
+.stick-base { width: 120px; height: 120px; border: 2px solid rgba(240, 220, 180, 0.3); background: rgba(24, 18, 12, 0.3); }
+.stick-knob { width: 52px; height: 52px; background: rgba(212, 164, 90, 0.6); }
+#turn { display: none; }
+@media (orientation: portrait) and (pointer: coarse) {
+  #turn { display: flex; position: fixed; inset: 0; z-index: 50; background: #0b0907; align-items: center; justify-content: center; text-align: center; padding: 24px; font-size: 20px; color: var(--brass); }
+}
+@media (max-height: 520px) {
+  .card { padding: 12px 18px; max-width: 92vw; }
+  .card h1 { font-size: 24px; margin-bottom: 4px; }
+  .card .story { font-size: 13px; margin-bottom: 6px; }
+  .controls { grid-template-columns: repeat(4, auto); font-size: 11px; margin-top: 8px; }
+  .place .name { font-size: 24px; }
+}
+
+/* ── The fight's HUD (ui/hud.js; begun from Boarding Party's): a "+" crosshair that spreads as you move, a hit
+   mark, arcs toward whoever hit you, a red edge when hurt, the health bar, the squad, the Curator's bar,
+   callouts, the objective, the count of finds and the clock, the scanner's ring, a hold-to-use bar.
+   Everything is under .fhud, which sits in the play view (.hud) or beside it. Nobody is killed: the
+   bold mark is a stun. */
+.fhud { position: absolute; inset: 0; pointer-events: none; font-family: -apple-system, "Helvetica Neue", sans-serif; }
+.fhud .crosshair { position: absolute; left: 50%; top: 50%; width: 0; height: 0; --gap: 5px; display: none;
+  filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000); }
+.fhud.armed .crosshair { display: block; }
+/* A plain "+" in white: four arms standing off the centre by --gap. */
+.fhud .crosshair i { position: absolute; background: rgba(255, 255, 255, 0.92); transition: transform 0.09s linear; }
+.fhud .crosshair i:nth-child(1) { left: -1px; top: -8px; width: 2px; height: 8px; transform: translateY(calc(-1 * var(--gap))); }
+.fhud .crosshair i:nth-child(2) { left: -1px; top: 0; width: 2px; height: 8px; transform: translateY(var(--gap)); }
+.fhud .crosshair i:nth-child(3) { top: -1px; left: -8px; height: 2px; width: 8px; transform: translateX(calc(-1 * var(--gap))); }
+.fhud .crosshair i:nth-child(4) { top: -1px; left: 0; height: 2px; width: 8px; transform: translateX(var(--gap)); }
+.fhud .crosshair.ads i { background: #fff; }
+/* Hit feedback: a mark that pops, a bolder blue-white one when the Collector is stunned, and arcs toward whoever hit you. */
+.fhud .hitmark { position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; margin: -15px; opacity: 0; filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.9));
+  background: linear-gradient(45deg, transparent 45%, #fff 45%, #fff 55%, transparent 55%), linear-gradient(-45deg, transparent 45%, #fff 45%, #fff 55%, transparent 55%);
+  clip-path: polygon(0 0, 35% 0, 50% 50%, 0 35%, 0 0, 0 65%, 50% 50%, 35% 100%, 0 100%, 100% 100%, 65% 100%, 50% 50%, 100% 65%, 100% 100%, 100% 0, 65% 0, 50% 50%, 100% 35%, 100% 0); }
+.fhud .hitmark.pop { animation: hitpop 0.14s ease-out; }
+.fhud .hitmark.stun { background: linear-gradient(45deg, transparent 43%, #bfeaff 43%, #bfeaff 57%, transparent 57%), linear-gradient(-45deg, transparent 43%, #bfeaff 43%, #bfeaff 57%, transparent 57%);
+  filter: drop-shadow(0 0 5px rgba(96, 216, 255, 0.95)); }
+.fhud .hitmark.stunpop { animation: stunpop 0.48s ease-out forwards; }
+@keyframes hitpop { from { transform: scale(1.45); } to { transform: scale(1); } }
+@keyframes stunpop { 0% { transform: scale(1.7); } 35% { transform: scale(1.05); } 100% { transform: scale(1.12); } }
+.fhud .dmgdir { position: absolute; left: 50%; top: 50%; width: 0; height: 0; opacity: 0; transition: opacity 0.1s; }
+.fhud .dmgdir::before { content: ""; position: absolute; left: -40px; top: -122px; width: 80px; height: 24px; border-top: 5px solid rgba(190, 130, 255, 0.95);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0; filter: drop-shadow(0 0 5px rgba(122, 68, 255, 0.9)); }
+.fhud .vignette { position: absolute; inset: 0; opacity: 0; background: radial-gradient(ellipse at center, transparent 52%, rgba(96, 44, 200, 0.5) 100%); }
+.fhud .recallflash { position: absolute; inset: 0; opacity: 0; background: radial-gradient(ellipse at center, rgba(200, 236, 255, 0.85), rgba(96, 216, 255, 0.55)); }
+/* Top left: what to do now, how much is found, the clock. */
+.fhud .brief { position: absolute; left: 18px; top: 14px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; max-width: min(46vw, 520px); }
+.fhud .objective { background: var(--dim); padding: 6px 12px 6px 10px; border-radius: 3px; border-left: 3px solid var(--brass); font: 15px/1.3 Georgia, serif; color: var(--ink); }
+.fhud .objective .act { font: 600 10.5px/1 -apple-system, "Helvetica Neue", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); margin-right: 8px; vertical-align: 1px; }
+.fhud .objective .act:empty { display: none; }
+.fhud .tally { display: flex; gap: 6px; font: 600 12px/1 Menlo, monospace; }
+.fhud .tally span { background: var(--dim); padding: 5px 9px; border-radius: 3px; }
+.fhud .tally span:empty { display: none; }
+.fhud .tally .found { color: var(--paper); }
+.fhud .tally .found.load { color: #d9caff; box-shadow: inset 0 -2px 0 #7a44ff; }
+.fhud .tally .clock { color: var(--ink); opacity: 0.9; }
+.fhud .tally .clock.over { color: var(--amber); opacity: 1; }
+/* Middle: hold-to-revive, and what a key would do here. */
+.fhud .usebar { position: absolute; left: 50%; top: 60%; width: 180px; height: 8px; margin-left: -90px; background: var(--dim); border-radius: 4px; overflow: hidden; display: none; }
+.fhud .usebar .fill { height: 100%; width: 0; background: var(--cyan); }
+.fhud .usetext, .fhud .prompt { position: absolute; left: 50%; top: calc(60% + 14px); transform: translateX(-50%); font-size: 13px; text-shadow: 0 0 4px #000, 0 0 2px #000; display: none; white-space: nowrap; }
+.fhud .bossbar { position: absolute; left: 50%; top: 18px; width: 320px; margin-left: -160px; display: none; text-align: center; }
+.fhud .bossname { font: 700 11px/1 Menlo, monospace; letter-spacing: 0.22em; color: #d9c4ff; text-shadow: 0 0 4px #000, 0 0 8px rgba(122, 68, 255, 0.8); margin-bottom: 5px; }
+.fhud .bossmeter { height: 8px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(0, 0, 0, 0.6); border-radius: 3px; overflow: hidden; }
+.fhud .bossmeter .fill { height: 100%; width: 100%; background: linear-gradient(90deg, #5a2fd0, #b48cff); transition: width 0.15s; }
+/* Bottom left: callouts over the squad over health. */
+.fhud .corner { position: absolute; left: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.fhud .callouts { font-size: 14px; text-shadow: 0 0 4px #000, 0 0 2px #000; }
+.fhud .callouts div { margin-top: 3px; }
+.fhud .squad { display: flex; gap: 6px; font-size: 12px; flex-wrap: wrap; }
+.fhud .squad:empty { display: none; }
+.fhud .squad span { background: var(--dim); padding: 4px 8px; border-radius: 3px; border-left: 3px solid var(--brass); }
+.fhud .squad .count { border-left-color: var(--cyan); font-weight: 700; letter-spacing: 0.04em; }
+.fhud .squad .down { border-left-color: var(--red); color: #ffb3a0; }
+.fhud .squad .pips { display: flex; align-items: center; gap: 4px; padding: 4px 8px; }
+.fhud .squad .pips i { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); }
+.fhud .squad .pips i.down { background: transparent; box-shadow: inset 0 0 0 1.5px var(--red); }
+.fhud .hp { background: var(--dim); padding: 8px 12px 10px; border-radius: 4px; }
+.fhud .hptext { font: 700 15px/1 Menlo, monospace; margin-bottom: 6px; text-shadow: 0 0 3px #000; }
+.fhud .health { width: 260px; height: 14px; background: rgba(255, 255, 255, 0.15); border-radius: 3px; overflow: hidden; border: 1px solid rgba(0, 0, 0, 0.6); }
+.fhud .health .fill { height: 100%; background: linear-gradient(90deg, #3fae4a, #7fdc6a); transition: width 0.15s; }
+.fhud .hp.mid .fill { background: linear-gradient(90deg, #d08a20, #f0c050); }
+.fhud .hp.low .fill { background: linear-gradient(90deg, #b02818, #e85a40); }
+.fhud .hp.low .hptext { color: #ff9a80; }
+.fhud .hp.mending .health { box-shadow: 0 0 0 1px rgba(127, 220, 106, 0.55), 0 0 8px rgba(127, 220, 106, 0.35); }
+/* Bottom right: the blaster's charge (only with the blaster out), and the scanner's ring. */
+.fhud .gear { position: absolute; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 12px; }
+.fhud .ammo { display: none; background: var(--dim); padding: 7px 11px; border-radius: 3px; border-right: 3px solid var(--cyan); font: 700 15px/1 Menlo, monospace; color: #d6f3ff; }
+.fhud.armed .ammo { display: block; }
+.fhud .ammo.low { color: var(--amber); border-right-color: var(--amber); }
+.fhud .ammo.recharging { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
+.fhud .ammo.dry { animation: dry 0.3s ease-out; }
+@keyframes dry { 0% { transform: translateX(-4px); background: rgba(224, 160, 48, 0.5); } 50% { transform: translateX(3px); } 100% { transform: none; } }
+/* The scanner: a brass ring round a glass dial. --k is how bright it is, --tick how long one tick takes. */
+.fhud .scanner { position: relative; width: 64px; height: 64px; --k: 0; --tick: 0s; }
+.fhud .scanner .ring { position: absolute; inset: 0; border-radius: 50%; border: 3px solid #a8823f; background: rgba(12, 16, 20, 0.6);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(0, 0, 0, 0.5), 0 0 calc(18px * var(--k)) rgba(96, 216, 255, calc(0.9 * var(--k))); }
+.fhud .scanner .dial { position: absolute; inset: 9px; border-radius: 50%; opacity: var(--k);
+  background: radial-gradient(circle at 50% 45%, #eafaff 0%, #7fdcff 38%, rgba(40, 120, 170, 0.55) 72%, transparent 100%); box-shadow: 0 0 10px rgba(96, 216, 255, 0.9); }
+.fhud .scanner.ticking .dial { animation: scantick var(--tick) linear infinite; }
+.fhud .scanner.steady .dial { animation: none; opacity: 1; }
+.fhud .scanner.dark .dial { animation: none; opacity: 0; }
+.fhud .scanner span { position: absolute; left: 0; right: 0; bottom: -15px; text-align: center; font: 600 9px/1 Menlo, monospace; letter-spacing: 0.2em; color: var(--brass); opacity: calc(0.45 + 0.55 * var(--k)); text-shadow: 0 0 3px #000; }
+@keyframes scantick { 0% { opacity: var(--k); transform: scale(1); } 12% { opacity: 1; transform: scale(1.12); } 40% { opacity: calc(var(--k) * 0.55); transform: scale(0.94); } 100% { opacity: var(--k); transform: scale(1); } }
+/* On a phone the thumbs own the bottom corners: health and the squad go to the top left under the objective, the scanner to the top right. */
+body.touch .fhud .brief { left: 12px; top: 8px; max-width: 46vw; gap: 4px; }
+body.touch .fhud .objective { font-size: 12.5px; padding: 4px 9px 4px 8px; }
+body.touch .fhud .tally { font-size: 11px; }
+body.touch .fhud .corner { left: 12px; bottom: auto; top: 74px; flex-direction: column-reverse; gap: 5px; }
+body.touch .fhud .hp { padding: 4px 8px 6px; }
+body.touch .fhud .hptext { font-size: 12px; margin-bottom: 3px; }
+body.touch .fhud .health { width: 120px; height: 9px; }
+body.touch .fhud .squad { font-size: 11px; }
+body.touch .fhud .squad .pips i { width: 6px; height: 6px; }
+body.touch .fhud .callouts { font-size: 12px; max-width: 45vw; }
+/* The Curator's bar on a phone: between the objective (up to 46vw wide, at the left) and the scanner and the cell (at the right), not under either. */
+body.touch .fhud .bossbar { top: 10px; left: calc(46vw + 20px); margin-left: 0; width: min(150px, calc(54vw - 321px - var(--tbtn-top, 136px) + 136px)); } /* (the cell reads RECHARGING at its widest: 165 px with the scanner) */
+body.touch .fhud .gear { right: 12px; bottom: auto; top: 10px; flex-direction: row-reverse; gap: 8px; }
+body.touch .fhud .scanner { width: 44px; height: 44px; }
+body.touch .fhud .scanner .dial { inset: 7px; }
+body.touch .fhud .scanner span { display: none; }
+body.touch .fhud .ammo { font-size: 12px; padding: 5px 8px; }

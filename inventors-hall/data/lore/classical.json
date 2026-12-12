@@ -1,0 +1,314 @@
+{
+  "id": "classical",
+  "era": {
+    "name": "a Greek harbour town under Rome, first century AD",
+    "in": "in the Roman harbour town",
+    "summary": "An old Greek town in Sicily or southern Italy, ruled by Rome for two centuries and more, where many people still spoke Greek. Ships came and went with grain, wine, oil and stone, and porters carried amphorae up from the quay. Machines that Greek and Roman engineers had worked out over centuries were at work here: cranes walked by men, water screws and a water mill.",
+    "source": "Roman writers such as Vitruvius and Strabo, carved reliefs, shipwrecks, and the ruins of towns like Pompeii.",
+    "refs": [
+      "~/code/InventorsHall/docs/research/workshops-ancient.md (Greek and Roman engineers; The look of the room; Fact-check)",
+      "~/code/Turning Points/docs/research/map-notes.md (5. Food tiers: eastern Sicily, Strabo 6.2.7)",
+      "~/code/Turning Points/docs/research/cards-verification.md (row 73: Syracuse taken, Archimedes killed)",
+      "general history (well established): Greek speech and Greek towns in Roman Sicily and southern Italy"
+    ]
+  },
+  "sights": [
+    {
+      "id": "treadwheel-crane",
+      "title": "The treadwheel crane",
+      "text": "Two men walk inside the big wheel; the rope winds onto its axle and runs over pulleys that share the load, so a few men can lift a block of several tonnes. The Roman architect Vitruvius described cranes like this about 25 BC, and a carved tomb of the Haterii family in Rome, made late in this century, shows men treading such a wheel.",
+      "source": "Vitruvius' book on machines, the Haterii relief, and modern reckonings of the lift.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Roman treadwheel crane with compound pulleys: How it works; History card; Fact-check)",
+        "~/code/InventorsHall/docs/data/inventions.json (treadwheel-crane card)"
+      ],
+      "place": "the crane on the quay, lowering a block into the stone ship",
+      "hint": "on the quay, by the stone ship"
+    },
+    {
+      "id": "stone-yard",
+      "title": "The stone yard",
+      "text": "Blocks and column drums wait here to be shipped. To lift one, masons cut a slot in its top, wider at the bottom than at the mouth, for an iron grip called a lewis. Greek builders were already cutting holes in temple blocks for lifting tongs in the late 6th century BC. The great beams over the Parthenon's columns in Athens weigh about 9 tonnes each.",
+      "source": "Lifting holes in surviving temple blocks; Landels' study of ancient engineering.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Roman treadwheel crane: Parts, tongs or lewis; Real failure modes; The look of the room; Fact-check: Greek cranes from the late 6th century BC, Parthenon architraves about 9 t)"
+      ],
+      "place": "the blocks and column drums in the quayside stone yard north of the builders' yard",
+      "hint": "just north of the yard, among the blocks"
+    },
+    {
+      "id": "amphorae",
+      "title": "The wine ship and its amphorae",
+      "text": "Wine, olive oil and fish sauce travelled in amphorae: tall clay jars with two handles and a pointed foot, packed tight in a ship's hold. Ships were even sized by how many amphorae they could carry. A Roman law of 218 BC barred senators from owning a sea-going ship that held more than 300 amphorae.",
+      "source": "The historian Livy records the law; shipwrecks full of amphorae lie all round the Mediterranean.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/advisors-verification.md (24. The lex Claudia (218): confirmed in Livy 21.63)",
+        "~/code/Turning Points/docs/research/how-it-worked.md (5. Carthage's trade goods: fish sauce and wine in amphorae)",
+        "general history (well established): amphorae as the Roman world's shipping jars"
+      ],
+      "place": "the second ship at the quay, where porters are carrying amphorae up into the stoa",
+      "hint": "at the quay, east of the crane"
+    },
+    {
+      "id": "mole-and-lighthouse",
+      "title": "The mole and the lighthouse",
+      "text": "The long stone mole breaks the waves so ships can lie safely in the harbour, and at night a fire on the lighthouse marks its mouth. Roman builders made a concrete with volcanic ash that set hard even under the sea; Vitruvius describes it. In the AD 40s the emperor Claudius began a great new harbour near Rome, at Ostia, with a lighthouse of its own.",
+      "source": "Vitruvius on building in the sea, Roman historians on Claudius' harbour, and remains of Roman harbours.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Roman harbour moles, underwater concrete with volcanic ash (Vitruvius book 5), Claudius' harbour at Portus near Ostia"
+      ],
+      "place": "the mole and lighthouse across the harbour to the north-west, seen from the west end of the quay by the landing stair",
+      "hint": "look out to sea from the quay's west end"
+    },
+    {
+      "id": "warehouse",
+      "title": "The warehouse",
+      "text": "Big warehouses, horrea, held grain, oil and wine between ship and market, their thick walls keeping the goods cool and dry. The geographer Strabo, writing in this century, calls Sicily the storehouse of Rome for its grain, though by his time Egypt and Africa were sending Rome even more.",
+      "source": "Strabo's Geography, and the remains of Roman warehouses at Ostia and elsewhere.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/map-notes.md (5. Food tiers: eastern Sicily, Strabo 6.2.7, 'storehouse of Rome')",
+        "~/code/Turning Points/docs/research/map.json (SI_EAST food_justification)",
+        "general history (well established): Roman horrea; Egypt and Africa as Rome's main grain suppliers under the emperors"
+      ],
+      "place": "the warehouse east of the yard, facing the main street",
+      "hint": "east of the yard, on the main street"
+    },
+    {
+      "id": "stoa",
+      "title": "The stoa",
+      "text": "A stoa is a long covered colonnade, a Greek idea: shade from the sun, shelter from the rain, rooms for shops and offices behind the columns, and a place to meet and talk. Greek towns built them beside their markets and harbours. The Stoic philosophers took their name from a painted stoa in Athens where their founder taught.",
+      "source": "Ruins of stoas in Greek cities, and ancient writers on the Stoics.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): the Greek stoa; the Stoics named from the Painted Stoa in Athens"
+      ],
+      "place": "the colonnade along the waterfront, facing the quay",
+      "hint": "the colonnade on the waterfront"
+    },
+    {
+      "id": "forum-market",
+      "title": "The forum and its market",
+      "text": "Stalls sell fish, pots, fruit and cloth, paid for in Roman coins: a silver denarius was worth four brass sestertii or sixteen copper asses. Rome came late to coins. Long before, Romans paid in weighed bronze, and modern scholars date the first denarius to about 211 BC, though the Roman writer Pliny gave an earlier date for Rome's first silver.",
+      "source": "Coins found where they were lost, and coins in the ruins of Morgantina in Sicily, destroyed in 211 BC.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/how-it-worked.md (7. Coinage on both sides: Rome; Crawford, the Morgantina evidence)",
+        "~/code/Turning Points/docs/research/advisors-verification.md (11. the denarius c. 211)",
+        "general history (well established): the coin values of the early empire (denarius, sestertius, as)"
+      ],
+      "place": "the stalls in the paved forum east of the warehouse",
+      "hint": "among the market stalls"
+    },
+    {
+      "id": "doric-temple",
+      "title": "The old Doric temple",
+      "text": "Greek settlers built temples like this in Sicily and southern Italy in the 6th and 5th centuries BC, and many still stand. Doric columns have no base and a plain, cushion-shaped top. The god's statue lived inside; sacrifices were made in the open, at the altar in front of the temple's east end.",
+      "source": "The standing temples of Agrigento, Segesta and Paestum, and Greek writers on worship.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): Greek Doric temples of Sicily and southern Italy; altars outside the east front"
+      ],
+      "place": "the temple on the rise to the south-east, with its altar before the east front",
+      "hint": "on the hill to the south-east"
+    },
+    {
+      "id": "water-mill",
+      "title": "The water mill",
+      "text": "The race brings fast water under the paddle wheel, and inside the mill house wooden gears set at right angles turn the wheel's motion into the flat spin of the upper millstone. Vitruvius described a mill like this about 25 BC. Grinding grain by hand took hours every day; a mill let the stream do that work.",
+      "source": "Vitruvius' description, and the remains of Roman mills such as the sixteen wheels at Barbegal in France, a century later.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Vitruvian water mill: History card; Fact-check)",
+        "~/code/InventorsHall/docs/data/inventions.json (vitruvian-water-mill card)"
+      ],
+      "place": "the mill house on its race beside the stream, to the west, read from the race's tail north of the house, where the wheel shows turning in its pit (the gears and stones are inside, not drawn)",
+      "hint": "west, by the stream"
+    },
+    {
+      "id": "water-screws",
+      "title": "The water screws",
+      "text": "Inside each sloping wooden tube a spiral of blades carries water upward as the tube turns, trodden round by a man on its casing. Vitruvius says to set it on the slope of a 3-4-5 triangle, about 37 degrees. The screw is credited to Archimedes of Syracuse, killed when the Romans took his city in 212 BC, though some scholars think it was already in use in Egypt.",
+      "source": "Vitruvius, the Greek historian Diodorus, and Livy on the fall of Syracuse.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Archimedes' screw: How it works; History card; Fact-check)",
+        "~/code/InventorsHall/docs/data/inventions.json (archimedes-screw card)",
+        "~/code/Turning Points/docs/research/cards-verification.md (row 73: Archimedes killed against orders, Livy 25.31)"
+      ],
+      "place": "the two screws lifting water from the race to the terraced garden on the hillside",
+      "hint": "west, on the terraced hillside"
+    },
+    {
+      "id": "donkey-mills",
+      "title": "The bakery's donkey mills",
+      "text": "Each mill is two stones of grey volcanic lava: a cone below, and an hourglass-shaped stone that fits over it. The timber bar through the hourglass's waist is for the donkey that walks round and round to turn it; grain poured into its top is ground between the stones, and flour falls out at the bottom for the oven next door. Pompeii, buried by Vesuvius in AD 79, had many bakeries with mills like these.",
+      "source": "Mills still standing in the bakeries of Pompeii.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): hourglass lava mills turned by donkeys in the bakeries of Pompeii"
+      ],
+      "place": "the three mills in the walled court of the bakery west of the yard, entered by its gate on the street; the mills stand idle (no donkey is drawn), their bars ready",
+      "hint": "west of the yard, behind the bakery"
+    },
+    {
+      "id": "fishing-boats",
+      "title": "The fishermen's boats",
+      "text": "Small boats like these work the bay with nets and lines. The seas round Sicily were known for tuna, and the strait by Messina for swordfish. Much of the catch was salted, or left to ferment in salt to make fish sauce, garum, which travelled in amphorae all over the Roman world.",
+      "source": "Ancient writers on Sicily's fisheries, and fish-salting works and fish-sauce jars found by archaeologists.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/map.json (SI_EAST, SI_NORTH goods_evidence: tuna, swordfish of the Strait)",
+        "~/code/Turning Points/docs/research/map-verification.md (10. 'garum' not an anachronism)",
+        "general history (well established): Roman fish salting and garum"
+      ],
+      "place": "the two boats drawn up on the beach at the stream's mouth, west of the quay, a net drying on its poles beside them",
+      "hint": "on the beach by the stream's mouth"
+    },
+    {
+      "id": "fountain-and-aqueduct",
+      "title": "The fountain and the aqueduct",
+      "text": "The water running here comes from the hills by the aqueduct, flowing gently downhill all the way; from the hillside above the town you can see its arches crossing the valley to the south-west. Most of an aqueduct ran in channels underground; arches were built only to cross valleys. Most people fill their jars at street fountains like this one. Rome's first aqueduct was built in 312 BC.",
+      "source": "The historian Livy on the first aqueduct, and Roman aqueducts that still stand.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/how-it-worked.md (10. Roads and the Via Appia: Livy 9.29, the road and the aqueduct, 312 BC)",
+        "general history (well established): Roman aqueducts running by gravity, mostly underground; street fountains"
+      ],
+      "place": "the street fountain on the back of the yard's arch; the houses hide the aqueduct from the street, but it shows across the valley to the south-west from the terraces and the upper town",
+      "hint": "on the street, behind the arch"
+    }
+  ],
+  "people": [
+    {
+      "id": "mason",
+      "role": "a mason",
+      "lines": [
+        "Mallet and chisel all day, with a set square and a plumb line to keep the faces true.",
+        "Before a block goes to the crane I cut the slot for the lewis, wider at the bottom than the top. Cut it straight and the grip slips out as the stone rises."
+      ],
+      "source": "Masons' tools are shown in Roman carvings; lifting slots survive in the blocks themselves.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Roman treadwheel crane: Real failure modes, lewis hole cut straight; The look of the room: Greek and Roman engineers)"
+      ],
+      "fits": "the masons bent over the blocks in the stone yard (who 'roman', act 'hoe', item 'sickle' = mallet and chisel)"
+    },
+    {
+      "id": "crane-treader",
+      "role": "a crane treader",
+      "lines": [
+        "We walk, the rope winds onto the axle, and the block climbs, very slowly.",
+        "Lowering is the dangerous part. It's our legs that hold the wheel: if we stopped or jumped out with a stone hanging, it would spin back and the stone would fall."
+      ],
+      "source": "Vitruvius describes the crane; the Haterii relief shows men in the wheel.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Roman treadwheel crane: Assembly step 8; How it works, speed; Real failure modes)"
+      ],
+      "fits": "the two men in the crane's treadwheel (who 'treader', at CRANE.wheel)"
+    },
+    {
+      "id": "porter",
+      "role": "a porter",
+      "lines": [
+        "Up the gangway with an amphora of wine on my shoulder, along the quay into the stoa, and back for the next one.",
+        "The pointed foot looks awkward on land, but in a ship's hold the jars pack tight together and don't roll about."
+      ],
+      "source": "Amphorae from shipwrecks, still stacked as they were stowed.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): amphorae stowed in ships' holds",
+        "~/code/InventorsHall/docs/js/worlds/classical.js (people: porters carrying amphorae from the wine ship into the stoa)"
+      ],
+      "fits": "the porters carrying amphorae from the wine ship (who 'roman', act 'carry', item 'jar', on the port loop)"
+    },
+    {
+      "id": "merchant",
+      "role": "a merchant",
+      "lines": [
+        "I count every jar off the ship and scratch the tally into the wax of my tablets. Smooth the wax over and they're ready to use again.",
+        "Sailing is for the summer months. In winter the sea is too rough, and few ships risk it."
+      ],
+      "source": "Wax tablets survive at Pompeii and elsewhere; Roman writers describe the sailing season.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Roman wax writing tablets; the closed winter sailing season",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (The look of the room: Greek and Roman engineers, wax tablets)"
+      ],
+      "fits": "the merchant counting the amphorae on the quay (who 'roman', act 'stand', item 'palette' = wax tablets)"
+    },
+    {
+      "id": "water-carrier",
+      "role": "a water carrier",
+      "lines": [
+        "The fountain never stops running: the aqueduct brings it down from the hills. Rich houses have their own pipes; the rest of us carry our water home in jars."
+      ],
+      "source": "Street fountains and lead water pipes found in Roman towns.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Roman street fountains fed by aqueducts; piped water for wealthier houses"
+      ],
+      "fits": "the women at the fountain and carrying jars up the lanes (who 'stola', act 'stand' or 'carry', item 'jar')"
+    },
+    {
+      "id": "miller",
+      "role": "a miller",
+      "lines": [
+        "This sack of flour is for the bakery down the street. At our mill the stream turns the stones, so we grind far more than people working hand mills ever could."
+      ],
+      "source": "Vitruvius describes the water mill.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Vitruvian water mill: History card, why it mattered)"
+      ],
+      "fits": "the miller walking a sack of flour to the bakery (who 'roman', act 'walk', item 'sheaf' = a sack)"
+    },
+    {
+      "id": "screw-treader",
+      "role": "a screw treader",
+      "lines": [
+        "I stand on the casing and walk, and the whole screw turns under my feet. After a few turns the water starts gushing out at the top into the garden channel.",
+        "Turn it the wrong way and it carries the water back down. Set it too steep and the water just sloshes back out of the bottom."
+      ],
+      "source": "Vitruvius describes the screw; modern tests and reckonings show how it behaves.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Archimedes' screw: Assembly step 8; What working looks like; Real failure modes)"
+      ],
+      "fits": "the men treading the screws on the hillside (who 'treader', at each SCREW)"
+    },
+    {
+      "id": "priest",
+      "role": "a priest",
+      "lines": [
+        "The temple is the god's house, and the statue lives inside. Our offerings are made out here at the altar, in the open, before the temple's door.",
+        "The temple was old long before Rome came. People of this town have worshipped here for centuries."
+      ],
+      "source": "Greek temples with their altars still standing before them, and ancient writers on worship.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Greek temples and their outdoor altars in Sicily and southern Italy"
+      ],
+      "fits": "the priest at the altar in white (who 'roman', act 'stand', item 'staff', at ALTAR)"
+    },
+    {
+      "id": "fisherman",
+      "role": "a fisherman",
+      "lines": [
+        "Mending nets is half a fisherman's life. What we don't sell fresh in the market goes to be salted, or made into fish sauce."
+      ],
+      "source": "Fish-salting works and fish-sauce jars found by archaeologists round the Mediterranean.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Roman fish salting and garum",
+        "~/code/Turning Points/docs/research/how-it-worked.md (5. Carthage's trade goods: salted fish and fish sauce)"
+      ],
+      "fits": "the fisherman sitting at his nets on the beach (who 'sailor', act 'sit', near the stream's mouth)"
+    }
+  ]
+}

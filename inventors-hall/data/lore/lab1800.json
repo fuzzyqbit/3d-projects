@@ -1,0 +1,310 @@
+{
+  "id": "lab1800",
+  "era": {
+    "name": "London's West End, about 1826",
+    "in": "on the gas-lit London street",
+    "summary": "In the 1820s gas lamps were taking the place of oil lamps on many West End streets. Carriages, hackney coaches and the new cabs rattled over granite setts past terraces of brick and stucco, where families lived upstairs and their servants worked below. Learned institutions drew crowds to evening lectures on the newest science, and electricity and magnetism were the talk of the day.",
+    "source": "From the Royal Institution's history and well-established London history.",
+    "refs": [
+      "~/code/Eureka/docs/research/clubs-events.md (A2. London: the Royal Institution; Public lectures)",
+      "~/code/InventorsHall/docs/research/labs.md (lab1800: the rooms' look; Furniture and light)",
+      "general history (well established): gas street lighting in London from 1807; the cabriolet for hire from 1823"
+    ]
+  },
+  "sights": [
+    {
+      "id": "the-institution",
+      "title": "The institution",
+      "text": "This front is modelled on the Royal Institution in Albemarle Street. It was founded in 1799 to spread useful inventions and teach science for everyday life, and its lectures began in March 1800. Its real front of giant columns was only added in 1838, so this street borrows that look about a dozen years early.",
+      "source": "The Institution's own records and its history; the 1838 front is well-established architectural history.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (A2, Founding: Rumford's proposal, 7 March 1799, first lecture March 1800)",
+        "general history (well established): the Royal Institution's columned front on Albemarle Street was built in 1838"
+      ],
+      "place": "the institution's front of columns, the frieze and the great middle door",
+      "hint": "the great front of columns"
+    },
+    {
+      "id": "the-discourse-bill",
+      "title": "Tonight's discourse",
+      "text": "The bill by the door announces a Friday Evening Discourse. At the Royal Institution these talks grew out of evening meetings in 1825 and became a regular series in 1826, with 17 that season. Tonight's subject, electromagnetic rotations, goes back to 1821, when Michael Faraday made a wire carrying a current turn round a magnet there.",
+      "source": "The Royal Institution's history and its biographer's records of the Discourses.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (A2, Public lectures: Friday Evening Discourses)",
+        "~/code/Eureka/docs/research/people-london.md (Michael Faraday, Partners and rivals: 1821 rotations)",
+        "general history (well established): in Faraday's 1821 rotations a current-carrying wire circled a magnet"
+      ],
+      "place": "the framed bill for tonight's discourse beside the institution's doors (one in each bay beside the side doors; anchored at the east one, on the terrace)",
+      "hint": "a notice beside the doors"
+    },
+    {
+      "id": "the-gas-lamps",
+      "title": "The gas lamps",
+      "text": "Gas lighting reached Pall Mall in 1807, and by the early 1820s most West End streets had it. The gas is made at a gasworks by heating coal in closed iron vessels, leaving coke, and it flows to the lamps through iron pipes under the street. A good share of coal gas is hydrogen: the same inflammable air the battery frees from water in the laboratory.",
+      "source": "Well-established history of London's gas lighting; the chemistry of coal gas is standard.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/js/worlds/lab1800.js (header: Period)",
+        "~/code/InventorsHall/docs/research/labs.md (lab1800: splitting-water; Furniture and light: gas lighting spreading in London)",
+        "general history (well established): coal gas made in retorts and piped under the streets; it is rich in hydrogen"
+      ],
+      "place": "the gas lamp on its iron post by the north kerb just east of the steps, one of those along both kerbs",
+      "hint": "along the kerbs, lit at dusk"
+    },
+    {
+      "id": "the-carriage-by-the-steps",
+      "title": "A carriage waiting",
+      "text": "A gentleman's carriage waits by the steps until the lecture ends. When Humphry Davy lectured at the Royal Institution, from 1801, so many carriages came to hear him that the Institution says Albemarle Street was made a one-way street.",
+      "source": "The Royal Institution's own account; no document from Davy's time has been found for it.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (A2, Public lectures: Albemarle Street one-way; the card wording given there)"
+      ],
+      "place": "the gentleman's carriage and its pair by the north kerb just east of the steps",
+      "hint": "by the kerb near the steps"
+    },
+    {
+      "id": "the-lecture-theatre",
+      "title": "A full house",
+      "text": "Lit windows mean the lecture rooms are in use. The Royal Institution's lecture theatre, designed in 1800, was built for about 1,000 people, and Davy's audiences came close to filling it. In 1808-09 its members paid for a giant battery of 2,000 pairs of plates: the pile you build in the laboratory, grown huge.",
+      "source": "The Royal Institution's history and its 1871 history by Bence Jones; Davy's own book.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (A2, Public lectures: theatre for about 1,000; Davy's great battery: subscription 1808, 2,000 double plates)",
+        "~/code/InventorsHall/docs/data/experiments.json (volta-pile card)"
+      ],
+      "place": "the institution's lit first-floor windows, read from the north pavement west of the steps",
+      "hint": "the lit windows of the institution"
+    },
+    {
+      "id": "the-hackney-stand",
+      "title": "The hackney coach stand",
+      "text": "Hackney coaches, for anyone to hire, had been licensed in London since the 1600s. Many were worn-out gentlemen's carriages sold on, pulled by tired horses. They waited in line at a stand like this one, where a waterman watered the horses at the trough.",
+      "source": "Well-established history of London's hackney carriages.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): licensed hackney coaches in London from the mid-1600s, often second-hand private carriages; watermen at the stands"
+      ],
+      "place": "the hackney coach and its pair at the stand by the north kerb, the trough and pump",
+      "hint": "the coach stand by the trough"
+    },
+    {
+      "id": "the-cab",
+      "title": "The new cab",
+      "text": "The cab, short for cabriolet, is a light two-wheeled carriage with a folding hood, pulled by one horse. Cabs came onto London's streets for hire in 1823. Lighter and quicker than a hackney coach, they carried a passenger or two, while the driver sat outside the hood on a little seat of his own.",
+      "source": "Well-established history of London's cabs.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/js/worlds/lab1800.js (header: the cab (cabriolet) came to London in 1823)",
+        "general history (well established): cabriolets licensed for hire in London from 1823; the name 'cab'"
+      ],
+      "place": "the cab going its round along the street and the lane, read from the south pavement where it turns between the street and the lane",
+      "hint": "a light carriage going round"
+    },
+    {
+      "id": "the-areas",
+      "title": "Areas and coal holes",
+      "text": "Most houses here have a sunken yard behind their railings, called the area. Steps lead down to the servants' door and the basement kitchen. Under the pavement are vaults for coal, filled through a round iron lid in the pavement. London's coal came by sea from the coalfields of the North East, and its smoke blackened every wall.",
+      "source": "Many such houses survive in London; well-established history of the Georgian terrace.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): areas, basement kitchens, coal vaults under the pavement and coal holes in London terraces; sea-borne coal from the North East"
+      ],
+      "place": "the railings and sunken areas in front of the terraces (the shops are built out over theirs); read from the north pavement east of the institution, over the coal holes",
+      "hint": "behind the railings, below the street"
+    },
+    {
+      "id": "the-terraces",
+      "title": "Brick and stucco terraces",
+      "text": "These terraces are built of London stock brick, yellow-brown bricks made from the clay round London, darkened by coal smoke. Some fronts are covered in stucco, a smooth render painted to look like stone, which was very much in fashion in the 1820s. Behind the tall sash windows, families lived on the upper floors.",
+      "source": "Hundreds of these terraces still stand in London.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): London stock brick; painted stucco fronts fashionable in the 1810s-1820s"
+      ],
+      "place": "the terraces of brick and stucco houses on both sides of the street",
+      "hint": "the houses on either side"
+    },
+    {
+      "id": "the-bow-windows",
+      "title": "Bow-windowed shops",
+      "text": "Shop windows were made of many small panes of glass held in wooden bars, because big sheets of plate glass were still very costly. Shopkeepers were early users of gas lighting, which showed off their goods after dark. Here a bookseller, a chemist and druggist, a watchmaker and a pastry cook have shops in the terraces.",
+      "source": "Surviving shopfronts and well-established history of London shops.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): small-paned shop windows before cheap plate glass; gas lighting taken up early by shops",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1800.js (FASCIA: the shops' trades)"
+      ],
+      "place": "the shops with bow windows built out to the pavement; read at the bookseller's and the chemist's across from the institution (the watchmaker and the pastry cook are further along the south row)",
+      "hint": "the lit shop windows"
+    },
+    {
+      "id": "the-watch-box",
+      "title": "The watchman's box",
+      "text": "London has no police for the whole city yet, only a few Bow Street patrols and the river police on the Thames. Each parish pays its own night watchmen, who walk their beat, call the hour and shelter in a little box like this one. In 1829 Parliament set up the Metropolitan Police, and the old parish watch came to an end.",
+      "source": "Well-established history of London's policing; the 1829 Act is on record.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): parish watchmen and watch boxes; the Bow Street patrols and the Thames (Marine) Police of 1798; the Metropolitan Police Act of 1829",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1800.js (header: no police, the parish watch has a box)"
+      ],
+      "place": "the watchman's box by the north kerb near the east end",
+      "hint": "a little wooden box by the kerb"
+    },
+    {
+      "id": "the-church-portico",
+      "title": "The church portico",
+      "text": "At the west end of the street stands a church with a portico of columns like a temple front, and a steeple rising behind it. Many London churches built in the 1700s look like this, St Martin-in-the-Fields among them. Its clock tells the street the time.",
+      "source": "Many such churches still stand in London.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): 18th-century London churches with porticoes and steeples, such as St Martin-in-the-Fields (1720s)"
+      ],
+      "place": "the church's portico, steps and steeple at the west end of the street",
+      "hint": "at the west end of the street"
+    },
+    {
+      "id": "the-mews",
+      "title": "The mews",
+      "text": "Behind the grand houses, down a lane, lies a mews: stables and coach houses round a cobbled yard. Hay is kept in the lofts, and the coachmen and grooms live in the rooms above. A family that kept a carriage needed horses, harness, a coach house and the men to look after them all.",
+      "source": "Many London mews survive, now mostly turned into houses.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): London mews of stables and coach houses with grooms' and coachmen's rooms above"
+      ],
+      "place": "the mews court through the arch at the end of the lane",
+      "hint": "down the lane, through the arch"
+    }
+  ],
+  "people": [
+    {
+      "id": "lamplighter",
+      "role": "a lamplighter",
+      "lines": [
+        "Every evening at dusk I go my round with my ladder. I climb to each lamp, turn on the gas and put a flame to it.",
+        "Before it's light I come round again to put them all out. Not long ago these posts held oil lamps that had to be filled and trimmed every day."
+      ],
+      "source": "Well-established history of London's street lighting.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): lamplighters with ladders lit and put out street lamps; oil lamps before gas",
+        "~/code/InventorsHall/docs/js/worlds/lab1800.js (streetPeople: the lamplighter, his ladder on his shoulder)"
+      ],
+      "fits": "the lamplighter walking the south pavement (who 'work', act 'walk', item 'hoe' standing in for his ladder)"
+    },
+    {
+      "id": "crossing-sweeper",
+      "role": "a crossing sweeper",
+      "lines": [
+        "I sweep a clean path across the road through the mud and the horse dung, so ladies and gentlemen can cross without spoiling their shoes.",
+        "Nobody pays me a wage. I live on whatever coins people give me as they pass, and a lecture night brings plenty of people."
+      ],
+      "source": "Crossing sweepers are described in many accounts of 19th-century London.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): crossing sweepers in London, living on tips"
+      ],
+      "fits": "the crossing sweeper at work before the institution (who 'work', act 'hoe', item 'sickle' standing in for the broom)"
+    },
+    {
+      "id": "muffin-man",
+      "role": "a muffin man",
+      "lines": [
+        "Muffins, hot muffins! I carry them on a tray on my head under a cloth to keep them warm."
+      ],
+      "source": "London's muffin men, with their trays and bells, are described in many 19th-century accounts.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): muffin men selling in London streets with a tray on the head and a bell"
+      ],
+      "fits": "the muffin man along the south pavement (who 'work', act 'carry', item 'basket')"
+    },
+    {
+      "id": "watchman",
+      "role": "a watchman",
+      "lines": [
+        "I'm the parish watchman. All night I walk my beat, try the doors and call out the hour, and when it rains I take shelter in my box.",
+        "If there's trouble I spring my rattle, and the next watchman comes running."
+      ],
+      "source": "Well-established history of London's parish watch before 1829.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): parish watchmen calling the hour, their boxes and rattles, before the Metropolitan Police (1829)"
+      ],
+      "fits": "the watchman standing by his box (who 'work', act 'stand', item 'staff', at [70.1, 6.8])"
+    },
+    {
+      "id": "waterman",
+      "role": "a waterman",
+      "lines": [
+        "I'm the waterman at the coach stand. I fill the trough from the pump and water the horses, and I open the coach doors for the passengers in hope of a tip."
+      ],
+      "source": "Watermen at London's coach stands are described in accounts of the period.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): watermen employed at London hackney coach stands to water the horses"
+      ],
+      "fits": "the waterman at the trough by the coach stand (who 'work', act 'pour', item 'pot', at [55.4, 9.2])"
+    },
+    {
+      "id": "coachman",
+      "role": "a coachman",
+      "lines": [
+        "My master and mistress are inside at the lecture, so I wait here at the horses' heads until they come out.",
+        "I live over the coach house in the mews. The carriage and the horses are my charge, morning and night."
+      ],
+      "source": "Well-established history of London households that kept a carriage.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): coachmen of private carriages, living over the coach house in the mews"
+      ],
+      "fits": "the carriage's coachman standing by his horses (who 'work', act 'stand', at [10.2, 8.3])"
+    },
+    {
+      "id": "porter",
+      "role": "a porter",
+      "lines": [
+        "I keep the door here. On lecture nights the gentlemen and ladies come up the steps together, and their carriages wait in the street until it's over.",
+        "The theatre inside was built for about a thousand people, so on a popular night it takes a while to fill."
+      ],
+      "source": "The Royal Institution's history records its theatre and its crowds.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (A2, Public lectures: theatre built for about 1,000; carriages at the lectures)"
+      ],
+      "fits": "the porter in livery at the institution's door (who 'coat', act 'stand', at [-5.4, 2.1]; he carries talk: 'porter')"
+    },
+    {
+      "id": "lecture-goer",
+      "role": "a lecture-goer",
+      "lines": [
+        "I've come for the Friday evening discourse. Ladies come to the lectures here as well as gentlemen, and tonight it's electricity and magnetism.",
+        "Ever since a compass needle was seen to swing beside a wire carrying a current, in 1820, people talk of little else. Last year a man showed a magnet of iron and wire that held weights only while the current ran."
+      ],
+      "source": "Royal Institution lectures drew women as well as men; Ørsted's 1820 find and Sturgeon's 1825 magnet are well recorded.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (electromagnet card: Ørsted 1820; Sturgeon 1825)",
+        "~/code/Eureka/docs/research/clubs-events.md (A2, Public lectures: Friday Evening Discourses regular from 1826)",
+        "general history (well established): women attended Royal Institution lectures"
+      ],
+      "fits": "the ladies and gentlemen standing and talking by the steps (who 'gown' or 'coat', act 'stand', at [-11.6, 4.6], [10.8, 4.4] and beside them)"
+    },
+    {
+      "id": "groom",
+      "role": "a groom",
+      "lines": [
+        "I look after the horses in the mews: water and feed them, groom them and muck out the stalls.",
+        "The dung goes in the pit in the court until a cart takes it away, often out to the market gardens round London."
+      ],
+      "source": "Well-established history of London's mews and stables.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): grooms in London mews; stable manure carted out to market gardens"
+      ],
+      "fits": "the groom at the pump in the mews court (who 'work', act 'pour', item 'pot', at [-28.6, 48.3])"
+    }
+  ]
+}

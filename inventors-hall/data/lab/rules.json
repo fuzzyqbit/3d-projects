@@ -1,0 +1,1358 @@
+[
+ {
+  "id": "zinc-vitriol",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "zinc",
+   "vitriol"
+  ],
+  "when": {},
+  "consumes": {
+   "zinc": 1,
+   "vitriol": 1
+  },
+  "produces": {
+   "white-vitriol": 1,
+   "hydrogen": 1
+  },
+  "seen": "The zinc fizzes steadily and dissolves. Bubbles of {hydrogen} rise through the liquid.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md B #5",
+   "docs/research/entries-early.md #5"
+  ],
+  "certainty": "high",
+  "cue": "bubbles",
+  "safety": "In real life: acids burn skin and eyes, and the gas catches fire easily. Chemists do this with eye protection, never at home."
+ },
+ {
+  "id": "iron-vitriol",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "iron",
+   "vitriol"
+  ],
+  "when": {},
+  "consumes": {
+   "iron": 1,
+   "vitriol": 1
+  },
+  "produces": {
+   "green-vitriol": 1,
+   "hydrogen": 1
+  },
+  "seen": "The iron fizzes gently and the liquid turns pale green. Bubbles of {hydrogen} rise.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md B #5"
+  ],
+  "certainty": "high",
+  "cue": "bubbles",
+  "safety": "In real life: acids burn skin and eyes, and the gas catches fire easily. Chemists do this with eye protection, never at home."
+ },
+ {
+  "id": "zinc-spirit",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "zinc",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {
+   "zinc": 1,
+   "spirit-of-salt": 2
+  },
+  "produces": {
+   "zinc-chloride": 1,
+   "hydrogen": 1
+  },
+  "seen": "The zinc fizzes briskly and dissolves. Bubbles of {hydrogen} rise through the liquid.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md B #5"
+  ],
+  "certainty": "high",
+  "cue": "bubbles",
+  "safety": "In real life: acids burn skin and eyes, and the gas catches fire easily. Chemists do this with eye protection, never at home."
+ },
+ {
+  "id": "iron-spirit",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "iron",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {
+   "iron": 1,
+   "spirit-of-salt": 2
+  },
+  "produces": {
+   "iron-chloride": 1,
+   "hydrogen": 1
+  },
+  "seen": "The iron fizzes gently and the liquid turns pale green. Bubbles of {hydrogen} rise.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md B #5"
+  ],
+  "certainty": "high",
+  "cue": "bubbles",
+  "safety": "In real life: acids burn skin and eyes, and the gas catches fire easily. Chemists do this with eye protection, never at home."
+ },
+ {
+  "id": "chalk-spirit",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "chalk",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {
+   "chalk": 1,
+   "spirit-of-salt": 2
+  },
+  "produces": {
+   "calcium-chloride": 1,
+   "water": 1,
+   "carbon-dioxide": 1
+  },
+  "seen": "The chalk fizzes hard and disappears. {carbon-dioxide} bubbles off.",
+  "sources": [
+   "docs/research/lab-reactions.md A.2",
+   "docs/research/lab-reactions.md B #4"
+  ],
+  "certainty": "high",
+  "cue": "bubbles",
+  "safety": "In real life: acids burn skin and eyes, and the gas catches fire easily. Chemists do this with eye protection, never at home."
+ },
+ {
+  "id": "calx-heat",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "red-calx"
+  ],
+  "when": {
+   "minTemp": 500
+  },
+  "consumes": {
+   "red-calx": 2
+  },
+  "produces": {
+   "mercury": 2,
+   "oxygen": 1
+  },
+  "seen": "As the red powder is heated, shiny drops of {mercury} gather on the cool glass, and {oxygen} comes off.",
+  "sources": [
+   "docs/research/lab-reactions.md A.5",
+   "docs/research/lab-reactions.md B #8",
+   "docs/research/entries-early.md #8"
+  ],
+  "certainty": "high",
+  "cue": "drip",
+  "safety": "In real life: mercury vapour is poisonous. Never try this at home."
+ },
+ {
+  "id": "gunpowder",
+  "tier": "exception",
+  "trigger": "flame",
+  "inputs": [
+   "saltpetre",
+   "charcoal",
+   "sulfur"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Burns fiercely. This is how gunpowder works.",
+  "sources": [
+   "docs/research/lab-reactions.md (owner decision recorded in the design spec, 2026-11-16)"
+  ],
+  "certainty": "high",
+  "cue": "burn",
+  "safety": "In real life: this mixture has killed and maimed people who made it. Never try it."
+ },
+ {
+  "id": "hydrogen-pop",
+  "tier": "pair",
+  "trigger": "flame",
+  "inputs": [
+   "hydrogen"
+  ],
+  "when": {
+   "withAir": true
+  },
+  "consumes": {
+   "hydrogen": 2
+  },
+  "produces": {
+   "water": 2
+  },
+  "seen": "It goes off with a loud pop: {hydrogen} mixed with air explodes when lit, using up part of the air. A mist of water is left on the glass.",
+  "sources": [
+   "docs/research/lab-reactions.md A.6",
+   "docs/research/lab-reactions.md A.10",
+   "docs/research/entries-early.md #5"
+  ],
+  "certainty": "high",
+  "fromAir": {
+   "oxygen": 1
+  },
+  "cue": "pop",
+  "safety": "In real life: a larger amount shatters glass. Never try this at home.",
+  "states": {
+   "hydrogen": "gas"
+  }
+ },
+ {
+  "id": "hydrogen-burn",
+  "tier": "pair",
+  "trigger": "flame",
+  "inputs": [
+   "hydrogen"
+  ],
+  "when": {
+   "withAir": false
+  },
+  "consumes": {
+   "hydrogen": 2
+  },
+  "produces": {
+   "water": 2
+  },
+  "seen": "With no air mixed in, {hydrogen} does not explode. It burns quietly with a pale flame that is hard to see, using up part of the air around it, and leaves a dew of water.",
+  "sources": [
+   "docs/research/lab-reactions.md A.6",
+   "docs/research/lab-substances.md B1b (Hydrogen)"
+  ],
+  "certainty": "high",
+  "fromAir": {
+   "oxygen": 1
+  },
+  "cue": "burn",
+  "states": {
+   "hydrogen": "gas"
+  }
+ },
+ {
+  "id": "oxygen-splint",
+  "tier": "pair",
+  "trigger": "splint",
+  "inputs": [
+   "oxygen"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "The glowing splint flares up brightly in {oxygen}.",
+  "sources": [
+   "docs/research/lab-reactions.md B #8",
+   "docs/research/entries-early.md #8"
+  ],
+  "certainty": "high",
+  "cue": "flare"
+ },
+ {
+  "id": "oxygen-flame",
+  "tier": "pair",
+  "trigger": "flame",
+  "inputs": [
+   "oxygen"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "A candle burns in {oxygen} with a far brighter flame than it does in air.",
+  "sources": [
+   "docs/research/lab-reactions.md B #8",
+   "docs/research/entries-early.md #8"
+  ],
+  "certainty": "high",
+  "cue": "flare"
+ },
+ {
+  "id": "fixed-air-flame",
+  "tier": "inert",
+  "trigger": "flame",
+  "inputs": [
+   "carbon-dioxide"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "The flame goes out at once in {carbon-dioxide}.",
+  "sources": [
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B1b (Carbon dioxide)"
+  ],
+  "certainty": "high",
+  "cue": "out"
+ },
+ {
+  "id": "fixed-air-splint",
+  "tier": "inert",
+  "trigger": "splint",
+  "inputs": [
+   "carbon-dioxide"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "The glowing splint goes out at once in {carbon-dioxide}.",
+  "sources": [
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B1b (Carbon dioxide)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "nitrogen-flame",
+  "tier": "inert",
+  "trigger": "flame",
+  "inputs": [
+   "nitrogen"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "The flame goes out in {nitrogen}.",
+  "sources": [
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B1b (Nitrogen)"
+  ],
+  "certainty": "high",
+  "cue": "out"
+ },
+ {
+  "id": "nitrogen-splint",
+  "tier": "inert",
+  "trigger": "splint",
+  "inputs": [
+   "nitrogen"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "The glowing splint goes out in {nitrogen}.",
+  "sources": [
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B1b (Nitrogen)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "hydrogen-valve",
+  "tier": "process",
+  "trigger": "expand",
+  "inputs": [
+   "hydrogen"
+  ],
+  "when": {
+   "minAtm": 180,
+   "maxTemp": -205
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "The squeezed, chilled {hydrogen} roars out through the valve and cools itself as it spreads. Clear drops run down the glass: it has turned liquid. Dewar later measured it at −252.5 °C with gas thermometers (published in 1901); today’s value is −252.8 °C.",
+  "sources": [
+   "docs/research/entries-late.md #37",
+   "docs/research/lab-substances.md B1 (Hydrogen)"
+  ],
+  "certainty": "medium",
+  "setTemp": -252.8,
+  "cue": "drip",
+  "safety": "In real life: squeezed hydrogen can explode, and liquid air freezes skin in seconds. Chemists do this behind a safety screen.",
+  "states": {
+   "hydrogen": "gas"
+  }
+ },
+ {
+  "id": "hydrogen-valve-warm",
+  "tier": "inert",
+  "trigger": "expand",
+  "inputs": [
+   "hydrogen"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "The {hydrogen} rushes out through the valve and stays a gas. Letting a gas out like this only cools it enough to turn liquid when it is already very cold and tightly squeezed.",
+  "sources": [
+   "docs/research/entries-late.md #37",
+   "docs/research/lab-tools-spectra.md A1 (Cold)"
+  ],
+  "certainty": "medium",
+  "states": {
+   "hydrogen": "gas"
+  }
+ },
+ {
+  "id": "hydrogen-pump",
+  "tier": "process",
+  "trigger": "pump",
+  "inputs": [
+   "hydrogen"
+  ],
+  "when": {
+   "maxTemp": -252.8,
+   "tool": "air-pump"
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "As the pump pulls the vapour away, the liquid boils hard and cools itself further. Suddenly it turns into a white mass like frozen foam: solid {hydrogen}.",
+  "sources": [
+   "docs/research/entries-late.md #37",
+   "docs/research/lab-substances.md B1b (Hydrogen: Dewar, 1899)"
+  ],
+  "certainty": "medium",
+  "setTemp": -259.2,
+  "cue": "frost",
+  "states": {
+   "hydrogen": "liquid"
+  }
+ },
+ {
+  "id": "copper-vitriol-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "copper",
+   "vitriol"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Copper does not dissolve in oil of vitriol that has been thinned with water.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Copper)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "copper-spirit-of-salt-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "copper",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Copper does not dissolve in spirit of salt.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Copper)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "silver-vitriol-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "silver",
+   "vitriol"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Silver does not dissolve in oil of vitriol that has been thinned with water.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Silver)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "silver-spirit-of-salt-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "silver",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Silver does not dissolve in spirit of salt.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Silver)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "gold-vitriol-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "gold",
+   "vitriol"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Gold does not dissolve in oil of vitriol.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Gold)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "gold-spirit-of-salt-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "gold",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Gold does not dissolve in spirit of salt.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Gold)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "mercury-spirit-of-salt-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "mercury",
+   "spirit-of-salt"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Mercury does not dissolve in spirit of salt that has been thinned with water.",
+  "sources": [
+   "docs/research/lab-reactions.md A.1",
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Mercury)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "hydrogen-oxygen-bang",
+  "tier": "pair",
+  "trigger": "flame",
+  "inputs": [
+   "hydrogen",
+   "oxygen"
+  ],
+  "when": {},
+  "consumes": {
+   "hydrogen": 2,
+   "oxygen": 1
+  },
+  "produces": {
+   "water": 2
+  },
+  "seen": "The mixture of {hydrogen} and {oxygen} goes off with a sharp bang, and drops of water form on the glass.",
+  "states": {
+   "hydrogen": "gas",
+   "oxygen": "gas"
+  },
+  "cue": "bang",
+  "safety": "In real life: this mixture explodes violently and can shatter glass. Never try it.",
+  "sources": [
+   "docs/research/lab-reactions.md A.10 item 1"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "mercury-vitriol-inert",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "mercury",
+   "vitriol"
+  ],
+  "when": {},
+  "consumes": {},
+  "produces": {},
+  "seen": "Nothing happens. Mercury does not dissolve in oil of vitriol that has been thinned with water.",
+  "sources": [
+   "docs/research/lab-reactions.md section C",
+   "docs/research/lab-substances.md B2 (Mercury)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "limewater-fixed-air",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "limewater",
+   "carbon-dioxide"
+  ],
+  "when": {},
+  "states": {
+   "carbon-dioxide": "gas"
+  },
+  "consumes": {
+   "limewater": 1,
+   "carbon-dioxide": 1
+  },
+  "produces": {
+   "chalk": 1,
+   "water": 1
+  },
+  "seen": "The clear limewater turns milky: a fine white powder of chalk forms in it.",
+  "cue": "milky",
+  "sources": [
+   "docs/research/lab-reactions.md B #4",
+   "docs/research/lab-reactions.md A.12 item 3",
+   "docs/research/lab-substances.md B4 (Calcium hydroxide; limewater)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "chalk-heat",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "chalk"
+  ],
+  "when": {
+   "minTemp": 825
+  },
+  "consumes": {
+   "chalk": 1
+  },
+  "produces": {
+   "quicklime": 1,
+   "carbon-dioxide": 1
+  },
+  "seen": "In the fierce heat the chalk gives off {carbon-dioxide} and crumbles to {quicklime}, lighter than before.",
+  "cue": "crumble",
+  "sources": [
+   "docs/research/lab-reactions.md A.3",
+   "docs/research/lab-reactions.md B #4"
+  ],
+  "certainty": "high",
+  "safety": "In real life: quicklime burns skin and eyes, and gets very hot with water. Never try it at home."
+ },
+ {
+  "id": "manganese-spirit-cold",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "black-manganese-ore",
+   "spirit-of-salt"
+  ],
+  "when": {
+   "maxTemp": 39
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "In the cold the acid slowly turns dark brown, but hardly any gas comes off yet.",
+  "cue": "brown",
+  "sources": [
+   "docs/research/lab-reactions.md B #9"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "manganese-spirit",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "black-manganese-ore",
+   "spirit-of-salt"
+  ],
+  "when": {
+   "minTemp": 40
+  },
+  "consumes": {
+   "black-manganese-ore": 1,
+   "spirit-of-salt": 4
+  },
+  "produces": {
+   "manganese-chloride": 1,
+   "chlorine": 1,
+   "water": 2
+  },
+  "seen": "Warmed, the brown liquid fizzes and gives off a choking smell like warm aqua regia: {chlorine} comes off.",
+  "cue": "bubbles",
+  "sources": [
+   "docs/research/lab-reactions.md B #9"
+  ],
+  "certainty": "high",
+  "safety": "In real life: chlorine is a poisonous gas that attacks the lungs and eyes. Chemists make it only in a fume cupboard. Never try it at home."
+ },
+ {
+  "id": "phosphorus-air-glow",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "phosphorus",
+   "common-air"
+  ],
+  "when": {
+   "maxTemp": 29
+  },
+  "states": {
+   "common-air": "gas"
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "In the air the phosphorus glows a faint green and gives off a little white smoke.",
+  "cue": "glow",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Phosphorus (white))"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "phosphorus-air-burn",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "phosphorus",
+   "common-air"
+  ],
+  "when": {
+   "minTemp": 30
+  },
+  "states": {
+   "common-air": "gas"
+  },
+  "consumes": {
+   "phosphorus": 1,
+   "common-air": 25
+  },
+  "produces": {
+   "phosphorus-pentoxide": 1,
+   "nitrogen": 20
+  },
+  "seen": "The phosphorus catches fire and burns brightly in thick white fumes, then goes out. Most of the air is still there: {nitrogen}.",
+  "cue": "smoke",
+  "sources": [
+   "docs/research/lab-reactions.md B #7",
+   "docs/research/lab-reactions.md A.6"
+  ],
+  "certainty": "high",
+  "safety": "In real life: white phosphorus can catch fire by itself in warm air and causes terrible burns, so it is kept under water. Never try it at home."
+ },
+ {
+  "id": "limewater-nitrogen",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "limewater",
+   "nitrogen"
+  ],
+  "when": {},
+  "states": {
+   "nitrogen": "gas"
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "The limewater stays clear.",
+  "cue": "clear",
+  "sources": [
+   "docs/research/lab-reactions.md B #7"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "hydrogen-oxygen-spark",
+  "tier": "pair",
+  "trigger": "spark",
+  "inputs": [
+   "hydrogen",
+   "oxygen"
+  ],
+  "when": {},
+  "states": {
+   "hydrogen": "gas",
+   "oxygen": "gas"
+  },
+  "consumes": {
+   "hydrogen": 2,
+   "oxygen": 1
+  },
+  "produces": {
+   "water": 2
+  },
+  "seen": "The spark sets off {hydrogen} and {oxygen} with a flash, and dew forms on the inside of the glass.",
+  "cue": "dew",
+  "sources": [
+   "docs/research/lab-reactions.md B #11",
+   "docs/research/lab-reactions.md A.10 item 1"
+  ],
+  "certainty": "high",
+  "safety": "In real life: hydrogen and oxygen together explode violently and can shatter glass. Chemists use tiny amounts behind screens. Never try it."
+ },
+ {
+  "id": "phosphorus-open-heat",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "phosphorus"
+  ],
+  "when": {
+   "withAir": true,
+   "minTemp": 30
+  },
+  "fromAir": {
+   "oxygen": 5
+  },
+  "consumes": {
+   "phosphorus": 1
+  },
+  "produces": {
+   "phosphorus-pentoxide": 1
+  },
+  "seen": "In the open air the warm phosphorus catches fire by itself and burns fiercely in thick white fumes.",
+  "cue": "smoke",
+  "sources": [
+   "docs/research/lab-substances.md B5 (Phosphorus (white): ignites at about 30 °C in moist air)",
+   "docs/research/lab-reactions.md A.6",
+   "docs/research/lab-reactions.md D"
+  ],
+  "certainty": "high",
+  "safety": "In real life: white phosphorus can catch fire by itself in warm air and causes terrible burns, so it is kept under water. Never try it at home."
+ },
+ {
+  "id": "phosphorus-open-flame",
+  "tier": "pair",
+  "trigger": "flame",
+  "inputs": [
+   "phosphorus"
+  ],
+  "when": {
+   "withAir": true
+  },
+  "fromAir": {
+   "oxygen": 5
+  },
+  "consumes": {
+   "phosphorus": 1
+  },
+  "produces": {
+   "phosphorus-pentoxide": 1
+  },
+  "seen": "The phosphorus catches fire at once and burns fiercely in thick white fumes.",
+  "cue": "smoke",
+  "sources": [
+   "docs/research/lab-reactions.md A.6",
+   "docs/research/lab-reactions.md D"
+  ],
+  "certainty": "high",
+  "safety": "In real life: white phosphorus can catch fire by itself in warm air and causes terrible burns, so it is kept under water. Never try it at home."
+ },
+ {
+  "id": "hydrogen-oxygen-mix",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "hydrogen",
+   "oxygen"
+  ],
+  "when": {},
+  "states": {
+   "hydrogen": "gas",
+   "oxygen": "gas"
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "The two gases mix. Nothing happens until a flame or a spark sets them off.",
+  "sources": [
+   "docs/research/lab-reactions.md A.10 item 1"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "carbon-dioxide-squeezed",
+  "tier": "process",
+  "trigger": "compress",
+  "inputs": [
+   "carbon-dioxide"
+  ],
+  "when": {
+   "minAtm": 56.5,
+   "minTemp": -56.6,
+   "maxTemp": 20
+  },
+  "consumes": {
+   "carbon-dioxide": 1
+  },
+  "produces": {
+   "liquid-carbon-dioxide": 1
+  },
+  "seen": "Squeezed hard enough, {carbon-dioxide} turns into {liquid-carbon-dioxide}.",
+  "sources": [
+   "docs/research/lab-reactions.md B #22",
+   "docs/research/lab-tools-spectra.md A5b (Pressure)"
+  ],
+  "certainty": "medium",
+  "states": {
+   "carbon-dioxide": "gas"
+  },
+  "cue": "drip",
+  "safety": "In real life: gas squeezed this hard can burst its vessel. Chemists do this behind a safety screen. Never try it at home."
+ },
+ {
+  "id": "carbon-dioxide-jet",
+  "tier": "process",
+  "trigger": "expand",
+  "inputs": [
+   "liquid-carbon-dioxide"
+  ],
+  "when": {},
+  "consumes": {
+   "liquid-carbon-dioxide": 1
+  },
+  "produces": {
+   "carbon-dioxide": 1
+  },
+  "seen": "The liquid jets out. Most of it boils off at once and chills the rest into a white snow: {carbon-dioxide}, frozen solid. (In real life only part of it freezes and the rest escapes as gas; the lab keeps it all.)",
+  "sources": [
+   "docs/research/lab-reactions.md B #22"
+  ],
+  "certainty": "medium",
+  "setTemp": -78.5,
+  "cue": "snow",
+  "safety": "In real life: the jet is fiercely cold, and dry ice burns skin. Never try it at home."
+ },
+ {
+  "id": "oxygen-mist",
+  "tier": "process",
+  "trigger": "expand",
+  "inputs": [
+   "oxygen"
+  ],
+  "when": {
+   "minAtm": 200,
+   "maxTemp": -29
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "As the pressure is let go all at once, the {oxygen} cools itself so much that a mist of tiny drops fills the tube for a moment, then vanishes.",
+  "sources": [
+   "docs/research/brief-entries.md #29",
+   "docs/research/lab-tools-spectra.md A5b (Pressure)",
+   "docs/research/lab-reactions.md B #29 (the mist)"
+  ],
+  "certainty": "medium",
+  "states": {
+   "oxygen": "gas"
+  },
+  "cue": "mist",
+  "safety": "In real life: gas squeezed this hard can burst its vessel. Chemists do this behind a safety screen. Never try it at home."
+ },
+ {
+  "id": "red-lead-heat",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "red-lead"
+  ],
+  "when": {
+   "minTemp": 500
+  },
+  "consumes": {
+   "red-lead": 2
+  },
+  "produces": {
+   "lead-oxide": 6,
+   "oxygen": 1
+  },
+  "seen": "The red lead gives off {oxygen} and turns into {lead-oxide}, a yellow powder.",
+  "sources": [
+   "docs/research/lab-substances.md B4 (Lead(II,IV) oxide)",
+   "docs/research/lab-reactions.md A.5",
+   "docs/research/entries-early.md #3 (Hales heated red lead)"
+  ],
+  "certainty": "medium",
+  "cue": "bubbles",
+  "safety": "In real life: lead and its oxides are poisonous, and hot powders burn. Never try it at home."
+ },
+ {
+  "id": "tin-open-heat",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "tin"
+  ],
+  "when": {
+   "withAir": true,
+   "minTemp": 232
+  },
+  "consumes": {
+   "tin": 1
+  },
+  "produces": {
+   "tin-calx": 1
+  },
+  "seen": "The melted tin slowly turns into {tin-calx}, taking something from the air.",
+  "sources": [
+   "docs/research/lab-reactions.md B #10 (white tin calx in open air)",
+   "docs/research/lab-substances.md B4 (Tin(IV) oxide)"
+  ],
+  "certainty": "medium",
+  "fromAir": {
+   "oxygen": 1
+  }
+ },
+ {
+  "id": "tin-air-sealed",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "tin",
+   "common-air"
+  ],
+  "when": {
+   "withAir": false,
+   "minTemp": 232
+  },
+  "consumes": {
+   "tin": 1,
+   "common-air": 5
+  },
+  "produces": {
+   "tin-calx": 1,
+   "nitrogen": 4
+  },
+  "seen": "As the tin melts, a black powder forms and sinks under the metal: part of the tin has turned into {tin-calx}. The rest stays metal once the air in the vessel can give no more, and what is left of the air is {nitrogen}. (Heated in open air, the calx is white.)",
+  "sources": [
+   "docs/research/entries-early.md #10 (the 1774 memoir: \"la poudre noire ou chaux d’étain\")",
+   "docs/research/lab-reactions.md B #10"
+  ],
+  "certainty": "high",
+  "cue": "calx",
+  "safety": "In real life: a heated sealed vessel can burst. Never try it at home."
+ },
+ {
+  "id": "urine-boil-down",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "urine"
+  ],
+  "when": {
+   "minTemp": 100
+  },
+  "consumes": {
+   "urine": 1
+  },
+  "produces": {
+   "urine-paste": 1,
+   "water": 52
+  },
+  "seen": "The urine boils down, and what is left thickens into {urine-paste}.",
+  "sources": [
+   "docs/research/lab-reactions.md B #2"
+  ],
+  "certainty": "high",
+  "cue": "bubbles"
+ },
+ {
+  "id": "urine-paste-red-hot",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "urine-paste",
+   "water"
+  ],
+  "when": {
+   "minTemp": 800
+  },
+  "consumes": {
+   "urine-paste": 1
+  },
+  "produces": {
+   "phosphorus": 0.005,
+   "urine-slag": 1
+  },
+  "seen": "Red-hot, the paste gives off a vapour: {phosphorus}. Only a little comes from a great deal of urine. (The lab’s amounts only show that; nobody wrote down Brand’s.)",
+  "sources": [
+   "docs/research/lab-reactions.md B #2"
+  ],
+  "certainty": "medium",
+  "cue": "glow",
+  "safety": "In real life: phosphorus vapour catches fire in air and is poisonous. Never try it at home."
+ },
+ {
+  "id": "ammonia-muriatic-gas",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "ammonia",
+   "muriatic-gas"
+  ],
+  "when": {},
+  "consumes": {
+   "ammonia": 1,
+   "muriatic-gas": 1
+  },
+  "produces": {
+   "sal-ammoniac": 1
+  },
+  "seen": "The two gases meet in a thick white smoke that settles as {sal-ammoniac}, a white powder. Where the amounts match, no gas is left.",
+  "sources": [
+   "docs/research/lab-reactions.md B #17",
+   "docs/research/lab-reactions.md A.10 item 6"
+  ],
+  "certainty": "high",
+  "states": {
+   "ammonia": "gas",
+   "muriatic-gas": "gas"
+  },
+  "cue": "smoke",
+  "safety": "In real life: muriatic gas and ammonia are poisonous and attack the eyes and lungs. Never try it at home."
+ },
+ {
+  "id": "kelp-strong-vitriol",
+  "tier": "pair",
+  "trigger": "mix",
+  "inputs": [
+   "seaweed-ash-liquor",
+   "strong-vitriol"
+  ],
+  "when": {},
+  "consumes": {
+   "seaweed-ash-liquor": 2,
+   "strong-vitriol": 2
+  },
+  "produces": {
+   "iodine": 1,
+   "spent-liquor": 2
+  },
+  "seen": "The mixture gets hot. A black, shining powder comes down at once: {iodine}. A little violet vapour rises with the heat, and the sour {spent-liquor} gives off choking sulfurous fumes.",
+  "sources": [
+   "docs/research/lab-reactions.md B #18"
+  ],
+  "certainty": "medium",
+  "cue": "powder",
+  "safety": "In real life: strong oil of vitriol burns skin and spits when mixed, and the fumes are poisonous. Never try it at home."
+ },
+ {
+  "id": "iodine-violet",
+  "tier": "process",
+  "trigger": "heat",
+  "inputs": [
+   "iodine",
+   "spent-liquor"
+  ],
+  "when": {
+   "minTemp": 90
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "Warmed, {iodine} rises as a beautiful violet vapour and settles on the cooler glass as dark crystals with the shine of graphite.",
+  "sources": [
+   "docs/research/lab-reactions.md B #18 (Davy 1814; Clement 1813 via Weeks)",
+   "docs/research/lab-substances.md B (Iodine: readily sublimes)"
+  ],
+  "certainty": "medium",
+  "cue": "violet",
+  "alongside": [
+   "strong-vitriol",
+   "seaweed-ash-liquor"
+  ]
+ },
+ {
+  "id": "aluminium-chloride-potassium-cold",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "aluminium-chloride",
+   "potassium"
+  ],
+  "when": {
+   "maxTemp": 49
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "Mixed cold, the two lie side by side. Wöhler heated them to start the change.",
+  "sources": [
+   "docs/research/lab-reactions.md B #20",
+   "docs/research/brief-entries.md #20"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "aluminium-chloride-potassium",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "aluminium-chloride",
+   "potassium"
+  ],
+  "when": {
+   "minTemp": 50
+  },
+  "consumes": {
+   "aluminium-chloride": 1,
+   "potassium": 3
+  },
+  "produces": {
+   "aluminium": 1,
+   "potassium-chloride": 3
+  },
+  "seen": "Warmed, the mixture reacts fiercely as {potassium} takes the chlorine from {aluminium-chloride}. Once the salt is washed away, a grey powder is left: tiny grains of {aluminium}.",
+  "sources": [
+   "docs/research/lab-reactions.md B #20",
+   "docs/research/brief-entries.md #20"
+  ],
+  "certainty": "medium",
+  "cue": "burn",
+  "safety": "In real life: potassium bursts into flame with water, and aluminium chloride reacts violently with it. Never try it at home."
+ },
+ {
+  "id": "water-current",
+  "tier": "process",
+  "trigger": "current",
+  "inputs": [
+   "water"
+  ],
+  "when": {},
+  "consumes": {
+   "water": 2
+  },
+  "produces": {
+   "hydrogen": 2,
+   "oxygen": 1
+  },
+  "seen": "A plentiful stream of tiny bubbles rises from the − wire, and a smaller one from the + wire. Twice as much gas collects at the − wire as at the +: {hydrogen} at −, {oxygen} at +. It is slow: this is about as much as came in 13 hours.",
+  "sources": [
+   "docs/research/lab-reactions.md A.9 and B #14",
+   "docs/research/entries-late.md #14"
+  ],
+  "certainty": "high",
+  "limit": {
+   "water": 0.00695
+  },
+  "cue": "bubbles",
+  "states": {
+   "water": "liquid"
+  }
+ },
+ {
+  "id": "potash-current",
+  "tier": "process",
+  "trigger": "current",
+  "inputs": [
+   "caustic-potash"
+  ],
+  "when": {
+   "tool": "davy-battery",
+   "minTemp": 0,
+   "maxTemp": 40
+  },
+  "consumes": {
+   "caustic-potash": 4
+  },
+  "produces": {
+   "potassium": 4,
+   "oxygen": 1,
+   "water": 2
+  },
+  "seen": "The current melts the lump. Gas fizzes hard at the top, by the + wire, but none at the − side. There small globules with a shine like quicksilver appear: {potassium}. Some burst into bright flame; others tarnish under a white film. (In real life the gas and the globules form at different wires; the lab keeps them apart and lets nothing more happen.)",
+  "sources": [
+   "docs/research/lab-reactions.md A.9 and B #16"
+  ],
+  "certainty": "high",
+  "cue": "globules",
+  "safety": "In real life: potassium bursts into flame with water and air, and caustic potash burns skin. Never try it at home."
+ },
+ {
+  "id": "potash-water-current",
+  "tier": "pair",
+  "trigger": "current",
+  "inputs": [
+   "caustic-potash",
+   "water"
+  ],
+  "when": {},
+  "consumes": {
+   "water": 2
+  },
+  "produces": {
+   "hydrogen": 2,
+   "oxygen": 1
+  },
+  "seen": "Bubbles at both wires, and that is all: only the water splits, into {hydrogen} and {oxygen}. The potash in it is untouched.",
+  "sources": [
+   "docs/research/lab-reactions.md B #16"
+  ],
+  "certainty": "high",
+  "limit": {
+   "water": 0.00695
+  },
+  "alongside": [
+   "caustic-potash"
+  ],
+  "cue": "bubbles",
+  "states": {
+   "water": "liquid"
+  }
+ },
+ {
+  "id": "cleveite-acid",
+  "tier": "pair",
+  "trigger": "heat",
+  "inputs": [
+   "cleveite",
+   "vitriol"
+  ],
+  "when": {
+   "minTemp": 90
+  },
+  "consumes": {
+   "cleveite": 1
+  },
+  "produces": {
+   "cleveite-residue": 1,
+   "helium": 0.2
+  },
+  "seen": "Heated in the weak acid until it nearly boils (90 °C, the hottest the lab has facts for), the mineral gives off a good deal of gas: {helium}. (Ramsay also took out some nitrogen and oxygen; the lab leaves them out, and its amounts are its own.)",
+  "sources": [
+   "docs/research/lab-reactions.md B #31"
+  ],
+  "certainty": "medium",
+  "cue": "bubbles",
+  "safety": "In real life: uranium minerals give off radiation, and the people who first handled them did not know it could harm them. Never try it at home."
+ },
+ {
+  "id": "cleveite-acid-cold",
+  "tier": "inert",
+  "trigger": "mix",
+  "inputs": [
+   "cleveite",
+   "vitriol"
+  ],
+  "when": {
+   "maxTemp": 89
+  },
+  "consumes": {},
+  "produces": {},
+  "seen": "The black mineral sits in the cold acid; nothing shows yet.",
+  "sources": [
+   "docs/research/lab-reactions.md B #31"
+  ],
+  "certainty": "medium"
+ }
+]

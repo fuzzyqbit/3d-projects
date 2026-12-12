@@ -1,0 +1,3962 @@
+[
+ {
+  "id": "e5",
+  "entry": "e5",
+  "title": "Inflammable air",
+  "who": "Henry Cavendish",
+  "where": "London",
+  "year": 1766,
+  "known": [
+   "e3",
+   "e4"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough",
+   "balance"
+  ],
+  "shelf": [
+   "zinc",
+   "iron",
+   "tin",
+   "vitriol",
+   "spirit-of-salt"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Put some spelter (zinc) in the flask and pour on oil of vitriol thinned with water.",
+    "hint": "Put about 5 g of spelter in the flask, then about 50 g of oil of vitriol.",
+    "check": {
+     "type": "cue",
+     "cue": "bubbles"
+    }
+   },
+   {
+    "text": "Catch the gas in a jar turned upside down in a trough of water.",
+    "hint": "Use \"Collect the gas\" on the flask while it still holds gas.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "hydrogen"
+    }
+   },
+   {
+    "text": "Bring a flame to the jar of pure gas.",
+    "hint": "Use \"Bring a flame\" on the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "burn"
+    }
+   },
+   {
+    "text": "Add more spelter to the acid left in the flask, and bring a flame to the gas there, where it mixes with air.",
+    "hint": "Add more spelter to the acid left in the flask, then use \"Bring a flame\" on the flask without collecting the gas first.",
+    "check": {
+     "type": "cue",
+     "cue": "pop"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "zinc",
+    "grams": 5
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "vitriol",
+    "grams": 50
+   },
+   {
+    "type": "collect",
+    "from": "flask",
+    "into": "jar"
+   },
+   {
+    "type": "flame",
+    "vessel": "jar"
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "zinc",
+    "grams": 5
+   },
+   {
+    "type": "flame",
+    "vessel": "flask"
+   }
+  ],
+  "saw": "The same gas came off whichever acid he used. Alone it burned quietly. Mixed with air it went off with a bang.",
+  "numbers": [
+   "One ounce of zinc gave about 356 ounce measures of gas; iron gave about 412 and tin about 202.",
+   "Three parts of the gas to seven of air made \"a very loud noise\".",
+   "He weighed it at about 11 times lighter than air. Today’s figure is about 14 times.",
+   "Read to the Royal Society in 1766."
+  ],
+  "safety": "In real life: this gas mixed with air explodes, and the acid burns skin. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #5",
+   "docs/research/brief-entries.md #5"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e8",
+  "entry": "e8",
+  "title": "Oxygen",
+  "who": "Joseph Priestley",
+  "where": "Bowood, Wiltshire",
+  "year": 1774,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7"
+  ],
+  "tools": [
+   "furnace",
+   "burning-lens",
+   "water-trough",
+   "mercury-trough",
+   "balance"
+  ],
+  "shelf": [
+   "red-calx",
+   "mercury"
+  ],
+  "setup": [],
+  "jarOver": "mercury",
+  "steps": [
+   {
+    "text": "Put red calx of mercury in the retort.",
+    "hint": "Take red calx of mercury from the shelf and put it in the retort.",
+    "check": {
+     "type": "has",
+     "vessel": "retort",
+     "substance": "red-calx"
+    }
+   },
+   {
+    "text": "Heat it with sunlight through the burning lens until it reaches about 500 °C.",
+    "hint": "Use \"Heat or cool\" on the retort and choose 500 °C or more.",
+    "check": {
+     "type": "cue",
+     "cue": "drip"
+    }
+   },
+   {
+    "text": "Catch the gas in a jar over mercury.",
+    "hint": "Use \"Collect the gas\" on the retort.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "oxygen"
+    }
+   },
+   {
+    "text": "Lower a lit candle into the jar.",
+    "hint": "Use \"Bring a flame\" on the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "flare"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "retort",
+    "substance": "red-calx",
+    "grams": 20
+   },
+   {
+    "type": "setTemp",
+    "vessel": "retort",
+    "temp": 500
+   },
+   {
+    "type": "collect",
+    "from": "retort",
+    "into": "jar"
+   },
+   {
+    "type": "flame",
+    "vessel": "jar"
+   }
+  ],
+  "saw": "Drops of mercury, and a gas in which a candle burned \"with a remarkably vigorous flame\".",
+  "numbers": [
+   "His burning lens was 12 inches across.",
+   "He did this on 1 August 1774 and published it in 1775.",
+   "Carl Wilhelm Scheele in Sweden had made the same gas by 1772, but his book was not printed until 1777."
+  ],
+  "safety": "In real life: mercury and its red calx are poisonous, and hot mercury gives off poisonous vapour. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #8",
+   "docs/research/brief-entries.md #8"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e37",
+  "entry": "e37",
+  "title": "Liquid and solid hydrogen",
+  "who": "James Dewar",
+  "where": "Royal Institution, London",
+  "year": 1898,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e22",
+   "e29",
+   "e31"
+  ],
+  "tools": [
+   "ice-and-salt",
+   "furnace",
+   "air-pump",
+   "dry-ice",
+   "dry-ice-ether-pumped",
+   "liquid-air",
+   "liquid-air-pumped",
+   "compressor",
+   "vacuum-flask",
+   "balance"
+  ],
+  "shelf": [
+   "hydrogen",
+   "oxygen",
+   "nitrogen",
+   "carbon-dioxide",
+   "helium"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Fill the chamber with inflammable air (hydrogen).",
+    "hint": "Take inflammable air from the shelf and put it in the chamber.",
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "hydrogen"
+    }
+   },
+   {
+    "text": "Chill it with liquid air boiling under the air pump, to −205 °C.",
+    "hint": "Use \"Heat or cool\" on the chamber and go as cold as your tools allow.",
+    "check": {
+     "type": "tempAtMost",
+     "vessel": "chamber",
+     "temp": -205
+    }
+   },
+   {
+    "text": "Squeeze it to 180 atmospheres.",
+    "hint": "Use \"Squeeze\" on the chamber and choose 180.",
+    "check": {
+     "type": "atmAtLeast",
+     "vessel": "chamber",
+     "atm": 180
+    }
+   },
+   {
+    "text": "Open the valve. The gas rushes out and cools itself.",
+    "hint": "Use \"Open the valve\" on the chamber once it is both cold and squeezed.",
+    "needs": [
+     {
+      "type": "tempAtMost",
+      "vessel": "chamber",
+      "temp": -205
+     },
+     {
+      "type": "atmAtLeast",
+      "vessel": "chamber",
+      "atm": 180
+     }
+    ],
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "hydrogen",
+     "state": "liquid"
+    }
+   },
+   {
+    "text": "Pump the vapour away from the liquid until it freezes.",
+    "hint": "Use \"Pump\" on the chamber while it holds the liquid.",
+    "needs": [
+     {
+      "type": "has",
+      "vessel": "chamber",
+      "substance": "hydrogen",
+      "state": "liquid"
+     }
+    ],
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "hydrogen",
+     "state": "solid"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "hydrogen",
+    "grams": 5
+   },
+   {
+    "type": "setTemp",
+    "vessel": "chamber",
+    "temp": -205
+   },
+   {
+    "type": "compress",
+    "vessel": "chamber",
+    "atm": 180
+   },
+   {
+    "type": "expand",
+    "vessel": "chamber"
+   },
+   {
+    "type": "pump",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "A clear liquid dripping into the vacuum flask. Pumped, it turned into \"a white mass resembling frozen foam\".",
+  "numbers": [
+   "Squeezed to 180 atmospheres and chilled first to −205 °C.",
+   "About 20 cc of liquid collected on 10 May 1898.",
+   "Dewar later measured the liquid at −252.5 °C with gas thermometers (published in 1901). Today’s value is −252.8 °C.",
+   "It freezes at about −259 °C. Dewar froze it in 1899."
+  ],
+  "safety": "In real life: squeezed hydrogen can explode and liquid air freezes skin in seconds. Chemists do this behind a safety screen. Never try it at home.",
+  "sources": [
+   "docs/research/entries-late.md #37",
+   "docs/research/brief-entries.md #37"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e4",
+  "entry": "e4",
+  "title": "Fixed air",
+  "who": "Joseph Black",
+  "where": "Edinburgh",
+  "year": 1755,
+  "known": [
+   "e3"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough",
+   "balance"
+  ],
+  "shelf": [
+   "chalk",
+   "spirit-of-salt",
+   "limewater"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Pour spirit of salt on some chalk in the flask.",
+    "hint": "Put about 10 g of chalk in the flask, then about 50 g of spirit of salt.",
+    "check": {
+     "type": "cue",
+     "cue": "bubbles"
+    }
+   },
+   {
+    "text": "Catch the air that comes off in a jar turned upside down in a trough of water.",
+    "hint": "Use \"Collect the gas\" on the flask while it still holds gas.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "carbon-dioxide"
+    }
+   },
+   {
+    "text": "Bring a flame to the jar.",
+    "hint": "Use \"Bring a flame\" on the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "out"
+    }
+   },
+   {
+    "text": "Pour a little limewater into the jar.",
+    "hint": "Add about 20 g of limewater to the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "milky"
+    }
+   },
+   {
+    "text": "Heat chalk red-hot in the retort, and see what is left.",
+    "hint": "Put about 12 g of chalk in the retort, then heat the retort to 900 °C.",
+    "check": {
+     "type": "cue",
+     "cue": "crumble"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "chalk",
+    "grams": 10
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "spirit-of-salt",
+    "grams": 50
+   },
+   {
+    "type": "collect",
+    "from": "flask",
+    "into": "jar"
+   },
+   {
+    "type": "flame",
+    "vessel": "jar"
+   },
+   {
+    "type": "add",
+    "vessel": "jar",
+    "substance": "limewater",
+    "grams": 20
+   },
+   {
+    "type": "add",
+    "vessel": "retort",
+    "substance": "chalk",
+    "grams": 12
+   },
+   {
+    "type": "setTemp",
+    "vessel": "retort",
+    "temp": 900
+   }
+  ],
+  "saw": "Chalk in acid fizzed, and chalk heated fiercely crumbled to quicklime and lost almost half its weight. Both gave off the same air, which puts out a flame. Black called it fixed air. Later he used limewater, which turns milky with it, to show that the air we breathe out holds fixed air too.",
+  "numbers": [
+   "Two drams of chalk (120 grains) lost 52 grains when burned to quicklime: 43.3%. Today’s figure is 44.0%.",
+   "An ounce of magnesia alba, heated for about an hour, lost 7/12 of its weight.",
+   "Read in Edinburgh in 1755 and printed in 1756."
+  ],
+  "safety": "In real life: acid can splash, the hot solids burn, and limewater can be sucked back into a hot tube. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #4",
+   "docs/research/brief-entries.md #4",
+   "docs/research/entries-early.md #4"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e9",
+  "entry": "e9",
+  "title": "Chlorine",
+  "who": "Carl Wilhelm Scheele",
+  "where": "Uppsala",
+  "year": 1774,
+  "known": [
+   "e3"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough"
+  ],
+  "shelf": [
+   "black-manganese-ore",
+   "spirit-of-salt"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Pour spirit of salt on finely ground black manganese ore in the flask, and leave it in the cold.",
+    "hint": "Put some black manganese ore in the flask, then pour on spirit of salt.",
+    "check": {
+     "type": "cue",
+     "cue": "brown"
+    }
+   },
+   {
+    "text": "Warm the flask.",
+    "hint": "Heat the flask until it is warm, well above room temperature.",
+    "check": {
+     "type": "cue",
+     "cue": "bubbles"
+    }
+   },
+   {
+    "text": "Catch the gas that comes off.",
+    "hint": "Use \"Collect the gas\" on the flask while it still holds gas.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "chlorine"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "black-manganese-ore",
+    "grams": 15
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "spirit-of-salt",
+    "grams": 30
+   },
+   {
+    "type": "setTemp",
+    "vessel": "flask",
+    "temp": 60
+   },
+   {
+    "type": "collect",
+    "from": "flask",
+    "into": "jar"
+   }
+  ],
+  "saw": "In the cold the acid turned dark brown. Warmed, it fizzed and gave off a yellow gas with a choking smell like warm aqua regia. It turned corks yellow, bleached blue litmus almost white, turned flowers and green leaves white, and attacked all the metals.",
+  "numbers": [
+   "Scheele made and described the gas in 1774.",
+   "Scheele called the gas dephlogisticated marine acid. In 1810 Humphry Davy showed that it is an element and named it chlorine.",
+   "Scheele thought it dissolved in water only a little. Today’s figure is about 2 volumes of gas in each volume of water."
+  ],
+  "safety": "In real life: chlorine is a poisonous gas that attacks the lungs and eyes, and the acid burns skin. Chemists make it only in a fume cupboard. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #9",
+   "docs/research/brief-entries.md #9",
+   "docs/research/lab-substances.md B1b (Chlorine)"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e7",
+  "entry": "e7",
+  "title": "Nitrogen",
+  "who": "Daniel Rutherford",
+  "where": "Edinburgh",
+  "year": 1772,
+  "known": [
+   "e2",
+   "e3",
+   "e4"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough"
+  ],
+  "shelf": [
+   "phosphorus",
+   "common-air",
+   "limewater"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Shut some phosphorus in the closed globe with ordinary air.",
+    "hint": "Put about 5 g of phosphorus in the sealed chamber, then about 10 g of common air.",
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "common-air"
+    }
+   },
+   {
+    "text": "Warm the globe a little, until the phosphorus catches fire.",
+    "hint": "Heat the chamber to about 40 °C.",
+    "check": {
+     "type": "cue",
+     "cue": "smoke"
+    }
+   },
+   {
+    "text": "Catch the air that is left in a jar.",
+    "hint": "Use \"Collect the gas\" on the chamber.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "nitrogen"
+    }
+   },
+   {
+    "text": "Bring a flame to the jar.",
+    "hint": "Use \"Bring a flame\" on the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "out"
+    }
+   },
+   {
+    "text": "Shake some of that air with limewater.",
+    "hint": "Add about 20 g of limewater to the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "clear"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "phosphorus",
+    "grams": 5
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "common-air",
+    "grams": 10
+   },
+   {
+    "type": "setTemp",
+    "vessel": "chamber",
+    "temp": 40
+   },
+   {
+    "type": "collect",
+    "from": "chamber",
+    "into": "jar"
+   },
+   {
+    "type": "flame",
+    "vessel": "jar"
+   },
+   {
+    "type": "add",
+    "vessel": "jar",
+    "substance": "limewater",
+    "grams": 20
+   }
+  ],
+  "saw": "The phosphorus burned in thick white fumes until it went out, though most of the air was still there. A flame went out in what was left, and it did not turn limewater milky, so it was not fixed air. Rutherford called it noxious air.",
+  "numbers": [
+   "Rutherford burned a candle first, then phosphorus, and soaked up the fixed air from the candle with a caustic alkali.",
+   "He gave no measurements of how much air was left.",
+   "What was left was mostly nitrogen, with about 1% of argon that nobody knew about until 1894.",
+   "Published in Edinburgh on 12 September 1772."
+  ],
+  "safety": "In real life: white phosphorus can catch fire by itself in warm air and causes terrible burns, so it is kept under water. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #7",
+   "docs/research/brief-entries.md #7"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e11",
+  "entry": "e11",
+  "title": "Water is hydrogen and oxygen",
+  "who": "Henry Cavendish",
+  "where": "London",
+  "year": 1781,
+  "known": [
+   "e5",
+   "e8",
+   "e46"
+  ],
+  "tools": [
+   "leyden-jar",
+   "water-trough",
+   "balance"
+  ],
+  "shelf": [
+   "hydrogen",
+   "oxygen"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Put inflammable air and dephlogisticated air in the closed globe, about two measures to one.",
+    "hint": "Put about 2 g of hydrogen in the sealed chamber, then about 16 g of oxygen.",
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "oxygen"
+    }
+   },
+   {
+    "text": "Pass an electric spark through the globe.",
+    "hint": "Use \"Spark from a Leyden jar\" on the chamber.",
+    "check": {
+     "type": "cue",
+     "cue": "dew"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "hydrogen",
+    "grams": 2
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "oxygen",
+    "grams": 16
+   },
+   {
+    "type": "spark",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "A spark set the mixture off with a flash. Dew formed on the inside of the glass, and the weight hardly changed: the two airs had become water. So water is not an element, as everyone had thought.",
+  "numbers": [
+   "Cavendish (summer 1781) found that 423 measures of inflammable air used up the good part of 1,000 measures of common air; with pure air it took about 2 measures to 1.",
+   "The weight changed by at most ⅕ of a grain.",
+   "Lavoisier and Laplace burned the two gases together to make water; Lavoisier’s memoir was read in Paris on 12 November 1783. Cavendish’s paper was read in London on 15 January 1784.",
+   "It was not a two-way race: Priestley had seen dew after sparking in 1781, and James Watt also claimed the idea."
+  ],
+  "safety": "In real life: hydrogen and oxygen together explode violently and can shatter glass. Chemists use tiny amounts behind screens. Never try it.",
+  "sources": [
+   "docs/research/lab-reactions.md B #11",
+   "docs/research/brief-entries.md #11"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e1",
+  "entry": "e1",
+  "title": "The spring of the air",
+  "who": "Robert Boyle and Robert Hooke",
+  "where": "Oxford",
+  "year": 1662,
+  "known": [],
+  "tools": [
+   "j-tube"
+  ],
+  "shelf": [
+   "common-air"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "common-air",
+    "grams": 0.1
+   }
+  ],
+  "steps": [
+   {
+    "text": "Air is trapped in the short, sealed arm of a tall J-shaped tube. Pour mercury into the long arm until the air is squeezed to twice the pressure of the atmosphere.",
+    "hint": "Use \"Squeeze\" on the chamber, to 2 atmospheres.",
+    "check": {
+     "type": "atmAtLeast",
+     "vessel": "chamber",
+     "atm": 2
+    }
+   },
+   {
+    "text": "Pour in more mercury, until the air is squeezed to four times the pressure.",
+    "hint": "Squeeze the chamber to 4 atmospheres.",
+    "check": {
+     "type": "atmAtLeast",
+     "vessel": "chamber",
+     "atm": 4
+    }
+   },
+   {
+    "text": "Let the mercury run out again, and watch the air spring back.",
+    "hint": "Use \"Open the valve\" on the chamber.",
+    "check": {
+     "type": "cue",
+     "cue": "spring"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "compress",
+    "vessel": "chamber",
+    "atm": 2
+   },
+   {
+    "type": "compress",
+    "vessel": "chamber",
+    "atm": 4
+   },
+   {
+    "type": "expand",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "The more mercury in the long arm, the smaller the trapped air. Doubling the pressure halved the space the air took up, and doubling it again halved it again. Let go, the air sprang back. The tube was so tall that it hung on a staircase.",
+  "numbers": [
+   "Boyle’s table: 48 spaces of air at 29 2/16 inches of mercury; 24 spaces at 58 13/16 (his rule predicted 58 2/8); 12 spaces at 117 9/16 (predicted 116 4/8).",
+   "29 2/16 inches of mercury is about the pressure of the atmosphere, so 117 9/16 inches is about four times it.",
+   "Edme Mariotte printed the same law in Paris in 1679, without claiming he found it first. In France it is often called Mariotte’s law."
+  ],
+  "safety": "In real life: mercury vapour is poisonous, and a tall tube full of mercury is heavy and breaks easily. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #1",
+   "docs/research/brief-entries.md #1"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e22",
+  "entry": "e22",
+  "title": "Dry ice",
+  "who": "Adrien-Jean-Pierre Thilorier",
+  "where": "Paris",
+  "year": 1835,
+  "known": [
+   "e3",
+   "e4"
+  ],
+  "tools": [
+   "iron-pressure-vessel"
+  ],
+  "shelf": [
+   "carbon-dioxide"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "carbon-dioxide",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   {
+    "text": "Thilorier made fixed air in a strong iron vessel, where it built up its own pressure. Squeeze it until it turns liquid.",
+    "hint": "Squeeze the chamber to 56.5 atmospheres.",
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "liquid-carbon-dioxide"
+    }
+   },
+   {
+    "text": "Let the liquid jet out.",
+    "hint": "Use \"Open the valve\" on the chamber.",
+    "check": {
+     "type": "has",
+     "vessel": "chamber",
+     "substance": "carbon-dioxide",
+     "state": "solid"
+    }
+   },
+   {
+    "text": "Let the snow warm up, and see what becomes of it.",
+    "hint": "Bring the chamber back to room temperature.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "cue",
+       "cue": "snow"
+      },
+      {
+       "type": "has",
+       "vessel": "chamber",
+       "substance": "carbon-dioxide",
+       "state": "gas"
+      }
+     ]
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "compress",
+    "vessel": "chamber",
+    "atm": 56.5
+   },
+   {
+    "type": "expand",
+    "vessel": "chamber"
+   },
+   {
+    "type": "setTemp",
+    "vessel": "chamber",
+    "temp": 20
+   }
+  ],
+  "saw": "When the liquid was let out, most of it boiled away at once and the rest froze into a white snow. The snow turned straight back into gas without ever melting. Today we call it dry ice.",
+  "numbers": [
+   "Dry ice turns to gas at −78.5 °C.",
+   "Liquid carbon dioxide needs at least 5.1 atmospheres, and then only at −56.6 °C. At 20 °C it needs about 56.5 atmospheres. Above about 31 °C no squeezing makes it liquid.",
+   "Thilorier reported it to the Paris Academy on 12 October 1835.",
+   "Dry ice mixed with ether made a cold bath of about −77 °C. With an air pump, Faraday later reached about −110 °C."
+  ],
+  "safety": "In real life: Thilorier’s iron vessels could burst, and in 1840 one exploded and killed the man working it. Dry ice burns skin. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #22",
+   "docs/research/lab-tools-spectra.md A5b (Pressure)",
+   "docs/research/brief-entries.md #22"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e29",
+  "entry": "e29",
+  "title": "Liquid oxygen",
+  "who": "Louis Paul Cailletet",
+  "where": "Châtillon-sur-Seine",
+  "year": 1877,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e22"
+  ],
+  "tools": [
+   "dry-ice",
+   "cailletet-pump"
+  ],
+  "shelf": [
+   "oxygen"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "oxygen",
+    "grams": 2
+   }
+  ],
+  "steps": [
+   {
+    "text": "Chill the oxygen in its narrow glass tube to −29 °C.",
+    "hint": "Cool the chamber to −29 °C.",
+    "check": {
+     "type": "tempAtMost",
+     "vessel": "chamber",
+     "temp": -29
+    }
+   },
+   {
+    "text": "Squeeze it to about 300 atmospheres.",
+    "hint": "Squeeze the chamber to 300 atmospheres.",
+    "check": {
+     "type": "atmAtLeast",
+     "vessel": "chamber",
+     "atm": 300
+    }
+   },
+   {
+    "text": "Let the pressure go all at once.",
+    "hint": "Use \"Open the valve\" on the chamber.",
+    "check": {
+     "type": "cue",
+     "cue": "mist"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "setTemp",
+    "vessel": "chamber",
+    "temp": -29
+   },
+   {
+    "type": "compress",
+    "vessel": "chamber",
+    "atm": 300
+   },
+   {
+    "type": "expand",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "As the pressure was suddenly let go, the gas cooled itself so much that a brief mist of drops formed in the tube, then vanished. It was liquid oxygen, if only for a moment.",
+  "numbers": [
+   "Cailletet: about 300 atmospheres by his own rough gauge (another source says about 200), with the gas cooled to −29 °C.",
+   "Raoul Pictet in Geneva, the same month: 320 atmospheres at about −140 °C, and a jet he could not catch.",
+   "Both were reported to the Paris Academy on 24 December 1877.",
+   "Oxygen first stood as a liquid in a tube in Kraków in spring 1883."
+  ],
+  "safety": "In real life: gas squeezed this hard can burst its tube, and very cold things freeze skin. Chemists do this behind a safety screen. Never try it at home.",
+  "sources": [
+   "docs/research/brief-entries.md #29",
+   "docs/research/lab-tools-spectra.md A5b (Pressure)",
+   "docs/research/lab-reactions.md B #29"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e3",
+  "entry": "e3",
+  "title": "Catching gases",
+  "who": "Stephen Hales",
+  "where": "Teddington",
+  "year": 1727,
+  "known": [
+   "e1",
+   "e2"
+  ],
+  "tools": [
+   "furnace",
+   "water-trough",
+   "balance"
+  ],
+  "shelf": [
+   "red-lead"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Hales heated all kinds of things in a retort, red lead among them. Heat red lead until it gives off an air.",
+    "hint": "Put about 20 g of red lead in the retort, then heat the retort to 550 °C.",
+    "check": {
+     "type": "cue",
+     "cue": "bubbles"
+    }
+   },
+   {
+    "text": "Lead the air into a jar full of water, turned upside down in a tub of water, and see how much there is.",
+    "hint": "Use \"Collect the gas in the jar\" on the retort.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "oxygen"
+    }
+   },
+   {
+    "text": "Weigh what is left in the retort.",
+    "hint": "Use \"Weigh\" on the retort.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "cue",
+       "cue": "weighed",
+       "after": "bubbles"
+      },
+      {
+       "type": "has",
+       "vessel": "retort",
+       "substance": "lead-oxide"
+      }
+     ]
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "retort",
+    "substance": "red-lead",
+    "grams": 20
+   },
+   {
+    "type": "setTemp",
+    "vessel": "retort",
+    "temp": 550
+   },
+   {
+    "type": "collect",
+    "from": "retort",
+    "into": "jar"
+   },
+   {
+    "type": "weigh",
+    "vessel": "retort"
+   }
+  ],
+  "saw": "Solids heated in a retort gave off far more air than their own size, and the air could be caught and measured in a jar of water. Hales thought every gas was the same \"air\", and did not tell them apart. He was a village parson who did science in his spare time.",
+  "numbers": [
+   "One cubic inch of iron pyrites gave Hales about 83 cubic inches of air.",
+   "He worked out his cubic inches of solid from their weight, not by cutting a cube.",
+   "Printed in his book Vegetable Staticks, London, 1727."
+  ],
+  "safety": "In real life: lead and its oxides are poisonous, hot powders burn, and a blocked heated vessel can burst. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #3",
+   "docs/research/lab-substances.md B4 (lead oxides)",
+   "docs/research/brief-entries.md #3"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e10",
+  "entry": "e10",
+  "title": "Mass is never lost",
+  "who": "Antoine Lavoisier",
+  "where": "Paris",
+  "year": 1774,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7"
+  ],
+  "tools": [
+   "furnace",
+   "balance"
+  ],
+  "shelf": [
+   "tin",
+   "common-air"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "tin",
+    "grams": 20
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "common-air",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   {
+    "text": "Lavoisier sealed tin in a glass vessel with some air, and weighed it.",
+    "hint": "Use \"Weigh\" on the chamber.",
+    "check": {
+     "type": "cue",
+     "cue": "weighed"
+    }
+   },
+   {
+    "text": "Heat it until the tin melts, and watch what forms.",
+    "hint": "Heat the chamber to 250 °C.",
+    "check": {
+     "type": "cue",
+     "cue": "calx"
+    }
+   },
+   {
+    "text": "Weigh it again, still sealed.",
+    "hint": "Use \"Weigh\" on the chamber again.",
+    "check": {
+     "type": "cue",
+     "cue": "weighed",
+     "after": "calx"
+    }
+   },
+   {
+    "text": "Break the seal.",
+    "hint": "Use \"Open the valve\" on the chamber.",
+    "check": {
+     "type": "cue",
+     "cue": "hiss"
+    }
+   },
+   {
+    "text": "Weigh it once more.",
+    "hint": "Use \"Weigh\" on the chamber.",
+    "check": {
+     "type": "cue",
+     "cue": "weighed",
+     "after": "hiss"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "weigh",
+    "vessel": "chamber"
+   },
+   {
+    "type": "setTemp",
+    "vessel": "chamber",
+    "temp": 250
+   },
+   {
+    "type": "weigh",
+    "vessel": "chamber"
+   },
+   {
+    "type": "expand",
+    "vessel": "chamber"
+   },
+   {
+    "type": "weigh",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "While the vessel stayed sealed its weight did not change, even though part of the tin had turned to a black calx. When he broke the seal, air rushed in with a loud hiss and the vessel grew heavier. The calx had taken its extra weight from the air inside: nothing was made and nothing was lost.",
+  "numbers": [
+   "8 onces of tin, sealed in a glass retort, weighed the same before and after heating, to within 0.27 of a grain.",
+   "When the seal was broken the vessel gained 3.13 grains, and the tin had gained 3.12.",
+   "Robert Boyle had done almost the same in 1673, but he opened the flask before weighing, and thought particles of fire had passed through the glass.",
+   "Lavoisier printed the law that mass is never lost in 1789."
+  ],
+  "safety": "In real life: a heated sealed vessel can burst. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #10",
+   "docs/research/lab-reactions.md B #10",
+   "docs/research/brief-entries.md #10"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e2",
+  "entry": "e2",
+  "title": "Phosphorus, the glowing element",
+  "who": "Hennig Brand",
+  "where": "Hamburg",
+  "year": 1669,
+  "known": [],
+  "tools": [
+   "furnace"
+  ],
+  "shelf": [
+   "urine"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Boil stale urine down to a thick paste in the retort.",
+    "hint": "Put 1,000 g of urine in the retort, then heat it to 100 °C.",
+    "check": {
+     "type": "has",
+     "vessel": "retort",
+     "substance": "urine-paste"
+    }
+   },
+   {
+    "text": "Heat the paste red-hot, for hours.",
+    "hint": "Heat the retort to 900 °C.",
+    "check": {
+     "type": "cue",
+     "cue": "glow"
+    }
+   },
+   {
+    "text": "Lead the vapour into water, and see what sets there.",
+    "hint": "Use \"Collect the gas in the jar\" on the retort.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "phosphorus",
+     "state": "solid"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "retort",
+    "substance": "urine",
+    "grams": 1000
+   },
+   {
+    "type": "setTemp",
+    "vessel": "retort",
+    "temp": 100
+   },
+   {
+    "type": "setTemp",
+    "vessel": "retort",
+    "temp": 900
+   },
+   {
+    "type": "collect",
+    "from": "retort",
+    "into": "jar"
+   }
+  ],
+  "saw": "Out of the red-hot paste came a vapour that set under water as a white, waxy solid. In air it glowed greenish in the dark, and caught fire by itself. Brand kept his method secret.",
+  "numbers": [
+   "White phosphorus melts at 44 °C and catches fire at about 30 °C in moist air.",
+   "Brand never published his method. Johann Kunckel made phosphorus too, in 1676, and Robert Boyle printed the first recipe in 1680.",
+   "Nobody wrote down how much urine Brand used, or how much phosphorus he got, so the lab’s amounts are its own."
+  ],
+  "safety": "In real life: white phosphorus catches fire by itself in air, burns deep into skin and is poisonous. It is kept under water. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #2",
+   "docs/research/entries-early.md #2",
+   "docs/research/brief-entries.md #2"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e17",
+  "entry": "e17",
+  "title": "Gases combine in simple volumes",
+  "who": "Joseph Louis Gay-Lussac",
+  "where": "Paris",
+  "year": 1808,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e11",
+   "e13",
+   "e14"
+  ],
+  "tools": [
+   "mercury-trough",
+   "leyden-jar"
+  ],
+  "shelf": [
+   "muriatic-gas",
+   "ammonia",
+   "hydrogen",
+   "oxygen"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Over mercury, mix muriatic gas with the same volume of ammonia.",
+    "hint": "Put 1 g of muriatic gas in the jar, then 0.467 g of ammonia: about 0.66 litres of each.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "has",
+       "vessel": "jar",
+       "substance": "sal-ammoniac"
+      },
+      {
+       "type": "gasAtMost",
+       "vessel": "jar",
+       "litres": 0.02
+      }
+     ]
+    }
+   },
+   {
+    "text": "In a sealed glass tube, spark hydrogen with half its volume of oxygen.",
+    "hint": "Put 0.2 g of hydrogen and 1.6 g of oxygen in the chamber, then make a spark.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "has",
+       "vessel": "chamber",
+       "substance": "water"
+      },
+      {
+       "type": "gasAtMost",
+       "vessel": "chamber",
+       "litres": 0.02
+      }
+     ]
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "jar",
+    "substance": "muriatic-gas",
+    "grams": 1
+   },
+   {
+    "type": "add",
+    "vessel": "jar",
+    "substance": "ammonia",
+    "grams": 0.467
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "hydrogen",
+    "grams": 0.2
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "oxygen",
+    "grams": 1.6
+   },
+   {
+    "type": "spark",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "The two gases vanished into a white solid with nothing left over: 100 measures of one took exactly 100 of the other. Hydrogen and oxygen joined 2 to 1. Gases always combine in simple whole numbers of volumes.",
+  "numbers": [
+   "Oxygen to hydrogen: 100 to 199.89 (Gay-Lussac and Humboldt, January 1805), so about 100 to 200.",
+   "Muriatic gas to ammonia: 100 to 100.",
+   "Carbonic oxide to oxygen: 100 to 50, giving 100 of carbonic gas.",
+   "His rule: gases combine in the simplest proportions, 1 to 1, 1 to 2 or 1 to 3. He announced it on 31 December 1808."
+  ],
+  "safety": "In real life: muriatic gas and ammonia are poisonous and attack the eyes and lungs, and hydrogen with oxygen explodes. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #17",
+   "docs/research/brief-entries.md #17",
+   "docs/research/lab-substances.md B1a"
+  ],
+  "certainty": "high",
+  "jarOver": "mercury"
+ },
+ {
+  "id": "e18",
+  "entry": "e18",
+  "title": "Iodine",
+  "who": "Bernard Courtois",
+  "where": "Paris",
+  "year": 1811,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e11",
+   "e13",
+   "e14",
+   "e16",
+   "e17"
+  ],
+  "tools": [
+   "furnace"
+  ],
+  "shelf": [
+   "seaweed-ash-liquor",
+   "strong-vitriol"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Courtois made saltpetre from seaweed ash. Into the liquor left over, he poured strong oil of vitriol.",
+    "hint": "Put 30 g of seaweed-ash liquor in the flask, then add 20 g of strong oil of vitriol.",
+    "check": {
+     "type": "cue",
+     "cue": "powder"
+    }
+   },
+   {
+    "text": "Warm the mixture.",
+    "hint": "Heat the flask to 90 °C.",
+    "check": {
+     "type": "cue",
+     "cue": "violet"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "seaweed-ash-liquor",
+    "grams": 30
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "strong-vitriol",
+    "grams": 20
+   },
+   {
+    "type": "setTemp",
+    "vessel": "flask",
+    "temp": 90
+   }
+  ],
+  "saw": "A black, shining powder came down at once. Warmed, it rose as a beautiful violet vapour, which settled on the cold glass as dark crystals with the shine of graphite. It was a new element.",
+  "numbers": [
+   "Courtois found it late in 1811, while looking into why his copper pans were wearing away.",
+   "It was printed on 29 November 1813. Gay-Lussac (6 December) and Davy (10 December) then raced to show it was an element.",
+   "Iodine melts at 113.7 °C and boils at 184.4 °C, but it gives off violet vapour even when only warmed."
+  ],
+  "safety": "In real life: strong oil of vitriol burns skin and spits when mixed, and iodine vapour harms the eyes and lungs. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #18",
+   "docs/research/brief-entries.md #18",
+   "docs/research/lab-substances.md B (Iodine)"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e20",
+  "entry": "e20",
+  "title": "Aluminium",
+  "who": "Friedrich Wöhler",
+  "where": "Berlin",
+  "year": 1827,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e11",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18"
+  ],
+  "tools": [
+   "furnace"
+  ],
+  "shelf": [
+   "aluminium-chloride",
+   "potassium"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Ørsted had made a new chloride. Wöhler put some of it with potassium in a crucible.",
+    "hint": "Put 4 g of the chloride in the flask, then 3.5 g of potassium.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "has",
+       "vessel": "flask",
+       "substance": "aluminium-chloride"
+      },
+      {
+       "type": "has",
+       "vessel": "flask",
+       "substance": "potassium"
+      }
+     ]
+    }
+   },
+   {
+    "text": "Warm the mixture, then wash away the salt.",
+    "hint": "Heat the flask to 60 °C.",
+    "check": {
+     "type": "has",
+     "vessel": "flask",
+     "substance": "aluminium"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "aluminium-chloride",
+    "grams": 4
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "potassium",
+    "grams": 3.5
+   },
+   {
+    "type": "setTemp",
+    "vessel": "flask",
+    "temp": 60
+   }
+  ],
+  "saw": "Warmed, the mixture reacted fiercely. Once the salt was washed away a grey powder was left: tiny grains of a new metal. Two years before, Ørsted had used potassium mixed with mercury and got a lump of metal that looked like tin.",
+  "numbers": [
+   "Ørsted announced his lump of metal in Copenhagen on 18 February 1825.",
+   "Wöhler made his grey powder in Berlin in 1827, with Ørsted’s blessing: a handover, not a race. Later he doubted that Ørsted’s lump had really been aluminium.",
+   "In 1845 Wöhler made small pieces of the metal. It melts at 660 °C and is light: 2.7 times as heavy as water."
+  ],
+  "safety": "In real life: potassium bursts into flame with water, and aluminium chloride reacts violently with it. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #20",
+   "docs/research/brief-entries.md #20",
+   "docs/research/lab-substances.md B2 (Aluminium)"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e13",
+  "entry": "e13",
+  "title": "The battery",
+  "who": "Alessandro Volta",
+  "where": "Como",
+  "year": 1800,
+  "known": [
+   "e40",
+   "e42",
+   "e46"
+  ],
+  "tools": [
+   "voltaic-pile"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Volta stacked discs of silver and zinc, with card soaked in salt water between each pair, and touched the top and bottom with wet fingers.",
+    "hint": "Use \"Touch the top and bottom with wet fingers\" on the pile.",
+    "check": {
+     "type": "cue",
+     "cue": "small-shock"
+    }
+   },
+   {
+    "text": "He built the pile higher, to 40 or 50 pairs, and touched it again.",
+    "hint": "Choose \"40 to 50 pairs\", then touch the ends again.",
+    "check": {
+     "type": "cue",
+     "cue": "arm-shock"
+    }
+   },
+   {
+    "text": "He touched it again and again, without charging it from anything.",
+    "hint": "Use \"Touch them again, and again\".",
+    "check": {
+     "type": "cue",
+     "cue": "keeps-going"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "voltaic-pile",
+    "use": "touch"
+   },
+   {
+    "type": "set",
+    "apparatus": "voltaic-pile",
+    "control": "pairs",
+    "option": "40"
+   },
+   {
+    "type": "use",
+    "apparatus": "voltaic-pile",
+    "use": "touch"
+   },
+   {
+    "type": "use",
+    "apparatus": "voltaic-pile",
+    "use": "again"
+   }
+  ],
+  "saw": "A column of metal discs and wet card gave shock after shock and never needed charging: the first steady electric current.",
+  "numbers": [
+   "Discs about an inch across; a few dozen pairs in all.",
+   "About 20 pairs gave small shocks; 40 to 50 were felt up both arms.",
+   "His letter is dated Como, 20 March 1800, and was read at the Royal Society on 26 June 1800.",
+   "Volta meant the pile to copy the shocking organ of the torpedo fish."
+  ],
+  "safety": "In real life: a big battery gives real electric shocks, and the acids used in later batteries burn. Never try it at home.",
+  "sources": [
+   "docs/research/entries-late.md #13",
+   "docs/research/brief-entries.md #13",
+   "docs/research/lab-tools-spectra.md A3"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e14",
+  "entry": "e14",
+  "title": "Splitting water with a battery",
+  "who": "William Nicholson and Anthony Carlisle",
+  "where": "London",
+  "year": 1800,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e8",
+   "e11",
+   "e13"
+  ],
+  "tools": [
+   "voltaic-pile"
+  ],
+  "shelf": [
+   "water"
+  ],
+  "setup": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "water",
+    "grams": 20
+   }
+  ],
+  "steps": [
+   {
+    "text": "Lead two platinum wires from the ends of the pile into a tube of water, a little apart.",
+    "hint": "The water is already in the flask. Use \"Pass a current\" on the flask.",
+    "check": {
+     "type": "cue",
+     "cue": "bubbles"
+    }
+   },
+   {
+    "text": "Catch the gas from each wire.",
+    "hint": "Pass a current through the flask.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "has",
+       "vessel": "flask",
+       "substance": "hydrogen"
+      },
+      {
+       "type": "has",
+       "vessel": "flask",
+       "substance": "oxygen"
+      }
+     ]
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "current",
+    "vessel": "flask"
+   }
+  ],
+  "saw": "Bubbles rose from both wires: twice as much inflammable air at one wire as vital air at the other. A current could split water.",
+  "numbers": [
+   "A pile of 68 pairs ran for 13 hours.",
+   "The gas from the + wire pushed out 72 grains of water and the gas from the − wire 143: about 1 to 2.",
+   "With brass wires, only one wire gave gas; the other tarnished, first deep orange, then black.",
+   "Done in May 1800, weeks after Volta wrote his letter, and published in July."
+  ],
+  "safety": "In real life: hydrogen and oxygen together explode. Never try it at home.",
+  "sources": [
+   "docs/research/entries-late.md #14",
+   "docs/research/lab-reactions.md B #14",
+   "docs/research/brief-entries.md #14"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e16",
+  "entry": "e16",
+  "title": "Potassium and sodium",
+  "who": "Humphry Davy",
+  "where": "London",
+  "year": 1807,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e8",
+   "e11",
+   "e13",
+   "e14"
+  ],
+  "tools": [
+   "davy-battery"
+  ],
+  "shelf": [
+   "caustic-potash",
+   "water"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Pass the current of a big battery through caustic potash dissolved in water.",
+    "hint": "Put about 2 g of caustic potash and 20 g of water in the flask, then pass a current through it.",
+    "check": {
+     "type": "cue",
+     "cue": "bubbles"
+    }
+   },
+   {
+    "text": "Now take a small lump of caustic potash, only a little damp from the air, on a platinum disc, and pass the current through it.",
+    "hint": "Put about 2 g of caustic potash in the retort, on its own, and pass a current through it.",
+    "check": {
+     "type": "cue",
+     "cue": "globules"
+    }
+   },
+   {
+    "text": "Look at the shining globules at the − side.",
+    "hint": "Pass the current through the lump of caustic potash in the retort.",
+    "check": {
+     "type": "has",
+     "vessel": "retort",
+     "substance": "potassium"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "caustic-potash",
+    "grams": 2
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "water",
+    "grams": 20
+   },
+   {
+    "type": "current",
+    "vessel": "flask"
+   },
+   {
+    "type": "add",
+    "vessel": "retort",
+    "substance": "caustic-potash",
+    "grams": 2
+   },
+   {
+    "type": "current",
+    "vessel": "retort"
+   }
+  ],
+  "saw": "In water, the current only split the water. A damp lump of caustic potash melted, and shining globules like quicksilver formed and burst into flame: a new metal.",
+  "numbers": [
+   "Done in October 1807 and read to the Royal Society on 19 November.",
+   "The current came from 100 plates six inches square and 150 four inches square.",
+   "His cousin Edmund said Humphry \"could not contain his joy\".",
+   "Sodium came a few days later, from caustic soda. It needed a stronger battery, or smaller pieces."
+  ],
+  "safety": "In real life: potassium bursts into flame with water and air, and caustic potash burns skin. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #16",
+   "docs/research/lab-tools-spectra.md A3",
+   "docs/research/brief-entries.md #16"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e40",
+  "entry": "e40",
+  "title": "The electric machine and the glow in a vacuum",
+  "who": "Francis Hauksbee",
+  "where": "London",
+  "year": 1706,
+  "known": [
+   "e1",
+   "e2",
+   "e38"
+  ],
+  "tools": [
+   "hauksbee-globe"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Pump the air out of a glass globe, spin it fast, and rub it with a dry hand in a dark room.",
+    "hint": "Choose \"pumped out\", then spin the globe.",
+    "check": {
+     "type": "cue",
+     "cue": "purple-glow"
+    }
+   },
+   {
+    "text": "Let the air back in and spin the globe again.",
+    "hint": "Choose \"full of air\", then spin the globe again.",
+    "check": {
+     "type": "cue",
+     "cue": "sparks",
+     "after": "purple-glow"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "set",
+    "apparatus": "hauksbee-globe",
+    "control": "air",
+    "option": "pumped"
+   },
+   {
+    "type": "use",
+    "apparatus": "hauksbee-globe",
+    "use": "spin"
+   },
+   {
+    "type": "set",
+    "apparatus": "hauksbee-globe",
+    "control": "air",
+    "option": "full"
+   },
+   {
+    "type": "use",
+    "apparatus": "hauksbee-globe",
+    "use": "spin"
+   }
+  ],
+  "saw": "Rubbed glass with the air pumped out of it made light. With air in it, the same globe gave sparks and pulled threads: one of the first machines for making electricity.",
+  "numbers": [
+   "No numbers survive. In his own words, a small globe gave \"a fine purple Light\" (19 December 1705).",
+   "With the larger globe, words in capital letters became readable by its glow.",
+   "He first showed glowing mercury in an emptied vessel to the Royal Society in December 1703; the spinning globe needed no mercury at all.",
+   "About 40 years earlier, Otto von Guericke made a ball of sulphur that could be rubbed by hand, as a model of the Earth, not as an electrical machine."
+  ],
+  "safety": "In real life: a glass globe with the air pumped out can burst inwards. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #40",
+   "docs/research/brief-entries.md #40"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e42",
+  "entry": "e42",
+  "title": "Electricity flows",
+  "who": "Stephen Gray",
+  "where": "London and Kent",
+  "year": 1729,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e38",
+   "e40",
+   "e41"
+  ],
+  "tools": [
+   "gray-line"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Hang a long hemp line on silk threads, with an ivory ball at the far end, and hold a rubbed glass tube to the near end.",
+    "hint": "Leave the line on silk threads and rub the tube.",
+    "check": {
+     "type": "cue",
+     "cue": "far-pull"
+    }
+   },
+   {
+    "text": "Now hang the line on thin brass wire instead, and try again.",
+    "hint": "Choose \"thin brass wire\", then rub the tube again.",
+    "check": {
+     "type": "cue",
+     "cue": "leaks"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "gray-line",
+    "use": "rub"
+   },
+   {
+    "type": "set",
+    "apparatus": "gray-line",
+    "control": "support",
+    "option": "wire"
+   },
+   {
+    "type": "use",
+    "apparatus": "gray-line",
+    "use": "rub"
+   }
+  ],
+  "saw": "The \"electric virtue\" ran along hemp string for hundreds of feet, as long as the string hung on silk. Hung on wire, it leaked away: some things carry electricity and others do not.",
+  "numbers": [
+   "A rod of about 18 feet in his London room; 52 feet from a balcony at Norton Court on 31 May 1729.",
+   "At Otterden: 650 feet on 14 July 1729, and 765 feet some days after.",
+   "His longest line, 886 feet, on 1 August 1730: the pull was weak at the far end.",
+   "In April 1730 he hung a boy from a beam on hair lines; the boy’s face pulled up bits of brass leaf."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/entries-early.md #42",
+   "docs/research/brief-entries.md #42"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e43",
+  "entry": "e43",
+  "title": "Two kinds of electricity",
+  "who": "Charles du Fay",
+  "where": "Paris",
+  "year": 1733,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e38",
+   "e40",
+   "e41",
+   "e42"
+  ],
+  "tools": [
+   "dufay-rods"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Charge a fluff from a rubbed glass rod, then bring the glass near it again.",
+    "hint": "Touch the fluff with rubbed glass, then bring rubbed glass near it.",
+    "check": {
+     "type": "cue",
+     "cue": "repel"
+    }
+   },
+   {
+    "text": "Bring a rod of rubbed resin near the same fluff.",
+    "hint": "Bring rubbed resin near the fluff.",
+    "check": {
+     "type": "cue",
+     "cue": "attract"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "dufay-rods",
+    "use": "glass-touch"
+   },
+   {
+    "type": "use",
+    "apparatus": "dufay-rods",
+    "use": "bring-glass"
+   },
+   {
+    "type": "use",
+    "apparatus": "dufay-rods",
+    "use": "bring-resin"
+   }
+  ],
+  "saw": "A thing charged from glass was pushed away by glass but pulled towards resin. There are two kinds of electricity: like kinds push apart and unlike kinds pull together.",
+  "numbers": [
+   "He called the two kinds \"vitreous\" (from glass) and \"resinous\".",
+   "We now call them positive and negative.",
+   "Eight papers to the Paris Academy, from 1733 to 1737."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/entries-early.md #43",
+   "docs/research/brief-entries.md #43"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e46",
+  "entry": "e46",
+  "title": "Storing electricity: the Leyden jar",
+  "who": "Pieter van Musschenbroek and Andreas Cunaeus",
+  "where": "Leiden",
+  "year": 1746,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45"
+  ],
+  "tools": [
+   "leyden-experiment"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Hold a jar of water, with a wire through its cork, in one hand while the wire is charged from the machine.",
+    "hint": "Use \"charge its wire from the machine\".",
+    "check": {
+     "type": "cue",
+     "cue": "jar-charged"
+    }
+   },
+   {
+    "text": "Touch the wire with the other hand.",
+    "hint": "Touch the wire with your other hand.",
+    "check": {
+     "type": "cue",
+     "cue": "shock"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "leyden-experiment",
+    "use": "charge"
+   },
+   {
+    "type": "use",
+    "apparatus": "leyden-experiment",
+    "use": "touch"
+   }
+  ],
+  "saw": "The jar stored the machine’s electricity and let it all go at once, in a violent shock and a big spark.",
+  "numbers": [
+   "Ewald Georg von Kleist did it first in October 1745, with a medicine bottle and a nail, but told only a few people by letter.",
+   "Musschenbroek’s letter of January 1746 was read in Paris on 20 April 1746. He called it \"a new but terrible experiment\".",
+   "He wrote that he would not take that shock again for the whole kingdom of France.",
+   "Tin-foil coatings came in 1747. Today it is called a capacitor."
+  ],
+  "safety": "In real life: a charged jar can give a dangerous shock, and big jars can kill. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #46",
+   "docs/research/brief-entries.md #46"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e47",
+  "entry": "e47",
+  "title": "Lightning is electricity",
+  "who": "Thomas-François Dalibard and Coiffier",
+  "where": "Marly-la-Ville",
+  "year": 1752,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46"
+  ],
+  "tools": [
+   "marly-rod"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Wait for a storm cloud over a tall iron rod standing on an insulating base.",
+    "hint": "Choose \"a storm cloud overhead\".",
+    "check": {
+     "type": "cue",
+     "cue": "sky-sparks"
+    }
+   },
+   {
+    "text": "Bring a wire near the rod, then charge a Leyden jar from it.",
+    "hint": "Bring a wire near the rod, then charge a Leyden jar from it.",
+    "check": {
+     "type": "cue",
+     "cue": "sky-jar",
+     "after": "sky-sparks"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "set",
+    "apparatus": "marly-rod",
+    "control": "sky",
+    "option": "storm"
+   },
+   {
+    "type": "use",
+    "apparatus": "marly-rod",
+    "use": "spark"
+   },
+   {
+    "type": "use",
+    "apparatus": "marly-rod",
+    "use": "jar"
+   }
+  ],
+  "saw": "Under a storm cloud the rod gave sparks and charged a Leyden jar, just like a friction machine: lightning is electricity.",
+  "numbers": [
+   "The rod was about 13 m tall (40 French feet), held up by silk cords. Coiffier drew the sparks on 10 May 1752; the report was read in Paris on 13 May.",
+   "It was Benjamin Franklin’s idea. His kite came about a month later and was printed in October 1752.",
+   "The kite was never struck by lightning: the cloud’s charge leaked down the wet string. A real strike would probably have killed him."
+  ],
+  "safety": "In real life: this is deadly. Georg Richmann was killed doing it in St Petersburg in 1753. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #47",
+   "docs/research/brief-entries.md #47"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e41",
+  "entry": "e41",
+  "title": "A thermometer you can trust",
+  "who": "Daniel Gabriel Fahrenheit",
+  "where": "Amsterdam",
+  "year": 1724,
+  "known": [
+   "e1",
+   "e2",
+   "e38",
+   "e40"
+  ],
+  "tools": [
+   "fahrenheit-thermometer"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Put the bulb of a sealed mercury tube in a freezing mixture of ice, water and sal ammoniac, and mark where the mercury stops.",
+    "hint": "Mark where the mercury stops.",
+    "check": {
+     "type": "cue",
+     "cue": "mark-0"
+    }
+   },
+   {
+    "text": "Put it in ice and water, and mark it again.",
+    "hint": "Choose \"ice and water\", then mark it.",
+    "check": {
+     "type": "cue",
+     "cue": "mark-32"
+    }
+   },
+   {
+    "text": "Put it in the mouth or armpit of a healthy person, and mark it.",
+    "hint": "Choose the healthy person, then mark it.",
+    "check": {
+     "type": "cue",
+     "cue": "mark-96"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "fahrenheit-thermometer",
+    "use": "mark"
+   },
+   {
+    "type": "set",
+    "apparatus": "fahrenheit-thermometer",
+    "control": "in",
+    "option": "ice"
+   },
+   {
+    "type": "use",
+    "apparatus": "fahrenheit-thermometer",
+    "use": "mark"
+   },
+   {
+    "type": "set",
+    "apparatus": "fahrenheit-thermometer",
+    "control": "in",
+    "option": "body"
+   },
+   {
+    "type": "use",
+    "apparatus": "fahrenheit-thermometer",
+    "use": "mark"
+   }
+  ],
+  "saw": "The mercury stopped at the same marks every time, so two of his thermometers would agree: 0, 32 and 96 with even steps between.",
+  "numbers": [
+   "His marks were 0, 32 and 96. He took Ole Rømer’s scale, multiplied it by four, and adjusted it.",
+   "His own 1724 reading for boiling rain water was 212.",
+   "Freezing at exactly 32 and boiling at exactly 212 were fixed later, by a Royal Society committee led by Cavendish in 1776–77.",
+   "A popular story says 0 was the coldest winter day in Danzig. There is no good evidence for it: his own paper says he used a freezing mixture."
+  ],
+  "safety": "In real life: mercury is poisonous if a thermometer breaks, and freezing mixtures can cause frostbite. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #41",
+   "docs/research/brief-entries.md #41"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e45",
+  "entry": "e45",
+  "title": "Fixed points and the 100-step scale",
+  "who": "Anders Celsius",
+  "where": "Uppsala",
+  "year": 1742,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43"
+  ],
+  "tools": [
+   "celsius-thermometer"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Mark the thermometer in melting snow.",
+    "hint": "Mark where the mercury stands.",
+    "check": {
+     "type": "cue",
+     "cue": "snow-mark"
+    }
+   },
+   {
+    "text": "Mark it in boiling water on two days, one with the barometer high and one with it low.",
+    "hint": "Choose \"boiling water\" and mark it; then choose a low barometer and mark it again.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "cue",
+       "cue": "boil-high"
+      },
+      {
+       "type": "cue",
+       "cue": "boil-low"
+      }
+     ]
+    }
+   },
+   {
+    "text": "Divide the space between the two fixed points into 100 steps.",
+    "hint": "Divide the space between the marks.",
+    "check": {
+     "type": "cue",
+     "cue": "hundred"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "celsius-thermometer",
+    "use": "mark"
+   },
+   {
+    "type": "set",
+    "apparatus": "celsius-thermometer",
+    "control": "in",
+    "option": "boiling"
+   },
+   {
+    "type": "use",
+    "apparatus": "celsius-thermometer",
+    "use": "mark"
+   },
+   {
+    "type": "set",
+    "apparatus": "celsius-thermometer",
+    "control": "barometer",
+    "option": "low"
+   },
+   {
+    "type": "use",
+    "apparatus": "celsius-thermometer",
+    "use": "mark"
+   },
+   {
+    "type": "use",
+    "apparatus": "celsius-thermometer",
+    "use": "divide"
+   }
+  ],
+  "saw": "The snow mark never moved, but the boiling mark rose and fell with the barometer, so boiling must be fixed at an average air pressure. Between the two he made 100 steps.",
+  "numbers": [
+   "His 1742 paper was called \"Observations on two fixed degrees on a thermometer\".",
+   "His scale ran upside down: water boiled at 0 and froze at 100.",
+   "In Lyon, Jean-Pierre Christin published 0 for freezing and 100 for boiling on 19 May 1743.",
+   "The scale was called \"centigrade\" until 1948."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/entries-early.md #45",
+   "docs/research/brief-entries.md #45"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e48",
+  "entry": "e48",
+  "title": "Hidden heat",
+  "who": "Joseph Black",
+  "where": "Glasgow",
+  "year": 1761,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47"
+  ],
+  "tools": [
+   "black-globes"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Set a globe of ice and a globe of ice-cold water in a still hall at 47 °F, and read both thermometers after half an hour.",
+    "hint": "Wait, and read both thermometers.",
+    "check": {
+     "type": "cue",
+     "cue": "water-warm"
+    }
+   },
+   {
+    "text": "Keep watching the ice until it has all melted and warmed to 40 °F.",
+    "hint": "Wait again.",
+    "check": {
+     "type": "cue",
+     "cue": "ice-melted"
+    }
+   },
+   {
+    "text": "Work out how much heat the ice took in.",
+    "hint": "Work out where the heat went.",
+    "check": {
+     "type": "cue",
+     "cue": "hidden-heat"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "black-globes",
+    "use": "wait"
+   },
+   {
+    "type": "use",
+    "apparatus": "black-globes",
+    "use": "wait"
+   },
+   {
+    "type": "use",
+    "apparatus": "black-globes",
+    "use": "reckon"
+   }
+  ],
+  "saw": "The ice took 21 times as long to warm as the same weight of ice-cold water, and stayed at the freezing point while it melted. Melting takes in heat that no thermometer shows.",
+  "numbers": [
+   "Each globe was about 4 inches across and held 5 ounces of water; they stood 18 inches apart.",
+   "Ice added to an equal weight of water at 176 °F gave water just at freezing.",
+   "In Stockholm, Johan Carl Wilcke found the same in 1772: a little over 72 Celsius degrees. Today’s figure is about 80 (144 Fahrenheit degrees).",
+   "Black did it in December 1761 and told his Glasgow colleagues in 1762. His own account was printed only in 1803."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/entries-early.md #48",
+   "docs/research/brief-entries.md #48"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e50",
+  "entry": "e50",
+  "title": "Heat is a kind of work",
+  "who": "Julius Robert Mayer, then James Prescott Joule",
+  "where": "Heilbronn and Manchester",
+  "year": 1845,
+  "known": [
+   "e1",
+   "e3",
+   "e4",
+   "e5",
+   "e8",
+   "e11",
+   "e13",
+   "e41",
+   "e45",
+   "e48"
+  ],
+  "tools": [
+   "paddle-wheel"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Let falling weights turn a paddle wheel in a can of water, again and again.",
+    "hint": "Let the weights fall.",
+    "check": {
+     "type": "cue",
+     "cue": "warmed"
+    }
+   },
+   {
+    "text": "Work out how much falling weight it takes to warm the water.",
+    "hint": "Work out how much work makes how much heat.",
+    "check": {
+     "type": "cue",
+     "cue": "equivalent"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "paddle-wheel",
+    "use": "fall"
+   },
+   {
+    "type": "use",
+    "apparatus": "paddle-wheel",
+    "use": "reckon"
+   }
+  ],
+  "saw": "Churning water with falling weights warmed it, always by the same amount for the same work. Heat is not a fluid that is never used up: it is work in another form.",
+  "numbers": [
+   "In May 1842 Mayer, a doctor in Heilbronn, said heat and work are the same thing and worked out a first number from the heat of gases, without an experiment of his own.",
+   "Joule read his paddle-wheel result, 890, at Cambridge in June 1845. His careful later value was about 772 (read in 1849); today’s is about 778.",
+   "From this came William Thomson’s scale of 1854, with its zero at about −273 °C."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/entries-late.md Era 3 candidate B",
+   "docs/research/brief-entries.md (Heat is a kind of work)"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e24",
+  "entry": "e24",
+  "title": "Flame colours and the spectroscope",
+  "who": "Robert Bunsen and Gustav Kirchhoff",
+  "where": "Heidelberg",
+  "year": 1859,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e8",
+   "e11",
+   "e13",
+   "e14",
+   "e16",
+   "e38",
+   "e49"
+  ],
+  "tools": [
+   "spectroscope"
+  ],
+  "shelf": [
+   "common-salt",
+   "saltpetre"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Hold a little common salt in a clean burner flame and look at its light through a slit and a prism.",
+    "hint": "Put a little common salt in the flask, then look through the spectroscope.",
+    "check": {
+     "type": "cue",
+     "cue": "line:589.00"
+    }
+   },
+   {
+    "text": "Do the same with saltpetre.",
+    "hint": "Put a little saltpetre in the retort, then look through the spectroscope at it.",
+    "check": {
+     "type": "cue",
+     "cue": "line:766.49"
+    }
+   },
+   {
+    "text": "Now try a small pinch of common salt.",
+    "hint": "Put a small pinch of common salt, 0.1 g, in the sealed chamber and look at it. Bunsen and Kirchhoff saw it from far less.",
+    "check": {
+     "type": "cue",
+     "cue": "line:589.00",
+     "after": "line:766.49"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "common-salt",
+    "grams": 1
+   },
+   {
+    "type": "spectrum",
+    "vessel": "flask"
+   },
+   {
+    "type": "add",
+    "vessel": "retort",
+    "substance": "saltpetre",
+    "grams": 1
+   },
+   {
+    "type": "spectrum",
+    "vessel": "retort"
+   },
+   {
+    "type": "add",
+    "vessel": "chamber",
+    "substance": "common-salt",
+    "grams": 0.1
+   },
+   {
+    "type": "spectrum",
+    "vessel": "chamber"
+   }
+  ],
+  "saw": "Each metal gave its own bright lines in the flame, always in the same places: sodium two yellow lines, potassium a far red pair and a violet one. Even the tiniest trace showed.",
+  "numbers": [
+   "Under a 3-millionth of a milligram of sodium salt was enough to show its yellow lines.",
+   "Lithium gave a red line; potassium lines at the far red and far violet ends.",
+   "Reported to the Berlin Academy in 1859, with a paper in 1860.",
+   "The burner was Bunsen’s own, from 1855: a clean flame that adds no colour of its own."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/brief-entries.md #24",
+   "docs/research/lab-tools-spectra.md B1 and B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e28",
+  "entry": "e28",
+  "title": "Gallium, a predicted element",
+  "who": "Paul-Émile Lecoq de Boisbaudran",
+  "where": "Cognac",
+  "year": 1875,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e8",
+   "e11",
+   "e13",
+   "e14",
+   "e16",
+   "e24",
+   "e27",
+   "e38",
+   "e49"
+  ],
+  "tools": [
+   "spectroscope"
+  ],
+  "shelf": [
+   "zinc-blende-extract"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Look at the spark light of an extract made from zinc blende through the spectroscope.",
+    "hint": "Put about 5 g of the extract in the flask, then look through the spectroscope.",
+    "check": {
+     "type": "cue",
+     "cue": "line:417.20"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "zinc-blende-extract",
+    "grams": 5
+   },
+   {
+    "type": "spectrum",
+    "vessel": "flask"
+   }
+  ],
+  "saw": "Among the lines of the known metals in the zinc ore was a new violet line that no known element gave: a new element, which he called gallium.",
+  "numbers": [
+   "He started from 52 kg of zinc blende from Pierrefitte and saw the new line on 27 August 1875.",
+   "His readings were 417.0 and 403.1 nm; today’s are 417.20 and 403.30 nm.",
+   "The metal melts at 29.76 °C, so it melts in a warm hand.",
+   "Its density, 5.935, matched what Mendeleev had predicted: 5.9. By 1877 he had 0.65 g from about 435 kg of ore."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #28",
+   "docs/research/brief-entries.md #28",
+   "docs/research/lab-tools-spectra.md B2"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e31",
+  "entry": "e31",
+  "title": "Helium on Earth",
+  "who": "William Ramsay",
+  "where": "London",
+  "year": 1895,
+  "known": [
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e11",
+   "e13",
+   "e14",
+   "e16",
+   "e24",
+   "e26",
+   "e30",
+   "e38",
+   "e49"
+  ],
+  "tools": [
+   "spectroscope",
+   "furnace",
+   "water-trough"
+  ],
+  "shelf": [
+   "cleveite",
+   "vitriol"
+  ],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Boil the uranium mineral cleveite with weak oil of vitriol, and catch the gas that comes off.",
+    "hint": "Put about 10 g of cleveite and 50 g of oil of vitriol in the flask, heat it to 90 °C, then collect the gas in the jar.",
+    "check": {
+     "type": "has",
+     "vessel": "jar",
+     "substance": "helium"
+    }
+   },
+   {
+    "text": "Look at the gas through the spectroscope.",
+    "hint": "Look through the spectroscope at the jar.",
+    "check": {
+     "type": "cue",
+     "cue": "line:587.56"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "cleveite",
+    "grams": 10
+   },
+   {
+    "type": "add",
+    "vessel": "flask",
+    "substance": "vitriol",
+    "grams": 50
+   },
+   {
+    "type": "setTemp",
+    "vessel": "flask",
+    "temp": 90
+   },
+   {
+    "type": "collect",
+    "from": "flask",
+    "into": "jar"
+   },
+   {
+    "type": "spectrum",
+    "vessel": "jar"
+   }
+  ],
+  "saw": "The gas from the mineral gave a bright yellow line just where the Sun’s mystery line was, near but not on sodium’s: the Sun’s element was on Earth too.",
+  "numbers": [
+   "He was looking for argon in the mineral, and found something else.",
+   "William Crookes measured the line at 587.49 millionths of a millimetre; today’s value is 587.56 nm.",
+   "The gas was about twice as heavy as hydrogen.",
+   "Per Cleve and Nils Langlet in Uppsala found it on their own weeks later and measured its weight: a close second.",
+   "Years before, William Hillebrand had collected the same gas from a uranium mineral and taken it for nitrogen."
+  ],
+  "safety": "In real life: uranium minerals give off radiation, and the people who first handled them did not know it could harm them. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #31",
+   "docs/research/brief-entries.md #31",
+   "docs/research/lab-tools-spectra.md B4"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e38",
+  "entry": "e38",
+  "title": "White light is made of colours",
+  "who": "Isaac Newton",
+  "where": "Cambridge or Woolsthorpe",
+  "year": 1672,
+  "known": [
+   "e1",
+   "e2"
+  ],
+  "tools": [
+   "newton-prism"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Let a sunbeam through a small hole and a prism onto a wall far away.",
+    "hint": "Let the sunbeam through the hole and the prism.",
+    "check": {
+     "type": "cue",
+     "cue": "band"
+    }
+   },
+   {
+    "text": "Put a second prism, turned the other way, in the band of colours.",
+    "hint": "Choose the second prism, then let the sunbeam through again.",
+    "check": {
+     "type": "cue",
+     "cue": "white"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "newton-prism",
+    "use": "shine"
+   },
+   {
+    "type": "set",
+    "apparatus": "newton-prism",
+    "control": "second",
+    "option": "reversed"
+   },
+   {
+    "type": "use",
+    "apparatus": "newton-prism",
+    "use": "shine"
+   }
+  ],
+  "saw": "A round sunbeam spread into a long band of colours, and a second prism made them white again. White light is a mixture of all the colours.",
+  "numbers": [
+   "The hole was ¼ inch across, and the wall 22 feet away.",
+   "The band was 13¼ inches long and 2⅝ wide.",
+   "Published in 1672. Newton later said he did the work in 1666."
+  ],
+  "safety": "In real life: never look at the Sun, or through a prism or telescope pointed at it. It blinds. Never try it at home.",
+  "sources": [
+   "docs/research/entries-early.md #38",
+   "docs/research/brief-entries.md #38"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e49",
+  "entry": "e49",
+  "title": "Dark lines in sunlight",
+  "who": "William Hyde Wollaston",
+  "where": "London",
+  "year": 1802,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48"
+  ],
+  "tools": [
+   "wollaston-slit"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Let sunlight through a thin slit, instead of a round hole, and through a prism.",
+    "hint": "Choose \"a thin slit\", then look.",
+    "check": {
+     "type": "cue",
+     "cue": "dark-lines"
+    }
+   },
+   {
+    "text": "Look at the colours through a small telescope.",
+    "hint": "Choose the telescope, then look again.",
+    "check": {
+     "type": "cue",
+     "cue": "many-lines"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "set",
+    "apparatus": "wollaston-slit",
+    "control": "opening",
+    "option": "slit"
+   },
+   {
+    "type": "use",
+    "apparatus": "wollaston-slit",
+    "use": "look"
+   },
+   {
+    "type": "set",
+    "apparatus": "wollaston-slit",
+    "control": "telescope",
+    "option": "yes"
+   },
+   {
+    "type": "use",
+    "apparatus": "wollaston-slit",
+    "use": "look"
+   }
+  ],
+  "saw": "Through a thin slit, the colours of sunlight were crossed by dark lines. Joseph von Fraunhofer, with a telescope, mapped hundreds of them.",
+  "numbers": [
+   "Wollaston published the dark lines in 1802 but did not follow them up.",
+   "Fraunhofer found them again in 1814 at Benediktbeuern and printed his map in 1817.",
+   "He mapped 574 lines and lettered the strongest A to H.",
+   "Nobody knew what made them until Bunsen and Kirchhoff, in 1859."
+  ],
+  "safety": "In real life: never look at the Sun, or through a prism or telescope pointed at it. It blinds. Never try it at home.",
+  "sources": [
+   "docs/research/entries-late.md #49",
+   "docs/research/brief-entries.md #49",
+   "docs/research/lab-tools-spectra.md B3"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e26",
+  "entry": "e26",
+  "title": "Helium in the Sun",
+  "who": "Jules Janssen and Norman Lockyer",
+  "where": "Guntur and London",
+  "year": 1868,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "solar-spectroscope"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Look at the Sun’s light through a spectroscope.",
+    "hint": "Look through the spectroscope.",
+    "check": {
+     "type": "cue",
+     "cue": "sun-dark"
+    }
+   },
+   {
+    "text": "Put the slit just past the Sun’s edge, on a glowing prominence.",
+    "hint": "Choose the prominence, then look again.",
+    "check": {
+     "type": "cue",
+     "cue": "line:587.56"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "solar-spectroscope",
+    "use": "look"
+   },
+   {
+    "type": "set",
+    "apparatus": "solar-spectroscope",
+    "control": "aim",
+    "option": "edge"
+   },
+   {
+    "type": "use",
+    "apparatus": "solar-spectroscope",
+    "use": "look"
+   }
+  ],
+  "saw": "Beside the Sun’s edge was a bright yellow line close to sodium’s, but not on it. No element known on Earth made it.",
+  "numbers": [
+   "Janssen saw the prominences’ bright lines in the eclipse of 18 August 1868, at Guntur in India.",
+   "Lockyer saw them in London on 20 October 1868, with no eclipse at all.",
+   "Both letters were read at the Paris Academy on 26 October 1868. Only Lockyer said the line came from a new element.",
+   "The name helium comes from the Greek for the Sun. It was first used in public in 1871."
+  ],
+  "safety": "In real life: never look at the Sun through a telescope or with your eyes. It blinds. Never try it at home.",
+  "sources": [
+   "docs/research/brief-entries.md #26",
+   "docs/research/lab-tools-spectra.md B4"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e30",
+  "entry": "e30",
+  "title": "Argon",
+  "who": "Lord Rayleigh and William Ramsay",
+  "where": "Terling and London",
+  "year": 1894,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e26",
+   "e27",
+   "e28",
+   "e29",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "rayleigh-globe"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Weigh a globe full of nitrogen taken from the air.",
+    "hint": "Weigh the globe.",
+    "check": {
+     "type": "cue",
+     "cue": "heavy"
+    }
+   },
+   {
+    "text": "Weigh the same globe full of nitrogen made from compounds.",
+    "hint": "Choose \"made from compounds\", then weigh it.",
+    "check": {
+     "type": "cue",
+     "cue": "light"
+    }
+   },
+   {
+    "text": "Take the nitrogen out of the air’s nitrogen with red-hot magnesium, and look at what is left.",
+    "hint": "Choose \"taken from the air\", pass it over the magnesium, then look at it.",
+    "check": {
+     "type": "cue",
+     "cue": "argon-lines"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "rayleigh-globe",
+    "use": "weigh"
+   },
+   {
+    "type": "set",
+    "apparatus": "rayleigh-globe",
+    "control": "nitrogen",
+    "option": "chemicals"
+   },
+   {
+    "type": "use",
+    "apparatus": "rayleigh-globe",
+    "use": "weigh"
+   },
+   {
+    "type": "set",
+    "apparatus": "rayleigh-globe",
+    "control": "nitrogen",
+    "option": "air"
+   },
+   {
+    "type": "use",
+    "apparatus": "rayleigh-globe",
+    "use": "magnesium"
+   },
+   {
+    "type": "use",
+    "apparatus": "rayleigh-globe",
+    "use": "look"
+   }
+  ],
+  "saw": "Nitrogen from the air was always a little heavier than nitrogen from compounds. Something else was hiding in the air: a gas that reacted with nothing.",
+  "numbers": [
+   "Rayleigh’s globe held 2.3102 g of nitrogen from air and 2.2990 g of nitrogen from compounds.",
+   "Per litre, at 0 °C and normal pressure: 1.2572 g against 1.2511 g.",
+   "In 1785 Cavendish had found a bubble of air, not more than 1/120 of it, that would not react: the same gas.",
+   "Rayleigh and Ramsay announced argon on 13 August 1894."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/lab-reactions.md B #30",
+   "docs/research/brief-entries.md #30"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e35",
+  "entry": "e35",
+  "title": "Neon, krypton and xenon",
+  "who": "William Ramsay and Morris Travers",
+  "where": "London",
+  "year": 1898,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e26",
+   "e27",
+   "e28",
+   "e29",
+   "e30",
+   "e31",
+   "e32",
+   "e33",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "travers-liquid-air"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Let liquid air boil almost all away, and look at the last of it.",
+    "hint": "Let the liquid air boil away.",
+    "check": {
+     "type": "cue",
+     "cue": "krypton"
+    }
+   },
+   {
+    "text": "Freeze argon in liquid air and catch the first gas that comes off.",
+    "hint": "Freeze the argon and let it evaporate.",
+    "check": {
+     "type": "cue",
+     "cue": "neon"
+    }
+   },
+   {
+    "text": "Work over what is left of the first new gas.",
+    "hint": "Work over the leftovers.",
+    "check": {
+     "type": "cue",
+     "cue": "xenon"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "travers-liquid-air",
+    "use": "boil"
+   },
+   {
+    "type": "use",
+    "apparatus": "travers-liquid-air",
+    "use": "argon"
+   },
+   {
+    "type": "use",
+    "apparatus": "travers-liquid-air",
+    "use": "residue"
+   }
+  ],
+  "saw": "Liquid air, boiled away bit by bit, gave three new gases, each with its own lines: krypton, neon and xenon. They were split by their boiling points, with no chemistry at all.",
+  "numbers": [
+   "Krypton came on 30 May 1898, neon in June, xenon in July.",
+   "Krypton showed a bright yellow line and a bright green one; neon glowed flame-red; xenon blue.",
+   "It needed the liquid-air machine of 1895 and the vacuum flask of 1892."
+  ],
+  "safety": "In real life: liquid air is cold enough to burn skin badly. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #35",
+   "docs/research/brief-entries.md #35"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e32",
+  "entry": "e32",
+  "title": "X-rays",
+  "who": "Wilhelm Röntgen",
+  "where": "Würzburg",
+  "year": 1895,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e26",
+   "e27",
+   "e28",
+   "e29",
+   "e30",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "rontgen-tube"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Run a tube wrapped in black card in a dark room, with a screen some way off.",
+    "hint": "Run the tube.",
+    "check": {
+     "type": "cue",
+     "cue": "screen-glow"
+    }
+   },
+   {
+    "text": "Put a thick book between the tube and the screen.",
+    "hint": "Choose the book, then run the tube.",
+    "check": {
+     "type": "cue",
+     "cue": "through-book"
+    }
+   },
+   {
+    "text": "Try a sheet of lead instead.",
+    "hint": "Choose the lead, then run the tube.",
+    "check": {
+     "type": "cue",
+     "cue": "lead-stops"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "rontgen-tube",
+    "use": "run"
+   },
+   {
+    "type": "set",
+    "apparatus": "rontgen-tube",
+    "control": "between",
+    "option": "book"
+   },
+   {
+    "type": "use",
+    "apparatus": "rontgen-tube",
+    "use": "run"
+   },
+   {
+    "type": "set",
+    "apparatus": "rontgen-tube",
+    "control": "between",
+    "option": "lead"
+   },
+   {
+    "type": "use",
+    "apparatus": "rontgen-tube",
+    "use": "run"
+   }
+  ],
+  "saw": "Something from the covered tube made a screen glow far away. It went through a thick book, but lead stopped it. He called it X-rays: rays of an unknown kind.",
+  "numbers": [
+   "He began on 8 November 1895 and sent in his paper on 28 December.",
+   "He used a large induction coil.",
+   "The screen glowed 2 m from the tube."
+  ],
+  "safety": "In real life: X-rays harm the body, and they are used only behind shielding. Never try it at home.",
+  "sources": [
+   "docs/research/brief-entries.md #32",
+   "docs/research/entries-late.md #32"
+  ],
+  "certainty": "medium"
+ },
+ {
+  "id": "e33",
+  "entry": "e33",
+  "title": "Radioactivity",
+  "who": "Henri Becquerel",
+  "where": "Paris",
+  "year": 1896,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e26",
+   "e27",
+   "e28",
+   "e29",
+   "e30",
+   "e31",
+   "e32",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "becquerel-plate"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Lay a uranium salt on a photographic plate wrapped in black paper, and leave it in a dark drawer.",
+    "hint": "Develop the plate.",
+    "check": {
+     "type": "cue",
+     "cue": "silhouette"
+    }
+   },
+   {
+    "text": "Put a thin copper cross between the salt and the plate.",
+    "hint": "Choose the copper cross, then develop the plate.",
+    "check": {
+     "type": "cue",
+     "cue": "cross"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "becquerel-plate",
+    "use": "develop"
+   },
+   {
+    "type": "set",
+    "apparatus": "becquerel-plate",
+    "control": "between",
+    "option": "cross"
+   },
+   {
+    "type": "use",
+    "apparatus": "becquerel-plate",
+    "use": "develop"
+   }
+  ],
+  "saw": "With no light at all, the uranium salt marked the plate. Uranium gives off rays of its own, all the time.",
+  "numbers": [
+   "The plates lay in the drawer from 26–27 February to 1 March 1896.",
+   "His notes were read to the Paris Academy on 24 February and 2 March.",
+   "The copper cross was 0.10 mm thick."
+  ],
+  "safety": "In real life: uranium salts give off radiation, and the first people to handle them did not know it could harm them. Never try it at home.",
+  "sources": [
+   "docs/research/brief-entries.md #33",
+   "docs/research/entries-late.md #33"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e36",
+  "entry": "e36",
+  "title": "Polonium and radium",
+  "who": "Marie and Pierre Curie, with Gustave Bémont",
+  "where": "Paris",
+  "year": 1898,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e26",
+   "e27",
+   "e28",
+   "e29",
+   "e30",
+   "e31",
+   "e32",
+   "e33",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "curie-electrometer"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Measure uranium, then pitchblende, with the electrometer.",
+    "hint": "Measure the uranium, then choose pitchblende and measure it.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "cue",
+       "cue": "u"
+      },
+      {
+       "type": "cue",
+       "cue": "ore"
+      }
+     ]
+    }
+   },
+   {
+    "text": "Split the ore and measure the part that goes with bismuth.",
+    "hint": "Choose the bismuth part and measure it.",
+    "check": {
+     "type": "cue",
+     "cue": "polonium"
+    }
+   },
+   {
+    "text": "Measure the part that goes with barium, and have its light looked at.",
+    "hint": "Choose the barium part, measure it, then have its light looked at.",
+    "check": {
+     "type": "all",
+     "checks": [
+      {
+       "type": "cue",
+       "cue": "radium"
+      },
+      {
+       "type": "cue",
+       "cue": "line:381.44"
+      }
+     ]
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "curie-electrometer",
+    "use": "measure"
+   },
+   {
+    "type": "set",
+    "apparatus": "curie-electrometer",
+    "control": "sample",
+    "option": "ore"
+   },
+   {
+    "type": "use",
+    "apparatus": "curie-electrometer",
+    "use": "measure"
+   },
+   {
+    "type": "set",
+    "apparatus": "curie-electrometer",
+    "control": "sample",
+    "option": "bismuth"
+   },
+   {
+    "type": "use",
+    "apparatus": "curie-electrometer",
+    "use": "measure"
+   },
+   {
+    "type": "set",
+    "apparatus": "curie-electrometer",
+    "control": "sample",
+    "option": "barium"
+   },
+   {
+    "type": "use",
+    "apparatus": "curie-electrometer",
+    "use": "measure"
+   },
+   {
+    "type": "use",
+    "apparatus": "curie-electrometer",
+    "use": "spectrum"
+   }
+  ],
+  "saw": "The ore was more active than the uranium in it. Splitting it, they followed the activity into two new elements: polonium, with bismuth, and radium, with barium.",
+  "numbers": [
+   "Activity was measured with an electrometer and a quartz crystal.",
+   "Polonium was announced in July 1898 and radium on 26 December 1898.",
+   "Radium metal was first made in 1910, by Marie Curie and André Debierne."
+  ],
+  "safety": "In real life: radium gives off strong radiation. Pierre Curie strapped some to his arm for ten hours and got a skin wound. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #36",
+   "docs/research/brief-entries.md #36"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e12",
+  "entry": "e12",
+  "title": "Uranium",
+  "who": "Martin Heinrich Klaproth",
+  "where": "Berlin",
+  "year": 1789,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e11",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48"
+  ],
+  "tools": [
+   "klaproth-pitchblende"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Dissolve the black mineral pitchblende in aqua fortis.",
+    "hint": "Dissolve the pitchblende.",
+    "check": {
+     "type": "cue",
+     "cue": "dissolved"
+    }
+   },
+   {
+    "text": "Add alkali to the solution.",
+    "hint": "Add the alkali.",
+    "check": {
+     "type": "cue",
+     "cue": "yellow"
+    }
+   },
+   {
+    "text": "Heat the yellow solid strongly with charcoal.",
+    "hint": "Heat it with charcoal.",
+    "check": {
+     "type": "cue",
+     "cue": "black-powder"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "use",
+    "apparatus": "klaproth-pitchblende",
+    "use": "dissolve"
+   },
+   {
+    "type": "use",
+    "apparatus": "klaproth-pitchblende",
+    "use": "alkali"
+   },
+   {
+    "type": "use",
+    "apparatus": "klaproth-pitchblende",
+    "use": "charcoal"
+   }
+  ],
+  "saw": "Pitchblende held a new element. Klaproth called it uranium. His black powder was not the metal but an oxide of it.",
+  "numbers": [
+   "The first real uranium metal was made by Eugène-Melchior Péligot in Paris in 1841, by heating uranium chloride with potassium.",
+   "Nobody knew yet that uranium gives off rays: that came in 1896."
+  ],
+  "safety": "In real life: uranium minerals give off radiation, and the first people to handle them did not know it could harm them. Never try it at home.",
+  "sources": [
+   "docs/research/lab-reactions.md B #12",
+   "docs/research/brief-entries.md #12"
+  ],
+  "certainty": "high"
+ },
+ {
+  "id": "e27",
+  "entry": "e27",
+  "title": "The periodic table",
+  "who": "Dmitri Mendeleev",
+  "where": "St Petersburg",
+  "year": 1869,
+  "known": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12",
+   "e13",
+   "e14",
+   "e16",
+   "e17",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "e26",
+   "e38",
+   "e40",
+   "e41",
+   "e42",
+   "e43",
+   "e45",
+   "e46",
+   "e47",
+   "e48",
+   "e49",
+   "e50"
+  ],
+  "tools": [
+   "mendeleev-cards"
+  ],
+  "shelf": [],
+  "setup": [],
+  "steps": [
+   {
+    "text": "Lay the element cards out in order of weight, starting a new row whenever the families come round again.",
+    "hint": "Put the next card in the column of the family it combines like.",
+    "check": {
+     "type": "cue",
+     "cue": "row"
+    }
+   },
+   {
+    "text": "Keep going. When a card does not fit the next place, leave the place empty.",
+    "hint": "Put each card with its own family, even if that leaves an empty place.",
+    "check": {
+     "type": "cue",
+     "cue": "gap"
+    }
+   },
+   {
+    "text": "Lay out every card.",
+    "hint": "Keep placing the cards until none are left.",
+    "check": {
+     "type": "cue",
+     "cue": "table"
+    }
+   }
+  ],
+  "solution": [
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 0
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 1
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 2
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 3
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 4
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 5
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 6
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 0
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 1
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 2
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 3
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 4
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 5
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 6
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 0
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 1
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 3
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 4
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 5
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 6
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 7
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 7
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 7
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 0
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 1
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 4
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 5
+   },
+   {
+    "type": "place",
+    "apparatus": "mendeleev-cards",
+    "column": 6
+   }
+  ],
+  "saw": "Laid out by weight, the elements fell into families that came round again and again. Where no known element fitted, he left a gap and said an element would be found to fill it.",
+  "numbers": [
+   "His first table was drawn up on 1 March 1869 and read to the Russian Chemical Society on 18 March by Nikolai Menshutkin.",
+   "He predicted elements like aluminium and silicon, with weights between 65 and 75. One of them was found six years later.",
+   "He said tellurium’s weight should be 123 to 126. He was wrong: tellurium really is heavier than iodine, as nickel is lighter than cobalt.",
+   "Lothar Meyer, in Karlsruhe, sent in his own table in December 1869. The weights on these cards are today’s, rounded.",
+   "The columns here follow the form of his table of 1871. Today nickel is known to be a little lighter than cobalt, but it sits after cobalt."
+  ],
+  "safety": null,
+  "sources": [
+   "docs/research/entries-late.md #27",
+   "docs/research/brief-entries.md #27"
+  ],
+  "certainty": "medium"
+ }
+]

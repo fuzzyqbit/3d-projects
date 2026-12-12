@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>History Defender: workbench check</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<style>
+  .wb-pick { position: fixed; right: 16px; top: 16px; z-index: 6; pointer-events: auto; font: 13px Georgia, serif; color: #f1e8d8; }
+  .wb-pick select { font: 13px Georgia, serif; color: #f1e8d8; background: rgba(18,13,9,.78); border: 1px solid rgba(212,164,90,.42); border-radius: 3px; padding: 6px 8px; }
+  .wb-load { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #d4a45a; font: italic 18px Georgia, serif; z-index: 9; pointer-events: none; transition: opacity .6s; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div class="wb-pick"><select id="inv"></select></div>
+<div class="wb-load" id="load">Laying out the parts…</div>
+<!-- The guided-build check page: ?inv=<invention> (?room=<room>, else the invention's own) ?mute ?quality=low|high ?auto=<steps> ?run -->
+<script type="module" src="js/workbench-page.js"></script>
+</body>
+</html>

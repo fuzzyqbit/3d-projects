@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>History Defender: the Collectors</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14161a; font: 13px/1.3 system-ui, sans-serif; color: #dfe6ee; }
+  canvas { display: block; position: absolute; inset: 0; }
+  #bar { position: absolute; left: 0; right: 0; top: 0; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; padding: 6px 10px; background: rgba(16, 18, 24, 0.88); border-bottom: 1px solid #2c3040; }
+  #bar label { display: flex; gap: 5px; align-items: center; white-space: nowrap; }
+  #bar select, #bar input { font: inherit; }
+  #bar input[type=range] { width: 130px; }
+  #read { position: absolute; left: 10px; bottom: 8px; padding: 4px 8px; background: rgba(16, 18, 24, 0.8); border-radius: 4px; }
+  body.clean #bar, body.clean #read { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="bar">
+  <label>Show <select id="scene"><option value="one">one</option><option value="ranks">the four ranks</option><option value="wave">a wave of eight</option><option value="nile">a grunt beside a Nile villager</option></select></label>
+  <label>Rank <select id="rank"></select></label>
+  <label>Doing <select id="action"></select></label>
+  <label>From <select id="view"><option value="three">three-quarter</option><option value="front">the front</option><option value="side">the side</option><option value="back">behind</option><option value="face">the mask</option></select></label>
+  <label>Speed <select id="speed"><option value="1">full</option><option value="0.25">a quarter</option><option value="0">stopped</option></select></label>
+  <label>Moment <input id="moment" type="range" min="0" max="3" step="0.005" value="0"></label>
+  <label><input id="shield" type="checkbox" checked> shield up</label>
+  <label><input id="far" type="checkbox"> the far model</label>
+  <label><input id="turning" type="checkbox"> turntable</label>
+</div>
+<div id="read"></div>
+<script type="module">
+// The art viewer for the Collectors and the Curator (js/art/collector.js). It makes no sound.
+// URL options: ?scene=one|ranks|wave|nile&rank=heavy&action=aim&t=0.4&view=front&far=1&shield=0&turning=1&clean=1
+// For review shots, window.viewer.set({...}) changes any of these (plus orbit: [x, y, z] and
+// target: [x, y, z] to place the camera), and window.viewer.shot(name) renders one frame and posts
+// it as a PNG to a receiver on this machine (?save=port; nothing else is sent anywhere).
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { collector, COLLECTOR_ACTIONS, COLLECTOR_RANKS, TIMING } from './js/art/collector.js';
+import { createPeople } from './js/render/world-kit/people.js';
+import { PALETTES } from './js/render/world-kit/costumes.js';
+
+const q = new URLSearchParams(location.search), $ = (id) => document.getElementById(id);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+document.body.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, 200);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.autoRotateSpeed = 1.2;
+
+// Two places to stand them: a plain grey studio, and open sand under the sun of the Nile.
+const pmrem = new THREE.PMREMGenerator(renderer);
+function surroundings(sky, ground, strips) {
+  const env = new THREE.Scene();
+  env.add(new THREE.Mesh(new THREE.BoxGeometry(40, 20, 40), new THREE.MeshBasicMaterial({ color: sky, side: THREE.BackSide })));
+  const slab = (x, y, z, w, h, d, c) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshBasicMaterial({ color: c })); m.position.set(x, y, z); env.add(m); };
+  slab(0, -9.9, 0, 40, 0.2, 40, ground);
+  for (const s of strips) slab(...s);
+  return pmrem.fromScene(env, 0.04).texture;
+}
+const PLACES = {
+  studio: { background: 0x2b2f36, env: surroundings(0x3a4048, 0x55585c, [[-7, 9.8, 0, 2, 0.1, 30, 0xffffff], [7, 9.8, 0, 2, 0.1, 30, 0xffffff], [0, 3, -19.8, 30, 3, 0.1, 0xa8b4c4]]), ground: 0x6a6d70, sun: [0xfff4e6, 2.6], sky: [0xb9c6d8, 0x3a3c40, 0.7], exposure: 1.0 },
+  nile: { background: 0x9fc4e6, env: surroundings(0x8fb8e0, 0xc9ac7a, [[-12, 9.8, -8, 6, 0.1, 6, 0xfffbe8]]), ground: 0xc8ab78, sun: [0xfff0d2, 3.6], sky: [0xbcd6f2, 0x9a7f52, 1.0], exposure: 0.95 },
+};
+const hemi = new THREE.HemisphereLight(0xffffff, 0x444444, 1);
+const sun = new THREE.DirectionalLight(0xffffff, 2);
+sun.position.set(-5, 9, -6);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 9, bottom: -9, near: 1, far: 30 });
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(120, 120).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ roughness: 0.95 }));
+floor.receiveShadow = true;
+scene.add(hemi, sun, floor);
+function place(name) {
+  const p = PLACES[name];
+  scene.background = new THREE.Color(p.background);
+  scene.environment = p.env;
+  scene.environmentIntensity = 0.9;
+  floor.material.color.setHex(p.ground);
+  sun.color.setHex(p.sun[0]); sun.intensity = p.sun[1];
+  hemi.color.setHex(p.sky[0]); hemi.groundColor.setHex(p.sky[1]); hemi.intensity = p.sky[2];
+  renderer.toneMappingExposure = p.exposure;
+}
+
+const VIEWS = { three: [[-2.6, 1.5, -4.6], [0, 1.0, 0]], front: [[0, 1.2, -5.6], [0, 1.0, 0]], side: [[-5.6, 1.2, 0], [0, 1.0, 0]], back: [[1.4, 1.5, 5.2], [0, 1.0, 0]], face: [[-0.3, 1.74, -1.15], [0, 1.72, 0]] };
+const state = { scene: q.get('scene') ?? 'one', rank: q.get('rank') ?? 'grunt', action: q.get('action') ?? 'idle', view: q.get('view') ?? 'three', t: q.has('t') ? +q.get('t') : null, far: q.get('far') === '1', shield: q.get('shield') !== '0', turning: q.get('turning') === '1', speed: 1 };
+let cast = [], people = null, clock = 0;
+
+function clear() {
+  for (const c of cast) c.fig.dispose();
+  cast = [];
+  if (people) { scene.remove(people.group); people.dispose(); people = null; }
+}
+function add(rank, x, z, yaw, action, offset = 0) {
+  const fig = collector(rank);
+  fig.object3D.position.set(x, 0, z);
+  fig.object3D.rotation.y = yaw;
+  fig.object3D.autoUpdate = false;
+  scene.add(fig.object3D);
+  cast.push({ fig, rank, action, offset });
+}
+function build() {
+  clear();
+  place(state.scene === 'nile' ? 'nile' : 'studio');
+  if (state.scene === 'one') add(state.rank, 0, 0, 0, null);
+  if (state.scene === 'ranks') COLLECTOR_RANKS.forEach((r, i) => add(r, (i - 1.5) * 1.35, 0, 0, null));
+  if (state.scene === 'wave') {
+    const line = [['heavy', -3.2, -0.6, 'walk'], ['grunt', -2.1, 0.5, 'aim'], ['grunt', -1.0, -0.9, 'run'], ['sneak', 0.1, 0.9, 'walk'], ['grunt', 0.9, -0.3, 'fire'], ['heavy', 2.1, -1.0, 'brace'], ['grunt', 3.0, 0.6, 'walk'], ['grunt', 3.9, -0.5, 'aim']];
+    line.forEach(([r, x, z, a], i) => add(r, x, z, (i % 3 - 1) * 0.12, a, i * 0.37));
+  }
+  if (state.scene === 'nile') {
+    add('grunt', 0.55, 0, 0.25, null);
+    people = createPeople([{ who: 'man', act: 'stand', at: [-0.55, 0], yaw: Math.PI - 0.3 }, { who: 'woman', act: 'carry', item: 'jar', at: [-1.7, 0.9], yaw: Math.PI + 0.2 }], { ground: { heightAt: () => 0 }, quality: 'high', seed: 1300, ...PALETTES.nile });
+    scene.add(people.group);
+  }
+  for (const c of cast) for (const [i, lv] of c.fig.object3D.levels.entries()) lv.object.visible = (i === 1) === state.far;
+}
+function look(view = state.view, orbit, target) {
+  const v = VIEWS[view] ?? VIEWS.three, wide = state.scene === 'one' || view === 'face' ? 1 : state.scene === 'wave' ? 2.3 : 1.5;
+  const o = orbit ?? v[0].map((n, i) => (i === 1 ? n : n * wide)), tg = target ?? v[1];
+  camera.position.set(...o); controls.target.set(...tg); controls.update();
+}
+function fill() {
+  $('rank').replaceChildren(...COLLECTOR_RANKS.map((r) => new Option(r, r, false, r === state.rank)));
+  const acts = COLLECTOR_ACTIONS[state.rank];
+  if (!acts.includes(state.action)) state.action = 'idle';
+  $('action').replaceChildren(...acts.map((a) => new Option(a, a, false, a === state.action)));
+  $('scene').value = state.scene; $('view').value = state.view; $('far').checked = state.far; $('shield').checked = state.shield; $('turning').checked = state.turning;
+}
+function frame(dt) {
+  clock += dt * state.speed;
+  const once = TIMING[state.action];
+  for (const c of cast) {
+    const action = c.action ?? state.action, acts = COLLECTOR_ACTIONS[c.rank];
+    let t = state.t ?? clock + c.offset;
+    if (state.t == null && c.action == null && once && state.action !== 'fire') t %= once + 0.8;
+    c.fig.setShield(state.shield);
+    c.fig.setPose(acts.includes(action) ? action : 'idle', t);
+    for (const [i, lv] of c.fig.object3D.levels.entries()) lv.object.visible = (i === 1) === state.far;
+  }
+  people?.update(clock, camera);
+  controls.autoRotate = state.turning;
+  controls.update();
+  renderer.render(scene, camera);
+  $('read').textContent = `${state.scene} · ${state.rank} · ${state.action} · t ${(state.t ?? clock).toFixed(2)} s${state.far ? ' · far model' : ''}`;
+}
+function size(w = innerWidth, h = innerHeight) { renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+
+for (const id of ['scene', 'rank', 'action', 'view']) $(id).onchange = (e) => viewer.set({ [id]: e.target.value });
+for (const id of ['far', 'shield', 'turning']) $(id).onchange = (e) => viewer.set({ [id]: e.target.checked });
+$('speed').onchange = (e) => { state.speed = +e.target.value; };
+$('moment').oninput = (e) => { state.t = +e.target.value; };
+addEventListener('resize', () => size());
+
+window.viewer = {
+  state,
+  set(o) {
+    const rebuilt = ('scene' in o && o.scene !== state.scene) || ('rank' in o && o.rank !== state.rank);
+    const { orbit, target, ...rest } = o;
+    Object.assign(state, rest);
+    fill();
+    if (rebuilt) build();
+    if (rebuilt || 'view' in o || orbit || target) look(state.view, orbit, target);
+    frame(0);
+  },
+  async shot(name, w = 1600, h = 1200) {
+    renderer.setPixelRatio(1); size(w, h); frame(0);
+    const data = renderer.domElement.toDataURL('image/png');
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); size();
+    const port = q.get('save');
+    if (!port) return data.length;
+    const r = await fetch(`http://127.0.0.1:${port}/save?name=${encodeURIComponent(name)}`, { method: 'POST', body: data, headers: { 'Content-Type': 'text/plain' } });
+    return r.status;
+  },
+};
+if (q.get('clean') === '1') document.body.classList.add('clean');
+fill(); size(); build(); look();
+let last = performance.now();
+renderer.setAnimationLoop((now) => { const dt = Math.min(0.1, (now - last) / 1000); last = now; frame(dt); });
+</script>
+</body>
+</html>

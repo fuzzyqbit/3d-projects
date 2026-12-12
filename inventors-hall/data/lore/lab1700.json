@@ -1,0 +1,312 @@
+{
+  "id": "lab1700",
+  "era": {
+    "name": "an English market town, about 1775",
+    "in": "in the market town",
+    "summary": "About 1775 an English market town was busy with carts, coaches and market stalls, its streets being improved with turnpike roads, raised footways and oil lamps. Chemists of the time were catching and weighing 'airs': fixed air, inflammable air and, in 1774, the air we now call oxygen. Much of this work was done in private houses, with furnaces, glass and tubs of water.",
+    "source": "The chemists' own published papers, the Royal Society's records, and the well-recorded history of English towns and roads.",
+    "refs": [
+      "~/code/InventorsHall/docs/data/experiments.json (catching-gases, fixed-air, inflammable-air, oxygen, mass-never-lost cards)",
+      "~/code/Eureka/docs/research/entries-early.md (#3 Hales, #4 fixed air, #5 inflammable air, #6 soda water, #8 oxygen)",
+      "general history (well established): Georgian market towns, turnpikes, paving and street lighting"
+    ]
+  },
+  "sights": [
+    {
+      "id": "show-globes",
+      "title": "Show globes in the window",
+      "text": "The chemist's bow window holds great glass globes of coloured water, a long-lived sign of a shop that sells medicines, with drawers, jars and a mortar behind. Such shops sold chemists' raw materials too. In 1774 Joseph Priestley used red calx of mercury he had bought at an apothecary's: heated by sunlight through a burning lens, it gave off the air we call oxygen.",
+      "source": "Priestley described the experiment and the calx in print in 1775; when show globes first appeared is not dated.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/lab-substances.md (A2 red calx of mercury: Priestley bought 'mercurius calcinatus' at an apothecary's, fact-checked; P62)",
+        "~/code/InventorsHall/docs/data/experiments.json (oxygen card: 1 August 1774, burning lens 12 inches across)",
+        "general history (well established): coloured show globes in chemists' windows (start date uncertain)"
+      ],
+      "place": "the shop's bow window at the north end of the chemist's street front, past the house door",
+      "hint": "the shop window on the chemist's front"
+    },
+    {
+      "id": "bricked-window",
+      "title": "The bricked-up window",
+      "text": "One window on the chemist's front is bricked in, though its arch and sill still show. From 1696 to 1851 householders paid a tax by the number of their windows, and many filled some in to pay less. Not every blank window was for the tax, though: some were built blind just to keep a front looking even.",
+      "source": "The window tax is recorded in Acts of Parliament from 1696 until its repeal in 1851.",
+      "certainty": "high",
+      "refs": [
+        "general history (well established): the window tax, 1696-1851",
+        "~/code/InventorsHall/docs/js/worlds/lab1700.js (header: bricked-up windows, the window tax 1696-1851)"
+      ],
+      "place": "the bricked-up window on the chemist's street front",
+      "hint": "on the chemist's front, a blind window"
+    },
+    {
+      "id": "yard-pump",
+      "title": "The yard pump and trough",
+      "text": "Water for the kitchen, the washing and the laboratory comes from this pump. Chemists needed plenty. Since Stephen Hales's work of the 1720s they had caught the airs given off by heated things in jars full of water, standing upside down in a tub: the gas pushed the water down, so it could be measured and kept.",
+      "source": "Hales described his method in Vegetable Staticks, 1727.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (catching-gases card)",
+        "~/code/Eureka/docs/research/entries-early.md (#3 Hales)",
+        "~/code/InventorsHall/docs/research/labs.md (lab1700 look: the pneumatic trough)"
+      ],
+      "place": "the pump and stone trough by the lab's back door in the yard",
+      "hint": "in the yard, by the back door"
+    },
+    {
+      "id": "carboys",
+      "title": "Carboys of vitriol",
+      "text": "Big glass bottles packed in wicker, carboys, hold oil of vitriol, a strong acid. Poured on chalk it fizzes out fixed air, the gas Joseph Black studied in the 1750s, which puts out a flame and turns limewater milky. In 1772 Joseph Priestley used it to make sparkling water like the spa waters of Seltzer and Pyrmont. Watered down and poured on iron or zinc, the acid gives off a very light gas that burns.",
+      "source": "Black's paper of 1756, Priestley's 1772 pamphlet and Cavendish's paper of 1766 describe these.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (fixed-air and inflammable-air cards)",
+        "~/code/Eureka/docs/research/entries-early.md (#6 Soda water: chalk, water and oil of vitriol; Seltzer and Pyrmont)",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1700.js (a carboy of vitriol in its wicker hamper)"
+      ],
+      "place": "the casks and wicker-cased carboys in the yard",
+      "hint": "the wicker bottles in the yard"
+    },
+    {
+      "id": "coal-and-charcoal",
+      "title": "Coal and charcoal",
+      "text": "The bays hold two fuels. Coal heats the house; it was often called sea coal, from the coal shipped by sea from the north-east to London. Charcoal, made by slowly burning wood with little air, gives a clean, steady heat with little smoke, and chemists and assayers used it in their furnaces.",
+      "source": "General history of English fuel; charcoal furnaces are shown in chemistry books of the period.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): 'sea coal' from the north-east coalfield shipped to London; charcoal made from wood and used in furnaces",
+        "~/code/InventorsHall/docs/research/labs.md (lab1700 look: charcoal for the furnace)"
+      ],
+      "place": "the coal and charcoal bays under the lean-to at the yard's north end",
+      "hint": "the fuel bays at the yard's north end"
+    },
+    {
+      "id": "furnace-shed",
+      "title": "The furnace shed",
+      "text": "The brick furnace in the shed glows all morning, with crucibles, tongs and a sand bin round it. Heat was the chemist's great tool, and the balance was another. Joseph Black found that chalk burned to quicklime loses almost half its weight, given off as an air. In 1774 Antoine Lavoisier heated tin sealed in glass and found it weighed the same before and after: nothing is lost.",
+      "source": "Black's paper of 1756 and Lavoisier's work of 1774, printed as a law in 1789.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (fixed-air and mass-never-lost cards)",
+        "~/code/Eureka/docs/research/entries-early.md (#4 fixed air, #10 Lavoisier's sealed tin)"
+      ],
+      "place": "the furnace shed against the yard's west wall, its fire glowing",
+      "hint": "the shed with the glowing fire"
+    },
+    {
+      "id": "street-and-footways",
+      "title": "Kerbs, kennel and footways",
+      "text": "The cobbled carriageway dips to a kennel down its middle, which carries rain and filth away. Along the houses run flagged footways raised behind kerbstones, with posts where carts come close. Raised footways with kerbs were a fairly new improvement, spreading after London's paving acts of the 1760s. Shops still hang out signs; London took most of its hanging signs down from 1762.",
+      "source": "General history of Georgian street improvement and the London paving acts.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the Westminster Paving Act of 1762 and later acts; raised kerbed footways; removal of hanging signs in London",
+        "~/code/InventorsHall/docs/js/worlds/lab1700.js (header: kennel, flagged footways behind kerbs and posts; hanging signs still allowed outside London)"
+      ],
+      "place": "the High Street outside the lab's street door",
+      "hint": "out of the lab's street door"
+    },
+    {
+      "id": "oil-lamps",
+      "title": "Oil lamps",
+      "text": "Oil lamps hang on iron brackets from the house fronts and stand on posts in the market place: glass lanterns round a wick burning oil. They are out now. A lamplighter comes by day with his ladder to clean the glass and trim the wicks, and comes back at dusk to light them. His ladder is still leaning against a post.",
+      "source": "General history of street lighting before gas, which came in the early 1800s.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): oil street lamps and lamplighters in 18th-century English towns",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1700.js (lamps on brackets and posts, the lamplighter's ladder)"
+      ],
+      "place": "the lamps on brackets along the street, and the ladder against a lamp post in the market place",
+      "hint": "look for a ladder against a lamp"
+    },
+    {
+      "id": "market-house",
+      "title": "The market house",
+      "text": "The market house has an open arcade below, where traders could sell under cover, and a room above, often used for the town's business. The clock in its cupola, like the church clock, gave the town its time, for a watch was costly. Around it, stalls under awnings sell greens, apples, cheese, bread, eggs, fish, pots, baskets and cloth.",
+      "source": "Many such market houses still stand in English towns; their use is well recorded.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): arcaded market houses with a room above in English market towns",
+        "~/code/InventorsHall/docs/js/worlds/lab1700.js (MARKET_HOUSE; STALLS goods)"
+      ],
+      "place": "the market house with the clock in its cupola, across the street in the market place",
+      "hint": "under the clock in the market place"
+    },
+    {
+      "id": "town-pump",
+      "title": "The town pump",
+      "text": "The town pump and its horse trough serve everyone without a well or pump of their own. Water was carried home in pails and pots, a daily job that often fell to women, girls and servants. Horses drank at the trough after bringing loads in to market.",
+      "source": "General history: before piped water, most towns drew water from wells and public pumps.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): public pumps and carried water in 18th-century towns",
+        "~/code/InventorsHall/docs/js/worlds/lab1700.js (TOWN_PUMP and its horse trough)"
+      ],
+      "place": "the town pump and horse trough at the south end of the market place",
+      "hint": "the pump in the market place"
+    },
+    {
+      "id": "the-swan",
+      "title": "The Swan",
+      "text": "The Swan is a coaching inn. Stagecoaches came through its carriage arch into the yard to set down passengers and change horses, and travellers ate and slept here. Better turnpike roads made coaches much faster during the 1700s. Inns were also where carriers' waggons set out and arrived, and where people met to do business.",
+      "source": "General history of English coaching inns and road travel.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): coaching inns, stagecoaches and carriers in 18th-century England"
+      ],
+      "place": "the Swan, with its carriage arch, on the far side of the market place",
+      "hint": "the inn across the market place"
+    },
+    {
+      "id": "turnpike",
+      "title": "The turnpike gate",
+      "text": "At the south end of town a white gate closes the road beside a tollhouse with its board of tolls. A turnpike trust, set up by Act of Parliament, charged coaches, carts, riders and driven animals to use the road, and spent the money mending it. The first turnpike, run by the county's justices, came in 1663; trusts followed from 1706, and by the 1770s they ran most of England's main roads.",
+      "source": "Turnpike trusts were each set up by Act of Parliament, so their dates are well recorded.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the first turnpike (run by justices) 1663, turnpike trusts from 1706, widespread on main roads by the 1770s"
+      ],
+      "place": "the turnpike gate and tollhouse at the south end of the High Street",
+      "hint": "at the south end of the street"
+    },
+    {
+      "id": "parish-church",
+      "title": "The parish church",
+      "text": "The parish church closes the north end of the street, its tower holding the bells and a clock. Besides its services, the parish ran much of local life: its officers collected a rate from householders to help the poor, and it kept the registers of baptisms, marriages and burials.",
+      "source": "Parish registers and poor-rate books survive for many English parishes.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the parish as a unit of local government, the poor rate, parish registers"
+      ],
+      "place": "the church tower beyond the churchyard wall at the north end of the street",
+      "hint": "at the north end, the tower"
+    }
+  ],
+  "people": [
+    {
+      "id": "yard-maid",
+      "role": "a maid",
+      "lines": [
+        "Water first, before anyone's up: for the kitchen, the copper for the washing and the laboratory, which drinks more than both. The master fills a whole tub just to catch his airs in.",
+        "Then the fires to light and the front step to scrub."
+      ],
+      "source": "General history of household service; chemists caught gases over tubs of water.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): servants' work of water, fires and washing",
+        "~/code/Eureka/docs/research/entries-early.md (#3 Hales: gases caught over water)"
+      ],
+      "fits": "the maid at the yard pump (who 'maid', act 'hoe'), by her own talk"
+    },
+    {
+      "id": "chemists-man",
+      "role": "a chemist's man",
+      "lines": [
+        "I keep the furnace going: charcoal in, ash raked out, and the bellows when he wants it hotter.",
+        "Heat chalk hard enough and it turns to quicklime, and it loses almost half its weight. That goes off as an air."
+      ],
+      "source": "Joseph Black weighed chalk before and after burning it, in the 1750s.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (fixed-air card)",
+        "~/code/InventorsHall/docs/research/labs.md (lab1700 look: furnace, charcoal, bellows)"
+      ],
+      "fits": "the chemist's man raking the furnace in the shed (who 'workman', act 'hoe', item 'hoe', the rake), by his own talk"
+    },
+    {
+      "id": "charcoal-porter",
+      "role": "a porter",
+      "lines": [
+        "Sacks of charcoal from the bays to the furnace shed, all morning. It's light for its size, but it blackens everything it touches."
+      ],
+      "source": "General history: charcoal is light and was carried in sacks.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): charcoal carried and stored in sacks",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1700.js (coal and charcoal bays: sacks of charcoal)"
+      ],
+      "fits": "the porter carrying a sack across the yard from the bays to the shed (who 'porter', act 'walk'), by his own talk"
+    },
+    {
+      "id": "market-woman",
+      "role": "a market woman",
+      "lines": [
+        "Market day. I've come for what the house needs: greens, a cheese, eggs if they're fresh. The best goes early, so I'm out before eight."
+      ],
+      "source": "General history of English market days.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): weekly market days in English market towns",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1700.js (the clock: five past eight in the morning)"
+      ],
+      "fits": "the market women walking with baskets: who 'market', act 'carry', item 'basket'"
+    },
+    {
+      "id": "stallholder",
+      "role": "a stallholder",
+      "lines": [
+        "I bring eggs and butter in from the farm every market day and pay a toll for my pitch. Farmers' wives have sold here like this for generations."
+      ],
+      "source": "General history: markets charged traders tolls for their stalls.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): stall tolls at English markets; farm produce sold by farmers' wives"
+      ],
+      "fits": "the woman behind the egg stall in the market place: who 'market', act 'stand', near the egg stall"
+    },
+    {
+      "id": "crossing-sweeper",
+      "role": "a crossing sweeper",
+      "lines": [
+        "I sweep a clean path across the street through the mud and dung, so ladies and gentlemen can cross without spoiling their shoes. Most give me nothing; some give a coin."
+      ],
+      "source": "General history: crossing sweepers worked for tips in English towns.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): crossing sweepers in 18th-century streets"
+      ],
+      "fits": "the crossing sweeper with his besom in the street outside the chemist's (who 'workman', act 'hoe', item 'sickle', drawn as a besom, at [15.2, -10.4]), by his own talk"
+    },
+    {
+      "id": "beadle",
+      "role": "a beadle",
+      "lines": [
+        "I'm the parish beadle. I keep order at church and in the street, and I move on beggars who don't belong to this parish.",
+        "Our own poor get help from the rate. Strangers who need help are sent back to the parish they belong to."
+      ],
+      "source": "General history: the Poor Law and the settlement laws from 1662.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): parish beadles; the poor rate; settlement laws from 1662"
+      ],
+      "fits": "the beadle walking slowly with his staff: who 'gent', act 'walk', item 'staff' (the slow one, speed 0.55), by his own talk"
+    },
+    {
+      "id": "carrier",
+      "role": "a carrier",
+      "lines": [
+        "My waggon goes to the city and back on the same days every week, with goods, parcels and a few passengers who can't pay for the coach. It's slow, but it's cheap.",
+        "The turnpike tolls cost me, but the roads are better for them."
+      ],
+      "source": "General history of carriers' waggons on English roads.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): carriers' waggons on regular routes, carrying goods and poorer passengers; turnpike tolls"
+      ],
+      "fits": "the carrier standing by his waggon near the Swan: who 'workman', act 'stand', at [40.0, -18.6], by his own talk"
+    },
+    {
+      "id": "ostler",
+      "role": "an ostler",
+      "lines": [
+        "I look after the horses at the Swan: water, feed, a rub down. When a coach comes in we have a fresh team harnessed and out again as fast as we can."
+      ],
+      "source": "General history of coaching inns, where coaches changed horses.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): ostlers and changing horses at coaching inns"
+      ],
+      "fits": "the ostler at the Swan's carriage arch: who 'workman', act 'stand', at [43.2, -20.2], by his own talk"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventors' Hall: parts and glassware</title>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0a07; color: #e9dcc0; font: 13px Georgia, serif; }
+  canvas { display: block; }
+  .bar { position: fixed; left: 10px; top: 10px; background: rgba(20, 14, 8, 0.78); padding: 8px 10px; border: 1px solid rgba(212, 164, 90, 0.4); border-radius: 3px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; max-width: calc(100vw - 40px); }
+  .bar select { max-width: 280px; background: #1c140c; color: #e9dcc0; border: 1px solid #6a5034; }
+  .bar button { background: #2a1e12; color: #e9dcc0; border: 1px solid #6a5034; cursor: pointer; }
+  .info { position: fixed; left: 10px; bottom: 10px; background: rgba(20, 14, 8, 0.78); padding: 8px 10px; border: 1px solid rgba(212, 164, 90, 0.3); border-radius: 3px; max-width: min(560px, calc(100vw - 40px)); line-height: 1.45; }
+  .info b { color: #f0c878; }
+  .info .small { opacity: 0.75; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <button id="prev">&#9664;</button>
+  <select id="pick"></select>
+  <button id="next">&#9654;</button>
+  <label><input type="checkbox" id="turning" checked> turning</label>
+  <label><input type="checkbox" id="animate" checked> working</label>
+  <label><input type="checkbox" id="sockets"> sockets</label>
+</div>
+<div class="info" id="info"></div>
+<script type="module" src="js/art/parts-viewer.js"></script>
+</body>
+</html>

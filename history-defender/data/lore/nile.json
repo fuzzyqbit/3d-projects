@@ -1,0 +1,420 @@
+{
+  "id": "nile",
+  "era": {
+    "name": "the Nile, about 1300 BC",
+    "in": "on the Nile",
+    "summary": "Egypt about 1300 BC was a land of farmers strung along one river. Almost no rain fell: each summer the Nile flooded the fields and left fresh mud, and as the water went down the barley and emmer were sown in it. Now it is shemu, the dry harvest season, when the river is low, the grain is cut and gardens are watered by hand. There were no coins, so taxes and wages were paid in grain, and the scribes counted every measure.",
+    "source": "Tomb paintings and models, accounts and letters on papyrus, and the digging of towns, temples and fields.",
+    "refs": [
+      "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year)",
+      "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state)",
+      "~/code/Turning Points/docs/research/nile/how-it-worked.md (8. Trade and expeditions, and the question of money: There was no money)",
+      "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: a farmer, a soldier at Semna and a scribe)",
+      "~/code/InventorsHall/docs/research/workshops-ancient.md (The look of the room: The Nile, Egypt)"
+    ]
+  },
+  "sights": [
+    {
+      "id": "river-low-water",
+      "title": "The river at low water",
+      "text": "Almost no rain falls in Egypt. The Nile rises each summer because monsoon rains fall far to the south, on the highlands of Ethiopia, then sinks slowly for the rest of the year to its lowest at the end of shemu, about now. Each flood left a thin new layer of mud on the fields, and that silt was what made them fertile, year after year, with hardly any manure.",
+      "source": "River gauge records kept before the Aswan dams show the yearly rise and fall; ancient texts name the seasons by the river.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: One river, one rain; The timetable; The three seasons)",
+        "~/code/Turning Points/docs/research/nile/how-verification.md (first pass row 13, s1-90pct)"
+      ],
+      "place": "the river at low water and its silt bank, below the yard",
+      "hint": "down at the water’s edge"
+    },
+    {
+      "id": "nilometer",
+      "title": "The nilometer",
+      "text": "A nilometer was a stair, a well or a column marked in cubits, so officials could read how high the river stood. A royal cubit was about 52 cm, split into 7 palms. Watched through the rising weeks, the marks showed whether the flood would be poor, good or dangerous, and so how big the harvest, and the taxes, would be. In this low season the water stands near the bottom steps.",
+      "source": "Several survive, at Elephantine among others, and the Greek writer Strabo described one in use about 25 BC.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (2. Nilometers, and how the south knew first)",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: How the crown measured and taxed by the flood)",
+        "~/code/Turning Points/docs/research/nile/how-verification.md (first pass rows 17, 20, 23)",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Nilometer (flood gauge))",
+        "~/code/InventorsHall/docs/data/inventions.json (nilometer: card, sources)"
+      ],
+      "place": "the nilometer stair down to the river beside the temple",
+      "hint": "by the river, beside the temple"
+    },
+    {
+      "id": "shadufs",
+      "title": "The shadufs",
+      "text": "A shaduf is a long pole swinging on a crossbar, with a lump of dried mud or a stone on the short end and a bucket on the long end. The worker pulls the empty bucket down into the river; the weight swings it up full and he tips it into a channel. It probably reached Egypt from the east around 1500 BC, and a painting of about 1250 BC shows one watering a garden. Shadufs are still used beside the Nile today.",
+      "source": "A tomb painting at Thebes shows one at work; modern field studies have measured how much water they lift.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Shaduf (swing-beam water lift))",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Fact-check: shaduf rows)",
+        "~/code/InventorsHall/docs/data/inventions.json (shaduf: card, sources)"
+      ],
+      "place": "the three shadufs on the east bank, lifting into basins and channels that water the gardens",
+      "hint": "on the bank, east of the yard"
+    },
+    {
+      "id": "barley-harvest",
+      "title": "Barley at harvest",
+      "text": "Barley and emmer wheat were sown in the wet mud as the flood drained away, and ripened in three or four months, in shemu. Reapers cut the stalks with wooden sickles set with flint teeth, often high up, just below the ears, and left the rest standing as straw. Barley made bread and, above all, beer, which everyone drank.",
+      "source": "Tomb paintings show the harvest step by step, and sickles with flint teeth have been dug up.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: Basin irrigation, step 4)",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (flint sickle))",
+        "general history (well established): wooden sickles set with flint blades; reaping high below the ears in tomb scenes; barley for bread and beer, the everyday drink"
+      ],
+      "place": "the barley fields being reaped, and the stubble with its stooks",
+      "hint": "out in the barley, past the gardens"
+    },
+    {
+      "id": "flax-field",
+      "title": "The flax field",
+      "text": "Flax was grown for linen, the cloth nearly every Egyptian wore, from a farmer's kilt to a priest's robe. It was pulled up by the roots rather than cut, so the fibres stayed as long as possible. The stalks were soaked until the soft parts rotted, then beaten and combed, and the fibres spun into thread and woven.",
+      "source": "Tomb paintings show flax pulled and spun, and a great deal of Egyptian linen survives in tombs.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/map-notes.md (7. Goods: linen not a game good)",
+        "general history (well established): flax pulled by the roots, retted, beaten, combed and spun into linen, the common cloth of Egypt, shown in tomb scenes and found in burials"
+      ],
+      "place": "the flax field east of the barley, by the river",
+      "hint": "the field in blue flower, by the river"
+    },
+    {
+      "id": "dykes-and-basins",
+      "title": "Dykes, channels and basins",
+      "text": "Earth banks divided the flood plain into basins. When the river rose the banks were cut open, the basins filled a metre or two deep, and the water stood for a month or more while the soil soaked and the mud settled. Then it was let out and the seed went straight into the wet ground. In a low flood the higher basins stayed dry and grew nothing, so some farmers lost everything while others were spared.",
+      "source": "Ancient texts, and the basin farming Egyptians still practised until the dams of the 1800s and 1900s changed the river.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: Basin irrigation; What a low flood did)",
+        "~/code/Turning Points/docs/research/nile/how-verification.md (first pass row 15 and second pass row 16, s1-45days: about 45 days, or a month)"
+      ],
+      "place": "the irrigation channels and dykes between the fields, and the canal round them",
+      "hint": "on the banks between the fields"
+    },
+    {
+      "id": "threshing-floor",
+      "title": "The threshing floor",
+      "text": "Sheaves came to a hard, beaten circle of earth, where cattle or donkeys were driven round and round over the ears until their hooves knocked the grain loose. Then a winnower tossed it into the breeze with a pair of wooden scoops: the light chaff blew away and the heavy grain fell back. Scribes measured the clean grain before it went into store.",
+      "source": "Tomb paintings show threshing, winnowing and the scribes counting, much as here.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (threshed under oxen))",
+        "general history (well established): threshing by animals treading the ears; winnowing with paired wooden scoops; scribes recording the measured grain, all shown in New Kingdom tomb scenes"
+      ],
+      "place": "the threshing floor with its winnower, east of the village",
+      "hint": "a beaten circle east of the village"
+    },
+    {
+      "id": "granaries",
+      "title": "The granaries",
+      "text": "Grain was kept in tall domed silos of mud brick, filled from the top by ladder and emptied through a small door near the bottom. Egypt had no coins: taxes came in as grain and wages went out as grain, bread and beer, so a granary was a treasury and a pay chest at once. Grain was measured in heqats of about 4.8 litres; in this age a sack, a khar, held 16 of them.",
+      "source": "Clay models of granaries were put in tombs, and accounts on papyrus record grain paid in and out.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state: Grain was the state; Grain as wages)",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (8. Trade and expeditions: There was no money)",
+        "~/code/Turning Points/docs/research/nile/how-verification.md (first pass row 37, s4-heqat: a New Kingdom khar of 16 heqat, 76.8 L)",
+        "general history (well established): domed mud-brick silos filled from the top, shown in tomb models and paintings"
+      ],
+      "place": "the beehive granaries behind their wall in the village",
+      "hint": "behind a wall at the village’s edge"
+    },
+    {
+      "id": "mud-brick-village",
+      "title": "Mud-brick houses on the mound",
+      "text": "Houses were built of bricks of river mud mixed with straw, shaped in wooden moulds and dried in the sun. Villages stood on raised ground, a kom, above the usual reach of the flood; when old houses fell down, new ones went up on top, so the mound grew over the centuries. A farmer's family had a mat or two and a chest, and lived on bread, beer, onions, fish and dates.",
+      "source": "Excavated towns and villages, mud bricks still being made the same way, and models and paintings from tombs.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (house, furniture, diet))",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: What a high flood did (villages on the levee))",
+        "general history (well established): sun-dried bricks of Nile mud and straw made in wooden moulds; settlement mounds (koms) built up by rebuilding"
+      ],
+      "place": "the village of mud-brick houses on its low mound (kom), south of the yard",
+      "hint": "among the houses on the mound"
+    },
+    {
+      "id": "temple-pylon",
+      "title": "The pylon and its flagstaffs",
+      "text": "A temple's front was a pylon: two tall sloping towers with a gateway between, and tall masts with pennants standing in slots in their face. Carved and painted on the towers, the king strikes down Egypt's enemies before a god. It is usually read as the king doing his duty to keep maat, the right order of the world, against chaos. (The signs carved here are made up for the game.)",
+      "source": "Many pylons still stand along the Nile, with their reliefs and their flagstaff slots, at Karnak, Luxor and elsewhere.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (12. The king, the gods and justice: Justice (Maat, the order of the world))",
+        "general history (well established): New Kingdom temple pylons with flagstaff recesses; the smiting scene carved on pylon faces"
+      ],
+      "place": "the temple pylon with its flagstaffs and the reliefs of the king smiting enemies before a god",
+      "hint": "at the temple gate, west of the yard"
+    },
+    {
+      "id": "seated-colossi",
+      "title": "The seated colossi",
+      "text": "Huge seated statues of the king often sat before a temple gate, usually carved from a single block of hard stone such as granite from Aswan, far upriver. Statues like these were dragged with no wheels: a tomb painting of about 1900 BC shows 172 men hauling a governor's seated statue of about 58 tonnes on a sledge, while one man pours water on the ground in front to help it slide.",
+      "source": "The hauling scene was painted in the tomb of the governor Djehutihotep; colossi survive before many temples.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (5. The nomes and the nomarchs: Djehutihotep)",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Moving a stone block: levers, sledge, wet track and ramp)",
+        "~/code/InventorsHall/docs/data/inventions.json (block-sledge-ramp: card, sources)",
+        "~/code/Turning Points/docs/research/nile/map-notes.md (7. Goods: marble, Elephantine granite)",
+        "general history (well established): colossal seated statues of the king before New Kingdom temple pylons"
+      ],
+      "place": "the two seated colossi before the temple pylon",
+      "hint": "two giants by the temple gate"
+    },
+    {
+      "id": "gods-house",
+      "title": "The god's house",
+      "text": "A temple was the house of a god, not a hall for worshippers. Most people came no further than the gate or the outer court, where offerings of bread, beer, flowers and oil were laid on tables like these. Behind the shut doors of the sanctuary, priests looked after the god's statue every day, washing, dressing and feeding it. Temples owned fields and storehouses, and fed their staff from them by rank.",
+      "source": "Temple walls show the daily rites, and temple accounts on papyrus list who was paid what.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state: The Lahun papyri (a temple fed its staff by rank))",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (12. The king, the gods and justice: Amun’s rise)",
+        "general history (well established): the sanctuary closed to all but priests; the daily care of the cult statue; temple estates of land and stores"
+      ],
+      "place": "the temple court with its columns, the sanctuary with its doors shut, and the offering tables before the gate",
+      "hint": "inside the temple court"
+    },
+    {
+      "id": "river-boats",
+      "title": "Boats on the river",
+      "text": "The Nile was Egypt's main road. Boats drifted north with the current and sailed south on the wind, which blows mostly from the north; in writing, a boat with its sail up stood for going south. Fishermen and hunters used light skiffs of papyrus stems tied in bundles, while planked boats with a square sail carried grain, cattle and stone to quays like the temple's.",
+      "source": "Tomb models and paintings show both kinds of boat, and a few real wooden boats have been found buried.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (8. Trade and expeditions: Byblos (the Byblos ship))",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (The look of the room: The Nile, Egypt (papyrus and reeds))",
+        "general history (well established): travel north with the current and south under sail on the north wind; the sailing-boat sign for going south; papyrus skiffs and planked cargo boats"
+      ],
+      "place": "the boats: the papyrus skiffs moored by the banks and the planked cargo boat under its square sail, seen from the temple quay",
+      "hint": "on the temple’s stone quay"
+    },
+    {
+      "id": "old-pyramid",
+      "title": "The old pyramid",
+      "text": "Where the flood stopped, the desert began. By 1300 BC the great pyramids were already more than a thousand years old, and no king was building one: kings were now buried in tombs cut into the cliffs at Thebes. Old pyramids were sometimes repaired, though; about 1250 BC a son of Ramesses II, Prince Khaemwaset, had some near Memphis restored and labelled. Here the game shows an old pyramid, its upper courses gone, with a mud-brick ramp up its face for the repairers: a picture of such work, not a record.",
+      "source": "The pyramids still stand, and inscriptions of Khaemwaset survive on some of them.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the Giza pyramids built about 2600-2500 BC; New Kingdom kings buried in rock-cut tombs in the Valley of the Kings at Thebes; Prince Khaemwaset, son of Ramesses II, left restoration inscriptions on old pyramids in the Memphis region",
+        "~/code/InventorsHall/docs/js/worlds/nile.js and js/render/worlds/nile.js (the pyramid and causeway; design note: Ramesside restoration, not new building)"
+      ],
+      "place": "the desert edge beyond the canal, looking out to the old pyramid with its missing top courses, its mud-brick ramp and its causeway",
+      "hint": "at the desert’s edge, looking south-west"
+    }
+  ],
+  "people": [
+    {
+      "id": "shaduf-man",
+      "role": "a man working a shaduf",
+      "lines": [
+        "Down goes the bucket into the river, and the lump of mud on the short end swings it up full. I tip it into the trough and off it runs to the gardens. All day like this, while the river is low.",
+        "The trick is where the pole pivots: about a fifth of the way along, near the weight, so the weight does most of the lifting. Make the weight too heavy, though, and I can't pull the empty bucket down."
+      ],
+      "source": "Tomb paintings show shadufs at work, and the same machine is still used, and measured, beside the Nile.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Shaduf: How it works; Real failure modes)",
+        "~/code/InventorsHall/docs/data/inventions.json (shaduf: card, sources)"
+      ],
+      "fits": "the three men at the shadufs on the bank (act 'shaduf')"
+    },
+    {
+      "id": "gardener",
+      "role": "a gardener",
+      "lines": [
+        "The big fields drink once a year, from the flood. My garden needs water every day in this heat, so it comes up by shaduf, bucket by bucket, and I hoe little channels to lead it round the beds.",
+        "Onions and greens for the pot. Bread and beer fill you up, but an onion makes the bread worth eating."
+      ],
+      "source": "Tomb paintings show gardens watered by shaduf, and onions were an everyday food.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (garden plots watered by hand; diet))",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Shaduf: History card (the Ipuy painting of a garden))",
+        "general history (well established): the wooden hoe"
+      ],
+      "fits": "the two gardeners hoeing by the shadufs (act 'hoe', item 'hoe')"
+    },
+    {
+      "id": "reaper",
+      "role": "a reaper",
+      "lines": [
+        "We cut high, just under the ears, with sickles of wood set with sharp flint teeth. Keep the line moving and don't fall behind the man beside you.",
+        "Before a stalk was cut, the scribes came out to measure the standing crop and work out what we owe. Whoever holds the land takes a share: the king, a temple or some great man."
+      ],
+      "source": "Tomb paintings show reaping and the measuring of fields; accounts on papyrus record the dues.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (flint sickle; assessors who measured the standing crop; the share owed))",
+        "general history (well established): wooden sickles with flint blades"
+      ],
+      "fits": "the reapers in the barley (act 'reap', item 'sickle')"
+    },
+    {
+      "id": "sheaf-carrier",
+      "role": "a man carrying sheaves",
+      "lines": [
+        "Field to threshing floor and back, all morning. I drop the sheaves by the floor and the animals tread the grain out of them.",
+        "They look light, but by midday my shoulder knows better. Still, a good harvest fills the granaries, and it's the lean years after a low flood that people fear."
+      ],
+      "source": "Tomb paintings show sheaves carried from the field to the threshing floor.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (threshed under oxen))",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: What a low flood did)",
+        "general history (well established): sheaves carried from the field to the threshing floor in harvest scenes"
+      ],
+      "fits": "the men carrying sheaves from the barley to the threshing floor (act 'walk', item 'sheaf')"
+    },
+    {
+      "id": "winnower",
+      "role": "a winnower",
+      "lines": [
+        "I toss the threshed grain up with my two wooden scoops and let the breeze do the rest. The chaff blows off in a cloud and the heavy grain falls back in a heap.",
+        "When it's clean, the scribe measures it out, heqat by heqat, before it goes to the granary. Every measure is written down."
+      ],
+      "source": "Winnowing with paired scoops, and scribes recording the grain, are painted in many tombs.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state)",
+        "~/code/Turning Points/docs/research/nile/how-verification.md (first pass row 37, s4-heqat)",
+        "general history (well established): winnowing with paired wooden scoops in tomb scenes"
+      ],
+      "fits": "the winnower at the threshing floor (act 'winnow')"
+    },
+    {
+      "id": "water-carrier",
+      "role": "a woman carrying water",
+      "lines": [
+        "It hardly ever rains here, so every drop the house uses comes up from the river in a jar on my head. Down the bank, fill it, and back up the mound again.",
+        "Now the river's at its lowest, so it's a long way down. When the flood comes the water spreads over all the fields, and the village stands above it like an island."
+      ],
+      "source": "Almost no rain falls in Egypt; the Greek writer Herodotus saw villages standing above the flood like islands.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (1. The flood and the farming year: One river, one rain; The timetable)",
+        "general history (well established): villages on raised mounds standing out of the flood like islands (Herodotus 2.97); water carried in jars from the river"
+      ],
+      "fits": "the women carrying water jars on their heads up from the river to the village (act 'carry', item 'jar')"
+    },
+    {
+      "id": "basket-woman",
+      "role": "a woman carrying a basket",
+      "lines": [
+        "Bread, onions, a few dates, and fish when we can get it: that's what goes in the basket, and what we eat most days.",
+        "Baskets are woven from palm leaf and rushes, and we carry nearly everything in them."
+      ],
+      "source": "Food remains and paintings in tombs, and many woven baskets that survive in the dry ground.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (diet: bread, beer, onions, fish and dates))",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (The look of the room: The Nile, Egypt (baskets))",
+        "general history (well established): baskets of palm leaf and rush"
+      ],
+      "fits": "the woman carrying a basket in the village (act 'carry', item 'basket')"
+    },
+    {
+      "id": "scribe",
+      "role": "a scribe",
+      "lines": [
+        "My palette holds two cakes of ink, black and red, and my reed brushes. I count what comes in at the temple gate: grain, jars, loaves, cattle. All of it is written down.",
+        "I learned as a boy by copying old writings over and over. The old books say no job is greater than a scribe's: the farmer works in the mud while I sit and write."
+      ],
+      "source": "Scribes' palettes survive, and the texts boys copied in school, praising the scribe's life, survive too.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A scribe (trained by copying; counting; the Satire of the Trades))",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state: The Lahun papyri (temple day-books))",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (The look of the room: The Nile, Egypt (a scribe with a palette))",
+        "general history (well established): the scribe’s palette with black and red ink and reed brushes"
+      ],
+      "fits": "the seated scribe with a palette at the temple gate (act 'sit', item 'palette')"
+    },
+    {
+      "id": "grinding-woman",
+      "role": "a woman grinding grain",
+      "lines": [
+        "Every loaf starts here, on my knees at the grinding stone, rubbing the grain between this flat stone and the one in my hands. Making enough flour for the family takes a long time every day.",
+        "A little grit from the stones always gets into the flour. You can feel it in the bread, and over the years it wears your teeth down."
+      ],
+      "source": "Grinding stones turn up wherever Egyptians lived, and models show women at them; mummies show worn teeth.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): grain ground by hand on saddle querns, usually by women, shown in tomb models; grit in bread wearing down teeth, seen in mummies",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (diet of bread and beer))"
+      ],
+      "fits": "the woman grinding grain at a quern in the village (act 'grind')"
+    },
+    {
+      "id": "traveller",
+      "role": "a man with a staff",
+      "lines": [
+        "I'm going down to the quay for a boat. Going north you just let the current carry you; coming back south you raise the sail, because the wind blows from the north.",
+        "Nobody walks far when there's a river. Grain, stone, cattle, people: everything goes by boat."
+      ],
+      "source": "Tomb models and paintings show boats rowing and drifting north and sailing south.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): travel north with the current and south under sail on the prevailing north wind; the river as Egypt’s main highway"
+      ],
+      "fits": "the man walking alone with a staff from the yard toward the temple quay (act 'walk', item 'staff', not the one beside the sledge team)"
+    },
+    {
+      "id": "hauler",
+      "role": "a hauler",
+      "lines": [
+        "Rope over the shoulder, lean, and pull together on the call. Wheels would only sink in ground like this, so the block rides on a wooden sledge.",
+        "Most of the big building work is done in the flood months, when the fields are under water and farmers have no field work. But a temple always needs stone. We're paid in bread, beer and grain."
+      ],
+      "source": "Tomb paintings show gangs hauling sledges; their rations are listed in accounts on papyrus.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Moving a stone block: levers, sledge, wet track and ramp)",
+        "~/code/InventorsHall/docs/data/inventions.json (block-sledge-ramp: card, sources)",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (17. Daily life: A farmer (the flood months, when the crown called men out for quarries and building sites))",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state: Grain as wages)"
+      ],
+      "fits": "the haulers dragging the limestone block on its sledge (act 'haul', the sledge team)"
+    },
+    {
+      "id": "water-pourer",
+      "role": "a man pouring water",
+      "lines": [
+        "I walk in front of the runners and wet the sand. Damp sand stays firm and the sledge slides; dry sand heaps up in front of it and stops it dead.",
+        "Not too much, mind. Flood it and the runners sink in mud, and that's worse than dry. Get it just right and the team pulls about half as hard."
+      ],
+      "source": "A tomb painting of about 1900 BC shows this job; in 2014 physicists measured how damp sand halves the pull.",
+      "certainty": "high",
+      "refs": [
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Moving a stone block: How it works (frictionWetSand, frictionTooWet); Real failure modes)",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Fact-check: Djehutihotep and wet sand rows)",
+        "~/code/InventorsHall/docs/data/inventions.json (block-sledge-ramp: card, sources)"
+      ],
+      "fits": "the man pouring water from a pot before the sledge's runners (act 'pour', item 'pot', with the sledge team)"
+    },
+    {
+      "id": "overseer",
+      "role": "an overseer",
+      "lines": [
+        "My job is to keep the team pulling together and the block safe on its sledge. One slip on a slope and it slides back or tips off.",
+        "Every man's work is counted, and so is every loaf he's given. The scribes write it all down, and I answer for it."
+      ],
+      "source": "Paintings show work gangs led by overseers with staffs, and accounts list rations by rank.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/data/inventions.json (block-sledge-ramp (who: teams of workers under overseers): card, sources)",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (Moving a stone block: Real failure modes (block not lashed))",
+        "~/code/InventorsHall/docs/research/workshops-ancient.md (The look of the room: The Nile, Egypt (an overseer with a staff))",
+        "~/code/Turning Points/docs/research/nile/how-it-worked.md (4. Granaries and the state: Grain as wages (rations by rank))"
+      ],
+      "fits": "the overseer with a staff walking beside the sledge team (act 'walk', item 'staff', with the team)"
+    }
+  ]
+}

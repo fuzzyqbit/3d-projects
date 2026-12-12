@@ -1,0 +1,325 @@
+{
+  "id": "lab1660",
+  "era": {
+    "name": "Oxford, about 1665",
+    "in": "in Oxford in the 1660s",
+    "summary": "Oxford in the 1660s was a university town of colleges, inns, shops and markets, along streets of timber-framed and stone houses. Robert Boyle lodged on the High Street from about 1655 to 1668, and in Oxford he and Robert Hooke built an air pump and found how squeezed air springs back. In the plague year of 1665 the King's court came here, away from London.",
+    "source": "Boyle's own books of 1660 and 1662, the Royal Society's records, and the well-recorded history of Oxford and its buildings.",
+    "refs": [
+      "~/code/Eureka/docs/research/entries-early.md (#1 The spring of the air: Boyle in Oxford about 1655 to 1668)",
+      "~/code/InventorsHall/docs/data/experiments.json (air-pump, spring-of-the-air cards)",
+      "~/code/Eureka/docs/research/clubs-events.md (B1.1 The Great Plague: meetings stopped; some Fellows met at Boyle's lodgings in Oxford)",
+      "general history (well established): Charles II's court and Parliament at Oxford in the plague autumn of 1665"
+    ]
+  },
+  "sights": [
+    {
+      "id": "apothecary-shop",
+      "title": "The apothecary's shop",
+      "text": "The lab is in the back wing of an apothecary's house, and his shop opens on the street, its lower shutter let down as a counter. Apothecaries made up the medicines physicians wrote out, and sold drugs, syrups and waters. One common medicine was syrup of violets: in 1664 Boyle wrote that acids always turn it red and alkalis turn it green, an early way of telling the two apart.",
+      "source": "Boyle describes the violet test in his 1664 book on colours; the apothecary's trade is well recorded.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/research/labs.md (Gaps: Boyle's syrup of violets red with acids, green with alkalis, Boyle 1664)",
+        "~/code/InventorsHall/docs/data/lab/overlay.json (syrup-of-violets and its rules: 'Boyle, 1664: acids always turn it red', 'alkalis turn it green')",
+        "~/code/Eureka/docs/research/lab-substances.md (BOY64: Experiments and Considerations Touching Colours, 1664)",
+        "general history (well established): apothecaries compounded physicians' prescriptions and sold medicines; syrup of violets a common apothecary's syrup"
+      ],
+      "place": "the shop counter in the street front of the lab's own house, under the mortar-and-pestle sign",
+      "hint": "the shop at the front of the house"
+    },
+    {
+      "id": "boyles-lodgings",
+      "title": "Boyle's lodgings",
+      "text": "From about 1655 until 1668 Robert Boyle lodged in a house on the High Street, usually said to be that of an apothecary, John Crosse. He worked in his own rooms, not in a college. In Oxford in 1659–60 Robert Hooke built him an air pump with a big glass globe: with the air pumped out, a candle went out, a ticking watch grew faint and a bladder swelled. His book on it came out in 1660.",
+      "source": "Boyle's 1660 book describes the pump and each trial; a plaque on the High Street marks where he lived.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (air-pump card and sources)",
+        "~/code/Eureka/docs/research/entries-early.md (#1: Boyle's lodgings on the High Street, about 1655 to 1668; the Oxford High Street plaque)",
+        "~/code/InventorsHall/docs/research/labs.md (lab1660 look: Boyle worked in his lodgings, not a purpose-built laboratory)",
+        "~/code/InventorsHall/docs/js/worlds/lab1660.js (header: Deep Hall, John Crosse's house)",
+        "general history (well established): Boyle lodged with the apothecary John Crosse in Oxford"
+      ],
+      "place": "the lab wing's garden front, by the garden door and its casements",
+      "hint": "the lab's windows on the garden"
+    },
+    {
+      "id": "stair-j-tube",
+      "title": "A tube on the stairs",
+      "text": "Boyle's J-shaped glass tube was too tall for a room, so it hung by strings on a staircase, standing in a wooden box to catch spilt quicksilver. He trapped air in the sealed short leg and poured quicksilver into the long one: doubling the pressure halved the air's space. He printed this in 1662. His book says only that the tube hung on a well-lit stair, so whose stair it was is not certain.",
+      "source": "Boyle's 1662 book gives the method and his table of readings; the place is not named in it.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/entries-early.md (#1 The spring of the air: apparatus, staircase, wooden box; place medium)",
+        "~/code/InventorsHall/docs/data/experiments.json (spring-of-the-air card: 'a lightsome pair of stairs')"
+      ],
+      "place": "the stair rising north behind the dog gate in the flagged passage from the front door to the lab",
+      "hint": "in the passage, by the stair"
+    },
+    {
+      "id": "prism-table",
+      "title": "The prism on the terrace",
+      "text": "A glass prism on the terrace table throws a little band of colours onto a white card. Early in 1666, by his own account, a young Cambridge scholar, Isaac Newton, sent a thin sunbeam through a prism in a darkened room and found a long band of colours instead of a round spot. He argued that white light is a mixture of colours, each bent by its own amount. His letter was printed in 1672.",
+      "source": "Newton's letter, printed by the Royal Society in 1672; the 1666 date and the order of his steps are his own later account.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/InventorsHall/docs/data/experiments.json (newton-prism card)",
+        "~/code/Eureka/docs/research/entries-early.md (#38 White light is made of colours: 1666 date and place medium)"
+      ],
+      "place": "the table on the sunny terrace under the lab's windows",
+      "hint": "on the terrace, under the lab windows"
+    },
+    {
+      "id": "sundial",
+      "title": "The sundial",
+      "text": "Where the gravel walks cross stands a sundial: a brass plate with a pointer whose shadow tells the hour while the sun shines. Clocks and watches were few and did not keep good time, and a dial was used to set them right. A far better clock, kept steady by a pendulum, had been made by Christiaan Huygens in 1656, and such clocks were only beginning to spread.",
+      "source": "Huygens's pendulum clock is well documented; sundials were the everyday check on clocks.",
+      "certainty": "medium",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (Montmor academy: Huygens made the pendulum clock in 1656, M)",
+        "general history (well established): sundials used to set clocks and watches; pendulum clocks spreading from the late 1650s"
+      ],
+      "place": "the sundial on its paved circle where the garden's walks cross",
+      "hint": "where the garden walks cross"
+    },
+    {
+      "id": "herb-beds",
+      "title": "The herb beds",
+      "text": "Long beds edged with clipped box grow the stuff of medicine: an apothecary turned leaves, roots and flowers into syrups, waters, ointments and pills. Oxford also has a Physic Garden, founded in 1621 by the river at the bottom of the High Street, where plants are grown for the study of medicine. Here pears are trained flat against the walls, and seedlings shelter under glass bells.",
+      "source": "The Oxford Physic Garden's founding in 1621 is well recorded; it is now the University's Botanic Garden.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the Oxford Physic Garden founded 1621 beside the Cherwell at the east end of the High Street",
+        "general history (well established): apothecaries made medicines from herbs",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1660.js (header: box-edged beds, espaliers, bell glasses)"
+      ],
+      "place": "the three long herb beds along the garden's north side",
+      "hint": "the long beds in the walled garden"
+    },
+    {
+      "id": "plague-year",
+      "title": "The plague year",
+      "text": "In 1665 plague struck London. The Royal Society, founded there in 1660, stopped meeting from 28 June 1665 until 14 March 1666, and many Fellows left the city; some met at Boyle's lodgings in Oxford. The King, his court and Parliament came to Oxford too, away from the sickness. The Great Fire that burned much of London came later, in September 1666; it did not touch Oxford.",
+      "source": "The Royal Society's own records give the dates its meetings stopped and started again.",
+      "certainty": "high",
+      "refs": [
+        "~/code/Eureka/docs/research/clubs-events.md (B1.1 The Great Plague; B1.2 The Great Fire, 2 September 1666; founding 28 November 1660)",
+        "general history (well established): Charles II's court and Parliament at Oxford, autumn 1665"
+      ],
+      "place": "the front door of the lab's house, onto the High Street",
+      "hint": "the house's front door on the street"
+    },
+    {
+      "id": "cobbles-and-kennel",
+      "title": "Cobbles and the kennel",
+      "text": "The broad street is paved with rounded cobbles that slope down to a channel, the kennel, along its middle. Rain, mud and dung all run to it, so walkers keep to the flagged footway by the houses, where a row of posts keeps carts and horses off. Raised kerbs did not come to English streets until the next century.",
+      "source": "General history of English town streets; raised kerbs spread after London's paving acts of the 1760s.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): central kennels, cobbled streets and footway posts in 17th-century English towns",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1660.js (header: period, no raised kerbs)"
+      ],
+      "place": "the middle of the High Street, by the posts along the footway",
+      "hint": "down the middle of the street"
+    },
+    {
+      "id": "jettied-houses",
+      "title": "Jettied houses",
+      "text": "Many houses on the street are timber-framed: a frame of oak filled in and plastered, each upper floor jutting out over the one below on a jetty. Others are of the local limestone, and a few of brick. Their windows are casements of small diamond-shaped panes held in lead; sash windows had not yet come to England.",
+      "source": "Many such houses survive in Oxford; the sash window arrived in England later in the 1600s.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): timber-framed jettied town houses and leaded casements; sash windows in England from about the 1670s",
+        "~/code/InventorsHall/docs/research/labs.md (lab1660 look: small-paned leaded casement windows)"
+      ],
+      "place": "the gabled house fronts along both sides of the street",
+      "hint": "the house fronts along the street"
+    },
+    {
+      "id": "hanging-signs",
+      "title": "Signs over the street",
+      "text": "Houses had no numbers, so shops and inns were known by painted signs hung out on iron brackets: a mortar and pestle for an apothecary, sugar loaves for a grocer, a boot for a shoemaker, a book for a bookseller, a bunch of grapes for a tavern. Many people could not read, but anyone could find a sign.",
+      "source": "General history: signs, not numbers, marked English shops and houses until the 1700s.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): trade signs instead of house numbers in 17th-century English towns",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1660.js (SIGNS: mortar, mitre, grapes, sun, book, boot, key, loaves)"
+      ],
+      "place": "the signs hanging over the footways on iron brackets (read from the west footway north of the lane, two signs in view)",
+      "hint": "look up, over the footways"
+    },
+    {
+      "id": "the-inn",
+      "title": "The inn under the mitre",
+      "text": "The inn's carriage arch leads to its yard and stables; outside are a stone trough for horses and a mounting block for riders. Inns lodged and fed travellers and hired out horses. While the King's court was in Oxford in late 1665, a new printed news sheet, the Oxford Gazette, was started in the town; early in 1666 it moved to London as the London Gazette.",
+      "source": "The Gazette's start in Oxford during the plague is well recorded; it is still published as the London Gazette.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): the Oxford Gazette first printed in Oxford in November 1665, renamed the London Gazette in 1666",
+        "general history (well established): inns, yards and stabling in 17th-century towns",
+        "~/code/InventorsHall/docs/js/worlds/lab1660.js (INN: carriage arch, trough, mounting block)"
+      ],
+      "place": "the inn with the carriage arch and the mitre sign, just south of the lab's house",
+      "hint": "the inn with the carriage arch"
+    },
+    {
+      "id": "college-gate",
+      "title": "The college gate tower",
+      "text": "A college front with its gate tower stands on the street. Students lived and studied inside, in gowns and caps; teaching and many exercises were in Latin, and the gate was shut at night. Poorer students, called servitors, paid their way by waiting on richer ones. Boyle held no college post: he was a private gentleman who did his experiments in his lodgings.",
+      "source": "General history of the University of Oxford; Boyle's life is well documented.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Oxford college life in the 17th century, gowns, Latin teaching, servitors",
+        "~/code/InventorsHall/docs/research/labs.md (lab1660: Boyle worked in his lodgings, not a purpose-built laboratory)"
+      ],
+      "place": "the gate tower in the college front on the street's east side, up the street from the lab's house (the text states no direction from Boyle's lodgings: historically Deep Hall adjoined University College)",
+      "hint": "up the street, the tall gate tower"
+    },
+    {
+      "id": "market-stalls",
+      "title": "Market stalls",
+      "text": "At the north end of the walk, trestle stalls stand across the street. Country people brought eggs, butter, poultry, fruit and vegetables into town to sell, and the town's rules said where and when they might trade and what tolls they paid. Beyond them, the street runs on towards a church spire.",
+      "source": "General history of English town markets, held by charter and run by the town.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): weekly markets with stalls and tolls in English towns",
+        "~/code/InventorsHall/docs/js/worlds/lab1660.js (MARKET: stalls across the street at the north end)"
+      ],
+      "place": "the market stalls across the street at the north end",
+      "hint": "at the far north end of the street"
+    }
+  ],
+  "people": [
+    {
+      "id": "apothecarys-apprentice",
+      "role": "an apothecary's apprentice",
+      "lines": [
+        "I pound roots in the big mortar, roll pills and make up what the physicians write out for the master. An apprentice usually serves seven years before he can keep a shop of his own.",
+        "Through the passage at the back our lodger keeps his laboratory: glass globes, quicksilver, and a brass pump for drawing the air out of a glass."
+      ],
+      "source": "Apprenticeship and the apothecary's trade are well recorded; Boyle's pump is described in his 1660 book.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): apprenticeships usually seven years; apothecaries compounded prescriptions",
+        "~/code/InventorsHall/docs/research/labs.md (lab1660 look: the air pump's glass globe and brass cylinder, quicksilver tubes)",
+        "~/code/Eureka/docs/research/entries-early.md (#1: Boyle's lodgings on the High Street)"
+      ],
+      "fits": "the apothecary's man at his counter: who 'coat', act 'stand', at [15.25, -9.0]"
+    },
+    {
+      "id": "scholar",
+      "role": "a scholar",
+      "lines": [
+        "I'm a servitor: I wait at table and run errands for richer students, and so I can study here for less. Lectures and disputations are all in Latin.",
+        "Oxford has coffee houses now; one of the first in England opened here in the 1650s. Men sit over their coffee reading the news and arguing."
+      ],
+      "source": "Oxford college life is well recorded, and so are Oxford's early coffee houses of the 1650s.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): servitors and Latin teaching at 17th-century Oxford",
+        "general history (well established): one of England's first coffee houses opened in Oxford about 1650"
+      ],
+      "fits": "the scholar reading by the college gate: who 'scholar', act 'stand' (the walking scholars also fit)"
+    },
+    {
+      "id": "market-woman",
+      "role": "a market woman",
+      "lines": [
+        "I walk in from the village on market days with eggs and butter in this basket. I walk home with what we can't make ourselves: salt, needles, a bit of cloth."
+      ],
+      "source": "General history: country people supplied town markets and bought goods there.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): country women selling eggs and butter at English town markets"
+      ],
+      "fits": "the women carrying baskets along the footways: who 'gown', act 'carry', item 'basket'"
+    },
+    {
+      "id": "gardener",
+      "role": "a gardener",
+      "lines": [
+        "Hoeing between the leeks and onions. The glass bells over there keep the frost and the wind off the young seedlings.",
+        "The bees in the straw skeps in the wall give us honey, cheaper than sugar from overseas, and wax for candles and the shop's ointments."
+      ],
+      "source": "General history of 17th-century English gardens and beekeeping.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): bell glasses, bee boles and straw skeps in 17th-century gardens; honey and beeswax uses",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1660.js (bell glasses, bee boles and skeps, kitchen beds)"
+      ],
+      "fits": "the gardener hoeing the kitchen beds: who 'coat', act 'hoe', item 'hoe', path at x -26.1"
+    },
+    {
+      "id": "maid",
+      "role": "a maid",
+      "lines": [
+        "Water for the herbs, drawn from the well by the house and carried out in this earthenware watering pot.",
+        "Every drop the house uses comes up that well in a bucket. Then there are the fires, the washing and the marketing."
+      ],
+      "source": "General history of household service before piped water.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): servants' work of water, fires and washing in 17th-century households",
+        "~/code/InventorsHall/docs/js/worlds/lab1660.js (GARDEN.well; the maid watering the herbs)"
+      ],
+      "fits": "the maid watering the herbs: who 'gown', act 'pour', item 'pot'"
+    },
+    {
+      "id": "street-sweeper",
+      "role": "a street sweeper",
+      "lines": [
+        "I keep the kennel running. Mud, dung, straw and cabbage leaves all wash down into it, and if it blocks, the street floods.",
+        "The muck is carted out of town, and farmers spread it on their fields."
+      ],
+      "source": "General history: towns paid scavengers to clear their streets, and the dirt was used as manure.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): town scavengers and rakers clearing street filth, used as manure"
+      ],
+      "fits": "the sweeper in the kennel: who 'coat', act 'hoe', item 'hoe', on the path down the street's middle near z -48 to -36"
+    },
+    {
+      "id": "pavior",
+      "role": "a pavior",
+      "lines": [
+        "We lift the sunken cobbles, level the sand under them and set them back tight, sloping down to the kennel. Then we ram them hard with heavy wooden rammers."
+      ],
+      "source": "General history of street paving before tarmac.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): paviors setting cobbles in sand and ramming them",
+        "~/code/InventorsHall/docs/js/render/worlds/lab1660.js (the paviors: barrier, heaps of cobbles and sand, rammers)"
+      ],
+      "fits": "the paviors at the south end by the barrier (who 'coat', act 'hoe', item 'hoe', at z about 57) and the man carrying a basket beside them; the rammer itself leans on the barrier"
+    },
+    {
+      "id": "porter",
+      "role": "a porter",
+      "lines": [
+        "I carry for anyone who pays: baskets from the market, sacks off the carrier's cart, a student's trunk up to his college."
+      ],
+      "source": "General history: porters carried goods for hire in every town.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): porters for hire in 17th-century towns"
+      ],
+      "fits": "the man carrying a basket along the east footway: who 'coat', act 'carry', item 'basket' (not the one by the paviors)"
+    },
+    {
+      "id": "traveller",
+      "role": "a traveller",
+      "lines": [
+        "Oxford is crowded this autumn. The King and his court have come here to keep away from the plague in London.",
+        "There's even a printed news sheet made here now, the Oxford Gazette, with the court's news in it."
+      ],
+      "source": "The court's stay in Oxford in 1665 and the Oxford Gazette's start there are well recorded.",
+      "certainty": "medium",
+      "refs": [
+        "general history (well established): Charles II's court at Oxford, autumn 1665; the Oxford Gazette from November 1665",
+        "~/code/Eureka/docs/research/clubs-events.md (B1.1 The Great Plague, 1665)"
+      ],
+      "fits": "one of the two men talking at the inn door: who 'coat', act 'stand', at [15.4, 16.6]"
+    }
+  ]
+}
