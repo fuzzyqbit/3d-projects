@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#14123a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Block Puzzle">
+<title>Block Puzzle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="stat"><small>SCORE</small><b id="score">0</b></div>
+    <h1>BLOCK PUZZLE</h1>
+    <div class="stat right"><small>BEST</small><b id="best">0</b></div>
+  </header>
+  <div id="board" aria-label="Game board"></div>
+  <div id="tray"></div>
+  <button id="restart" type="button">New game</button>
+  <div id="pop"></div>
+  <div id="over" hidden>
+    <div class="card">
+      <h2>No more moves</h2>
+      <p>Score <b id="final">0</b></p>
+      <p id="newbest" hidden>New best!</p>
+      <button id="again" type="button">Play again</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
