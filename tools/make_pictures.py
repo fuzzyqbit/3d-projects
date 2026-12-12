@@ -378,18 +378,43 @@ def fish():
     for k, (x, y, r) in enumerate(((140, 190, 14), (118, 140, 9), (150, 110, 6), (420, 90, 12), (400, 50, 7))): a.ell(x, y, r, r, (210, 240, 255)); a.ell(x - r // 3, y - r // 3, max(2, r // 4), max(2, r // 4), (255, 255, 255))
     return a
 
-def build_all(names=None):
+BASE = [fox, owl, beach, rocket, kitten, butterfly, mountains, fish]
+
+def preview(art, path):
+    """Save the flat painting (before it becomes shapes) as a PNG so you can look at it."""
+    im = Image.new("RGB", (W, W)); px = art.img.load(); out = im.load()
+    for y in range(W):
+        for x in range(W): out[x, y] = art.pal.colors[px[x, y]]
+    im.save(path)
+
+def load_extra(names=None):
+    """Functions from tools/pics_*.py. Each file defines PICTURES = [fn, ...]; each fn returns an Art."""
+    import importlib, glob, os
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    fns = []
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pics_*.py"))):
+        if names and os.path.basename(f)[:-3] not in names: continue
+        fns += importlib.import_module(os.path.basename(f)[:-3]).PICTURES
+    return fns
+
+def build_all(fns, preview_dir=None):
     pics = []
-    for fn in (fox, owl, beach, rocket, kitten, butterfly, mountains, fish):
-        if names and fn.__name__ not in names: continue
+    for fn in fns:
         art = fn()
+        if preview_dir: preview(art, "%s/%s.png" % (preview_dir, art.id))
         pic = build(art)
         print(pic["name"], "regions:", len(pic["regions"]), "colours:", len(pic["palette"]), file=sys.stderr)
         pics.append(pic)
     return pics
 
 if __name__ == "__main__":
-    pics = build_all(sys.argv[1:] or None)
-    out = "paint-by-number/pictures.json"
-    json.dump(pics, open(out, "w"), separators=(",", ":"))
-    print("wrote", out)
+    # python3 tools/make_pictures.py                      -> rebuild every picture into paint-by-number/pictures.json
+    # python3 tools/make_pictures.py pics_a OUT.json DIR  -> build just one pics_*.py file, write OUT.json and DIR/<id>.png previews
+    args = sys.argv[1:]
+    if args:
+        pics = build_all(load_extra([args[0]]), args[2] if len(args) > 2 else None)
+        json.dump(pics, open(args[1], "w"), separators=(",", ":"))
+    else:
+        pics = build_all(BASE + load_extra())
+        json.dump(pics, open("paint-by-number/pictures.json", "w"), separators=(",", ":"))
+        print("wrote paint-by-number/pictures.json", len(pics), "pictures")
