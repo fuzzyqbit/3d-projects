@@ -42,12 +42,20 @@ function thumb(g, p) {
   return svg;
 }
 
+// Pictures are drawn as they come near the screen: well over a hundred at once would make the gallery crawl.
+const nearby = new IntersectionObserver((seen) => {
+  for (const e of seen) if (e.isIntersecting) { nearby.unobserve(e.target); e.target.draw(); }
+}, { rootMargin: "600px" });
+
 function renderGallery() {
+  nearby.disconnect();
   const grid = $("grid"); grid.textContent = "";
   for (const pic of pictures) {
     const { g, p } = progressOf(pic);
     const card = document.createElement("button"); card.className = "card";
-    card.appendChild(thumb(g, p));
+    const art = document.createElement("div"); art.className = "art";
+    art.draw = () => art.appendChild(thumb(g, p));
+    card.appendChild(art); nearby.observe(art);
     const name = document.createElement("div"); name.className = "name"; name.textContent = pic.name;
     const meta = document.createElement("div"); meta.className = "meta";
     if (isComplete(g, p)) { meta.textContent = "Finished ✓"; meta.classList.add("done"); }
